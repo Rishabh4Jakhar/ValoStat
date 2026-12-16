@@ -2,7 +2,7 @@ name: Update Valorant Stats
 
 on:
   schedule:
-    - cron: "0 */3 * * *"
+    - cron: "0 */2 * * *"
   workflow_dispatch:
 
 jobs:
@@ -48,7 +48,7 @@ jobs:
           fi
 
           # meta.json records when the stats were checked, so it changes every run.
-          git add meta.json
+          git add meta.json daily.json
           if git diff --cached --quiet; then
             echo "Nothing to commit."
             exit 0
