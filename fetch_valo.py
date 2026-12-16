@@ -978,6 +978,14 @@ for pid, riot in PLAYERS.items():
 
             recent[match_id] = recent_match_entry(match_stats, puuid_to_id)
             match_log[match_id] = match_log_entry(recent[match_id])
+            daily_match = daily.setdefault(match_id, {
+                "id": match_id,
+                "t": recent[match_id].get("started_at"),
+                "map": recent[match_id].get("map"),
+                "p": [],
+            })
+            if pid not in daily_match["p"]:
+                daily_match["p"].append(pid)
 
             # The match feed is newest first, so only take level/card from the
             # newest match we see in this run.
@@ -1015,14 +1023,6 @@ for pid, riot in PLAYERS.items():
                 "totals": agent,
             }
 
-        # Newest matches first; started_at is an ISO timestamp, so it sorts as text.
-        # Feed the cross-act games log.
-        for m in match_log.values():
-            if not m.get("match_id"):
-                continue
-            entry = daily.setdefault(m["match_id"], {"id": m["match_id"], "t": m.get("t"), "map": m.get("map"), "p": []})
-            if pid not in entry["p"]:
-                entry["p"].append(pid)        
         recent_matches = sorted(recent.values(), key=lambda m: m.get("started_at") or "", reverse=True)[:RECENT_MATCHES_KEPT]
         match_log_cutoff = LOG_CUTOFF
         match_log_out = sorted(
