@@ -849,6 +849,13 @@ RUN_NOW = datetime.now(timezone.utc)
 RUN_TIME = RUN_NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
 LOG_CUTOFF = (RUN_NOW - timedelta(days=MATCH_LOG_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+DAILY_FILE = "daily.json"
+DAILY_KEPT_DAYS = 400
+# One entry per match any tracked player was in: {id, t, p: [player ids], map}.
+# Not tied to an act, so the games-per-day chart keeps its history across acts.
+daily_old_text = open(DAILY_FILE, encoding="utf-8").read().strip() if os.path.exists(DAILY_FILE) else ""
+daily = {m["id"]: m for m in (load_json(DAILY_FILE, []) or []) if isinstance(m, dict) and m.get("id")}
+
 # Pass 2: matches and stats for the current act.
 out = []
 
@@ -1009,6 +1016,13 @@ for pid, riot in PLAYERS.items():
             }
 
         # Newest matches first; started_at is an ISO timestamp, so it sorts as text.
+        # Feed the cross-act games log.
+        for m in match_log.values():
+            if not m.get("match_id"):
+                continue
+            entry = daily.setdefault(m["match_id"], {"id": m["match_id"], "t": m.get("t"), "map": m.get("map"), "p": []})
+            if pid not in entry["p"]:
+                entry["p"].append(pid)        
         recent_matches = sorted(recent.values(), key=lambda m: m.get("started_at") or "", reverse=True)[:RECENT_MATCHES_KEPT]
         match_log_cutoff = LOG_CUTOFF
         match_log_out = sorted(
@@ -1115,6 +1129,14 @@ for pid, riot in PLAYERS.items():
         if old and old.get("season") == CURRENT_ACT:
             out.append(old)
 
+daily_cutoff = (RUN_NOW - timedelta(days=DAILY_KEPT_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+daily_text = json.dumps(
+    sorted((m for m in daily.values() if (m.get("t") or "") >= daily_cutoff), key=lambda m: (m.get("t") or "", m["id"])),
+    separators=(",", ":"), ensure_ascii=False,
+)
+if daily_text != daily_old_text:
+    with open(DAILY_FILE, "w", encoding="utf-8") as file:
+        file.write(daily_text)
 # meta.json: when the stats were last checked, and when they last changed,
 # so the site can show an accurate "updated" time.
 old_meta = load_json("meta.json", {}) or {}

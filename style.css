@@ -3061,3 +3061,15 @@ body.modal-open {
     transition-duration: 0.01ms !important;
   }
 }
+
+.group-activity { margin-top: 1.25rem; }
+.gd-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1rem; margin-bottom: 0.4rem; }
+.gd-head h3 { margin: 0; font-size: 1rem; }
+.gd-summary { margin: 0 0 0.5rem; font-size: 0.85rem; opacity: 0.75; }
+.gd-bar-solo { fill: currentColor; opacity: 0.4; }
+.gd-bar-group { fill: var(--accent, #ff4655); }
+.gd-cursor { fill: currentColor; opacity: 0.08; pointer-events: none; }
+.gd-legend { margin: 0.4rem 0 0; }
+.gd-key { display: inline-flex; align-items: center; gap: 0.35rem; margin-right: 0.9rem; font-size: 0.8rem; opacity: 0.8; }
+.gd-key::before { content: ""; width: 0.7rem; height: 0.7rem; border-radius: 2px; background: currentColor; opacity: 0.5; }
+.gd-key-group::before { background: var(--accent, #ff4655); opacity: 1; }

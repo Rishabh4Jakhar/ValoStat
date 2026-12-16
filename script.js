@@ -1979,7 +1979,196 @@ function renderHighlights() {
       </article>
     `;
   }).join("");
+  renderGroupActivity(grid);
 }
+
+/* ---------- Group activity: unique games per day ---------- */
+
+let groupActivityRange = "all";
+let dailyLog = [];
+let dailyLogRequested = false;
+
+const GROUP_RANGES = [
+  { key: "1w", label: "1W", days: 7 },
+  { key: "1m", label: "1M", days: 30 },
+  { key: "all", label: "All", days: null },
+];
+
+function dayKey(date) {
+  return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+}
+
+// One entry per match_id, from daily.json (long history) plus the last 2 days of
+// match_log, so the chart also works before daily.json exists.
+function collectGames() {
+  const games = new Map();
+  const add = (id, t, who) => {
+    if (!id || !t) return;
+    const game = games.get(id) || { id, time: Date.parse(t), players: new Set() };
+    game.players.add(who);
+    games.set(id, game);
+  };
+  dailyLog.forEach((m) => (m.p || []).forEach((who) => add(m.id, m.t, who)));
+  (Array.isArray(cache) ? cache : []).forEach((player) => {
+    (player.match_log || []).forEach((m) => add(m.match_id, m.t, player.id));
+  });
+  return [...games.values()].filter((game) => Number.isFinite(game.time));
+}
+
+function buildGameDays(games, rangeKey) {
+  if (!games.length) return [];
+  const range = GROUP_RANGES.find((item) => item.key === rangeKey) || GROUP_RANGES[2];
+  const now = new Date();
+  const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const first = new Date(Math.min(...games.map((game) => game.time)));
+  let start = new Date(first.getFullYear(), first.getMonth(), first.getDate());
+  if (range.days) {
+    const from = new Date(todayStart);
+    from.setDate(from.getDate() - (range.days - 1));
+    if (from > start) start = from;
+  }
+  const days = new Map();
+  for (let d = new Date(start); d <= todayStart; d.setDate(d.getDate() + 1)) {
+    days.set(dayKey(d), { date: new Date(d), solo: 0, group: 0, total: 0 });
+  }
+  games.forEach((game) => {
+    const day = days.get(dayKey(new Date(game.time)));
+    if (!day) return;
+    if (game.players.size > 1) day.group += 1; else day.solo += 1;
+    day.total += 1;
+  });
+  return [...days.values()];
+}
+
+function drawGroupActivity() {
+  const host = document.getElementById("groupActivity");
+  if (!host) return;
+
+  const games = collectGames();
+  const days = buildGameDays(games, groupActivityRange);
+  const short = (date) => date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
+  const head = `
+    <div class="gd-head">
+      <h3>Games per day</h3>
+      <div class="rr-ranges" role="group" aria-label="Time range">
+        ${GROUP_RANGES.map((item) => `<button type="button" class="rr-range gd-range" data-range="${item.key}" aria-pressed="${item.key === groupActivityRange}">${item.label}</button>`).join("")}
+      </div>
+    </div>`;
+
+  if (!days.length) {
+    host.innerHTML = `${head}<p class="highlight-empty">No games tracked yet. This fills in from the next update.</p>`;
+    return;
+  }
+
+  const total = days.reduce((sum, d) => sum + d.total, 0);
+  const busiest = days.reduce((best, d) => (d.total > best.total ? d : best), days[0]);
+
+  const width = 760;
+  const height = 200;
+  const pad = { top: 12, right: 12, bottom: 26, left: 30 };
+  const plotW = width - pad.left - pad.right;
+  const plotH = height - pad.top - pad.bottom;
+  const maxTotal = Math.max(1, ...days.map((d) => d.total));
+  const step = Math.max(1, Math.ceil(maxTotal / 4));
+  const top = step * Math.ceil(maxTotal / step);
+  const y = (value) => pad.top + (1 - value / top) * plotH;
+  const slot = plotW / days.length;
+  const barW = Math.max(2, Math.min(40, slot * 0.7));
+  const cx = (i) => pad.left + slot * (i + 0.5);
+  const baseline = y(0);
+
+  let gridLines = "";
+  for (let v = 0; v <= top; v += step) {
+    gridLines += `<line class="rr-grid" x1="${pad.left}" x2="${width - pad.right}" y1="${y(v)}" y2="${y(v)}" /><text class="rr-axis" x="${pad.left - 6}" y="${y(v) + 4}" text-anchor="end">${v}</text>`;
+  }
+
+  const bars = days.map((d, i) => {
+    const x = (cx(i) - barW / 2).toFixed(1);
+    const soloTop = y(d.solo);
+    const groupTop = y(d.solo + d.group);
+    return `
+      ${d.solo ? `<rect class="gd-bar-solo" x="${x}" y="${soloTop.toFixed(1)}" width="${barW.toFixed(1)}" height="${(baseline - soloTop).toFixed(1)}" rx="2" />` : ""}
+      ${d.group ? `<rect class="gd-bar-group" x="${x}" y="${groupTop.toFixed(1)}" width="${barW.toFixed(1)}" height="${(soloTop - groupTop).toFixed(1)}" rx="2" />` : ""}
+    `;
+  }).join("");
+
+  const every = Math.ceil(days.length / 7);
+  const labels = days.map((d, i) => (i % every === 0
+    ? `<text class="rr-axis" x="${cx(i).toFixed(1)}" y="${height - 8}" text-anchor="middle">${escapeHtml(short(d.date))}</text>`
+    : "")).join("");
+
+  host.innerHTML = `
+    ${head}
+    <p class="gd-summary">${total} unique ${total === 1 ? "game" : "games"}, ${(total / days.length).toFixed(1)} per day${busiest.total ? `, busiest ${escapeHtml(short(busiest.date))} (${busiest.total})` : ""}</p>
+    <div class="rr-chart-wrap">
+      <svg class="rr-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Unique games per day, ${total} in total">
+        ${gridLines}
+        ${bars}
+        ${labels}
+        <rect class="gd-cursor" x="0" y="${pad.top}" width="${slot.toFixed(1)}" height="${plotH}" style="display:none" />
+        <rect class="rr-hit" x="${pad.left}" y="${pad.top}" width="${plotW}" height="${plotH}" />
+      </svg>
+      <div class="rr-tooltip" hidden></div>
+    </div>
+    <p class="gd-legend"><span class="gd-key gd-key-group">Played together</span><span class="gd-key gd-key-solo">One of the group</span></p>
+  `;
+
+  const svg = host.querySelector(".rr-chart");
+  const hit = host.querySelector(".rr-hit");
+  const tooltip = host.querySelector(".rr-tooltip");
+  const cursor = host.querySelector(".gd-cursor");
+  const show = (event) => {
+    const rect = svg.getBoundingClientRect();
+    const svgX = ((event.clientX - rect.left) / rect.width) * width;
+    const i = Math.min(days.length - 1, Math.max(0, Math.floor((svgX - pad.left) / slot)));
+    const d = days[i];
+    cursor.setAttribute("x", (pad.left + slot * i).toFixed(1));
+    cursor.style.display = "";
+    tooltip.innerHTML = `
+      <span>${escapeHtml(d.date.toLocaleDateString(undefined, { weekday: "short", day: "numeric", month: "short" }))}</span>
+      <strong>${d.total} ${d.total === 1 ? "game" : "games"}</strong>
+      <em>${d.group} together, ${d.solo} solo</em>
+    `;
+    tooltip.hidden = false;
+    const left = (cx(i) / width) * rect.width;
+    const topPx = (y(d.total) / height) * rect.height;
+    tooltip.style.left = `${Math.min(Math.max(left, 80), rect.width - 80)}px`;
+    tooltip.style.top = `${topPx}px`;
+    tooltip.classList.toggle("below", topPx < 70);
+  };
+  const hide = () => { tooltip.hidden = true; cursor.style.display = "none"; };
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerdown", show);
+  hit.addEventListener("pointerleave", hide);
+}
+
+function renderGroupActivity(anchor) {
+  let host = document.getElementById("groupActivity");
+  if (!host) {
+    host = document.createElement("section");
+    host.id = "groupActivity";
+    host.className = "group-activity";
+    anchor.insertAdjacentElement("afterend", host);
+    host.addEventListener("click", (event) => {
+      const button = event.target.closest(".gd-range");
+      if (!button) return;
+      groupActivityRange = button.dataset.range;
+      drawGroupActivity();
+    });
+  }
+  drawGroupActivity();
+  if (!dailyLogRequested) {
+    dailyLogRequested = true;
+    fetch(`daily.json?ts=${Date.now()}`)
+      .then((response) => (response.ok ? response.json() : []))
+      .catch(() => [])
+      .then((data) => {
+        dailyLog = Array.isArray(data) ? data : [];
+        drawGroupActivity();
+      });
+  }
+}
+
 
 /* ---------- Loading State ---------- */
 
