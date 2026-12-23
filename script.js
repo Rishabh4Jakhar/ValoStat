@@ -1500,6 +1500,7 @@ async function onActChange(act) {
 
   const data = await renderCards(act);
   populateDropdowns(data);
+  drawGroupActivity();
 }
 
 /* ------------------ ValoStat Score ------------------ */
@@ -1643,7 +1644,7 @@ async function loadStats() {
   overallCombined = null;
   currentActData = null;
   actFileCache.clear();
-
+  dailyLogCache.clear();
   let previous = [];
   try {
     previous = previousResponse && previousResponse.ok ? await previousResponse.json() : [];
@@ -1983,10 +1984,13 @@ function renderHighlights() {
 }
 
 /* ---------- Group activity: unique games per day ---------- */
+// Follows the selected act. The current act reads daily.json, finished acts read
+// data/<act>.daily.json (only acts flagged "daily": true in acts.json have one),
+// and Overall joins every games log that exists.
 
 let groupActivityRange = "all";
-let dailyLog = [];
-let dailyLogRequested = false;
+let groupActivitySeq = 0;
+const dailyLogCache = new Map(); // act code -> Promise of that act's games log
 
 const GROUP_RANGES = [
   { key: "1w", label: "1W", days: 7 },
@@ -1998,9 +2002,31 @@ function dayKey(date) {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
 }
 
-// One entry per match_id, from daily.json (long history) plus the last 2 days of
-// match_log, so the chart also works before daily.json exists.
-function collectGames() {
+function fetchDailyLog(code) {
+  if (!dailyLogCache.has(code)) {
+    let url = null;
+    if (isDefaultActCode(code)) url = `daily.json?ts=${Date.now()}`;
+    else if (actsConfig.acts.find((item) => item.code === code)?.daily) url = `data/${code}.daily.json`;
+
+    dailyLogCache.set(code, url
+      ? fetch(url)
+        .then((response) => (response.ok ? response.json() : []))
+        .catch(() => [])
+        .then((data) => (Array.isArray(data) ? data : []))
+      : Promise.resolve([]));
+  }
+  return dailyLogCache.get(code);
+}
+
+async function loadGroupLog(act) {
+  if (act !== "overall") return fetchDailyLog(act);
+  const logs = await Promise.all(actsConfig.acts.map((item) => fetchDailyLog(item.code)));
+  return logs.flat();
+}
+
+// One entry per match_id. For the current act (and Overall) the last 2 days of
+// match_log also count, so the newest games show up before daily.json catches up.
+function collectGames(log, act) {
   const games = new Map();
   const add = (id, t, who) => {
     if (!id || !t) return;
@@ -2008,27 +2034,37 @@ function collectGames() {
     game.players.add(who);
     games.set(id, game);
   };
-  dailyLog.forEach((m) => (m.p || []).forEach((who) => add(m.id, m.t, who)));
-  (Array.isArray(cache) ? cache : []).forEach((player) => {
-    (player.match_log || []).forEach((m) => add(m.match_id, m.t, player.id));
-  });
+  log.forEach((m) => (m.p || []).forEach((who) => add(m.id, m.t, who)));
+  if (act === "overall" || isDefaultActCode(act)) {
+    (Array.isArray(cache) ? cache : []).forEach((player) => {
+      (player.match_log || []).forEach((m) => add(m.match_id, m.t, player.id));
+    });
+  }
   return [...games.values()].filter((game) => Number.isFinite(game.time));
 }
 
-function buildGameDays(games, rangeKey) {
+function buildGameDays(games, rangeKey, act) {
   if (!games.length) return [];
   const range = GROUP_RANGES.find((item) => item.key === rangeKey) || GROUP_RANGES[2];
   const now = new Date();
   const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const first = new Date(Math.min(...games.map((game) => game.time)));
-  let start = new Date(first.getFullYear(), first.getMonth(), first.getDate());
+  const startOf = (time) => {
+    const date = new Date(time);
+    return new Date(date.getFullYear(), date.getMonth(), date.getDate());
+  };
+  const first = startOf(games.reduce((min, game) => Math.min(min, game.time), Infinity));
+  const lastGame = startOf(games.reduce((max, game) => Math.max(max, game.time), -Infinity));
+  // A finished act ends at its last game; the current act and Overall run to today.
+  const end = act === "overall" || isDefaultActCode(act) ? todayStart : lastGame;
+
+  let start = first;
   if (range.days) {
-    const from = new Date(todayStart);
+    const from = new Date(end);
     from.setDate(from.getDate() - (range.days - 1));
     if (from > start) start = from;
   }
   const days = new Map();
-  for (let d = new Date(start); d <= todayStart; d.setDate(d.getDate() + 1)) {
+  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
     days.set(dayKey(d), { date: new Date(d), solo: 0, group: 0, total: 0 });
   }
   games.forEach((game) => {
@@ -2040,28 +2076,37 @@ function buildGameDays(games, rangeKey) {
   return [...days.values()];
 }
 
-function drawGroupActivity() {
+async function drawGroupActivity() {
   const host = document.getElementById("groupActivity");
   if (!host) return;
 
-  const games = collectGames();
-  const days = buildGameDays(games, groupActivityRange);
+  const act = currentAct;
+  const seq = ++groupActivitySeq;
+  const log = await loadGroupLog(act);
+  if (seq !== groupActivitySeq) return; // a newer draw (act or range change) took over
+
+  const games = collectGames(log, act);
+  const days = buildGameDays(games, groupActivityRange, act);
   const short = (date) => date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
   const head = `
     <div class="gd-head">
-      <h3>Games per day</h3>
+      <h3>Games per day <small>${escapeHtml(getActLabel(act))}</small></h3>
       <div class="rr-ranges" role="group" aria-label="Time range">
         ${GROUP_RANGES.map((item) => `<button type="button" class="rr-range gd-range" data-range="${item.key}" aria-pressed="${item.key === groupActivityRange}">${item.label}</button>`).join("")}
       </div>
     </div>`;
 
   if (!days.length) {
-    host.innerHTML = `${head}<p class="highlight-empty">No games tracked yet. This fills in from the next update.</p>`;
+    const message = act === "overall" || isDefaultActCode(act)
+      ? "No games tracked yet. This fills in from the next update."
+      : "No games were tracked for this act.";
+    host.innerHTML = `${head}<p class="highlight-empty">${message}</p>`;
     return;
   }
 
   const total = days.reduce((sum, d) => sum + d.total, 0);
   const busiest = days.reduce((best, d) => (d.total > best.total ? d : best), days[0]);
+  const missingActs = act === "overall" && actsConfig.acts.some((item) => !isDefaultActCode(item.code) && !item.daily);
 
   const width = 760;
   const height = 200;
@@ -2099,7 +2144,7 @@ function drawGroupActivity() {
 
   host.innerHTML = `
     ${head}
-    <p class="gd-summary">${total} unique ${total === 1 ? "game" : "games"}, ${(total / days.length).toFixed(1)} per day${busiest.total ? `, busiest ${escapeHtml(short(busiest.date))} (${busiest.total})` : ""}</p>
+    <p class="gd-summary">${total} unique ${total === 1 ? "game" : "games"}, ${(total / days.length).toFixed(1)} per day${busiest.total ? `, busiest ${escapeHtml(short(busiest.date))} (${busiest.total})` : ""}${missingActs ? ". Acts before tracking began aren't included" : ""}</p>
     <div class="rr-chart-wrap">
       <svg class="rr-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Unique games per day, ${total} in total">
         ${gridLines}
@@ -2157,17 +2202,8 @@ function renderGroupActivity(anchor) {
     });
   }
   drawGroupActivity();
-  if (!dailyLogRequested) {
-    dailyLogRequested = true;
-    fetch(`daily.json?ts=${Date.now()}`)
-      .then((response) => (response.ok ? response.json() : []))
-      .catch(() => [])
-      .then((data) => {
-        dailyLog = Array.isArray(data) ? data : [];
-        drawGroupActivity();
-      });
-  }
 }
+
 
 
 /* ---------- Loading State ---------- */

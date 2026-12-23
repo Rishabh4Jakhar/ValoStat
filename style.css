@@ -3073,3 +3073,4 @@ body.modal-open {
 .gd-key { display: inline-flex; align-items: center; gap: 0.35rem; margin-right: 0.9rem; font-size: 0.8rem; opacity: 0.8; }
 .gd-key::before { content: ""; width: 0.7rem; height: 0.7rem; border-radius: 2px; background: currentColor; opacity: 0.5; }
 .gd-key-group::before { background: var(--accent, #ff4655); opacity: 1; }
+.gd-head h3 small { font-weight: 400; opacity: 0.6; margin-left: 0.4rem; font-size: 0.8em; }
