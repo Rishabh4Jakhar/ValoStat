@@ -126,7 +126,8 @@ RECENT_MATCHES_KEPT = 10
 # last-24-hours highlights on the main page.
 MATCH_LOG_DAYS = 2  # highlights cover the last 24 hours
 RR_HISTORY_KEPT = 1500  # about 3 months at several changes a day
-
+DAILY_FILE = "daily.json"  # games log of the current act; finished acts go to data/<act>.daily.json
+DAILY_KEPT_DAYS = 400
 
 def rate_limited_get(url):
     global LAST_REQUEST_TIME
@@ -775,6 +776,21 @@ def write_json(path, data):
         json.dump(data, file, indent=2, ensure_ascii=False)
 
 
+def archive_daily_log(previous_act):
+    """Store the finished act's games log as data/<act>.daily.json and start daily.json empty."""
+    entries = load_json(DAILY_FILE, []) or []
+    if not entries:
+        return False
+    path = f"data/{previous_act}.daily.json"
+    os.makedirs("data", exist_ok=True)
+    if not os.path.exists(path):
+        with open(path, "w", encoding="utf-8") as file:
+            json.dump(entries, file, separators=(",", ":"), ensure_ascii=False)
+        print(f"Archived {len(entries)} games from {previous_act} to {path}")
+    with open(DAILY_FILE, "w", encoding="utf-8") as file:
+        file.write("[]")
+    return True
+
 def switch_to_new_act(acts_config, new_act, old_data):
     """Archive the finished act and make new_act current in acts_config."""
     previous_act = acts_config["current"]
@@ -791,7 +807,12 @@ def switch_to_new_act(acts_config, new_act, old_data):
         (act.get("label") for act in acts_config["acts"] if act.get("code") == previous_act),
         None,
     )
-    acts_config["current"] = new_act
+    if archive_daily_log(previous_act):
+        for act in acts_config["acts"]:
+            if act.get("code") == previous_act:
+                act["daily"] = True  # tells the site this act has a games log
+    acts_config["current"] = new_act    
+    #acts_config["current"] = new_act
     if not any(act.get("code") == new_act for act in acts_config["acts"]):
         acts_config["acts"].insert(0, {
             "code": new_act,
@@ -849,10 +870,8 @@ RUN_NOW = datetime.now(timezone.utc)
 RUN_TIME = RUN_NOW.strftime("%Y-%m-%dT%H:%M:%SZ")
 LOG_CUTOFF = (RUN_NOW - timedelta(days=MATCH_LOG_DAYS)).strftime("%Y-%m-%dT%H:%M:%SZ")
 
-DAILY_FILE = "daily.json"
-DAILY_KEPT_DAYS = 400
 # One entry per match any tracked player was in: {id, t, p: [player ids], map}.
-# Not tied to an act, so the games-per-day chart keeps its history across acts.
+# Current act only
 daily_old_text = open(DAILY_FILE, encoding="utf-8").read().strip() if os.path.exists(DAILY_FILE) else ""
 daily = {m["id"]: m for m in (load_json(DAILY_FILE, []) or []) if isinstance(m, dict) and m.get("id")}
 
