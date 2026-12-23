@@ -3074,3 +3074,33 @@ body.modal-open {
 .gd-key::before { content: ""; width: 0.7rem; height: 0.7rem; border-radius: 2px; background: currentColor; opacity: 0.5; }
 .gd-key-group::before { background: var(--accent, #ff4655); opacity: 1; }
 .gd-head h3 small { font-weight: 400; opacity: 0.6; margin-left: 0.4rem; font-size: 0.8em; }
+
+/* ---------- Details section (append to style.css) ---------- */
+#detailsGrid.dt-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.dt-controls { display: flex; justify-content: flex-end; margin: 0.5rem 0; }
+.dt-chart-title { margin: 0.2rem 0 0.4rem; font-size: 1rem; }
+.dt-caption { margin: 0.5rem 0 0; font-size: 0.8rem; opacity: 0.7; }
+
+/* Maps played */
+.dt-maps, .dt-pairs { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.dt-map { position: relative; height: 54px; border-radius: 8px; overflow: hidden; background: rgba(255, 255, 255, 0.06); }
+.dt-map-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.dt-map::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0, 0, 0, 0.78), rgba(0, 0, 0, 0.12)); }
+.dt-map-text { position: absolute; z-index: 1; inset: 0 0 0 0.75rem; display: flex; flex-direction: column; justify-content: center; color: #fff; }
+.dt-map-text span { font-size: 0.8rem; opacity: 0.85; }
+.dt-map-bar { position: absolute; z-index: 1; left: 0; bottom: 0; height: 3px; background: var(--accent, #ff4655); }
+
+/* When you play */
+.dt-heat { display: grid; grid-template-columns: 2.2rem repeat(24, minmax(0, 1fr)); gap: 2px; align-items: center; }
+.dt-hour, .dt-day { font-size: 0.65rem; opacity: 0.6; white-space: nowrap; overflow: visible; }
+.dt-heat i { aspect-ratio: 1; border-radius: 2px; background: var(--accent, #ff4655); opacity: calc(0.15 + var(--v) * 0.85); }
+.dt-heat i.is-empty { background: currentColor; opacity: 0.08; }
+
+/* Who plays together */
+.dt-pairs li { position: relative; display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.3rem 0.5rem; font-size: 0.85rem; border-radius: 6px; overflow: hidden; background: rgba(255, 255, 255, 0.04); }
+.dt-pairs li i { position: absolute; left: 0; bottom: 0; height: 2px; background: var(--accent, #ff4655); }

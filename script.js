@@ -1500,7 +1500,7 @@ async function onActChange(act) {
 
   const data = await renderCards(act);
   populateDropdowns(data);
-  drawGroupActivity();
+  drawDetails();
 }
 
 /* ------------------ ValoStat Score ------------------ */
@@ -1657,6 +1657,7 @@ async function loadStats() {
   const data = await renderCards(currentAct);
   populateDropdowns(data);
   renderHighlights();
+  renderDetails();
   lastUpdate(current);
 }
 
@@ -1980,26 +1981,37 @@ function renderHighlights() {
       </article>
     `;
   }).join("");
-  renderGroupActivity(grid);
+  //renderGroupActivity(grid);
 }
 
-/* ---------- Group activity: unique games per day ---------- */
-// Follows the selected act. The current act reads daily.json, finished acts read
-// data/<act>.daily.json (only acts flagged "daily": true in acts.json have one),
-// and Overall joins every games log that exists.
+/* ---------- Details section: games per day, maps, when you play, who plays together ---------- */
+// A second collapsible bar under Highlights, built by cloning the Highlights markup so it
+// looks the same. It follows the selected act. The current act reads daily.json, finished
+// acts read data/<act>.daily.json (only acts flagged "daily": true in acts.json have one),
+// and Overall joins every games log that exists. Content is drawn when the bar is opened.
 
-let groupActivityRange = "all";
-let groupActivitySeq = 0;
+let detailsRange = "all";
+let detailsOpen = false;
+let detailsSeq = 0;
 const dailyLogCache = new Map(); // act code -> Promise of that act's games log
 
-const GROUP_RANGES = [
+const DETAILS_RANGES = [
   { key: "1w", label: "1W", days: 7 },
   { key: "1m", label: "1M", days: 30 },
   { key: "all", label: "All", days: null },
 ];
 
+const WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+
+/* ----- data ----- */
+
 function dayKey(date) {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
+}
+
+function dayStartOf(time) {
+  const date = new Date(time);
+  return new Date(date.getFullYear(), date.getMonth(), date.getDate());
 }
 
 function fetchDailyLog(code) {
@@ -2028,32 +2040,30 @@ async function loadGroupLog(act) {
 // match_log also count, so the newest games show up before daily.json catches up.
 function collectGames(log, act) {
   const games = new Map();
-  const add = (id, t, who) => {
+  const add = (id, t, who, map) => {
     if (!id || !t) return;
-    const game = games.get(id) || { id, time: Date.parse(t), players: new Set() };
+    const game = games.get(id) || { id, time: Date.parse(t), map: null, players: new Set() };
     game.players.add(who);
+    if (map && !game.map) game.map = map;
     games.set(id, game);
   };
-  log.forEach((m) => (m.p || []).forEach((who) => add(m.id, m.t, who)));
+  log.forEach((m) => (m.p || []).forEach((who) => add(m.id, m.t, who, m.map)));
   if (act === "overall" || isDefaultActCode(act)) {
     (Array.isArray(cache) ? cache : []).forEach((player) => {
-      (player.match_log || []).forEach((m) => add(m.match_id, m.t, player.id));
+      (player.match_log || []).forEach((m) => add(m.match_id, m.t, player.id, m.map));
     });
   }
   return [...games.values()].filter((game) => Number.isFinite(game.time));
 }
 
-function buildGameDays(games, rangeKey, act) {
-  if (!games.length) return [];
-  const range = GROUP_RANGES.find((item) => item.key === rangeKey) || GROUP_RANGES[2];
+// First and last day shown for the chosen range, or null when there are no games.
+function rangeWindow(games, rangeKey, act) {
+  if (!games.length) return null;
+  const range = DETAILS_RANGES.find((item) => item.key === rangeKey) || DETAILS_RANGES[2];
   const now = new Date();
   const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-  const startOf = (time) => {
-    const date = new Date(time);
-    return new Date(date.getFullYear(), date.getMonth(), date.getDate());
-  };
-  const first = startOf(games.reduce((min, game) => Math.min(min, game.time), Infinity));
-  const lastGame = startOf(games.reduce((max, game) => Math.max(max, game.time), -Infinity));
+  const first = dayStartOf(games.reduce((min, game) => Math.min(min, game.time), Infinity));
+  const lastGame = dayStartOf(games.reduce((max, game) => Math.max(max, game.time), -Infinity));
   // A finished act ends at its last game; the current act and Overall run to today.
   const end = act === "overall" || isDefaultActCode(act) ? todayStart : lastGame;
 
@@ -2063,8 +2073,12 @@ function buildGameDays(games, rangeKey, act) {
     from.setDate(from.getDate() - (range.days - 1));
     if (from > start) start = from;
   }
+  return { start, end };
+}
+
+function buildGameDays(games, win) {
   const days = new Map();
-  for (let d = new Date(start); d <= end; d.setDate(d.getDate() + 1)) {
+  for (let d = new Date(win.start); d <= win.end; d.setDate(d.getDate() + 1)) {
     days.set(dayKey(d), { date: new Date(d), solo: 0, group: 0, total: 0 });
   }
   games.forEach((game) => {
@@ -2076,37 +2090,11 @@ function buildGameDays(games, rangeKey, act) {
   return [...days.values()];
 }
 
-async function drawGroupActivity() {
-  const host = document.getElementById("groupActivity");
-  if (!host) return;
+/* ----- games per day chart ----- */
 
-  const act = currentAct;
-  const seq = ++groupActivitySeq;
-  const log = await loadGroupLog(act);
-  if (seq !== groupActivitySeq) return; // a newer draw (act or range change) took over
-
-  const games = collectGames(log, act);
-  const days = buildGameDays(games, groupActivityRange, act);
-  const short = (date) => date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
-  const head = `
-    <div class="gd-head">
-      <h3>Games per day <small>${escapeHtml(getActLabel(act))}</small></h3>
-      <div class="rr-ranges" role="group" aria-label="Time range">
-        ${GROUP_RANGES.map((item) => `<button type="button" class="rr-range gd-range" data-range="${item.key}" aria-pressed="${item.key === groupActivityRange}">${item.label}</button>`).join("")}
-      </div>
-    </div>`;
-
-  if (!days.length) {
-    const message = act === "overall" || isDefaultActCode(act)
-      ? "No games tracked yet. This fills in from the next update."
-      : "No games were tracked for this act.";
-    host.innerHTML = `${head}<p class="highlight-empty">${message}</p>`;
-    return;
-  }
-
+function drawGamesChart(host, days) {
   const total = days.reduce((sum, d) => sum + d.total, 0);
-  const busiest = days.reduce((best, d) => (d.total > best.total ? d : best), days[0]);
-  const missingActs = act === "overall" && actsConfig.acts.some((item) => !isDefaultActCode(item.code) && !item.daily);
+  const short = (date) => date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
 
   const width = 760;
   const height = 200;
@@ -2143,8 +2131,7 @@ async function drawGroupActivity() {
     : "")).join("");
 
   host.innerHTML = `
-    ${head}
-    <p class="gd-summary">${total} unique ${total === 1 ? "game" : "games"}, ${(total / days.length).toFixed(1)} per day${busiest.total ? `, busiest ${escapeHtml(short(busiest.date))} (${busiest.total})` : ""}${missingActs ? ". Acts before tracking began aren't included" : ""}</p>
+    <h3 class="dt-chart-title">Games per day</h3>
     <div class="rr-chart-wrap">
       <svg class="rr-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="Unique games per day, ${total} in total">
         ${gridLines}
@@ -2187,22 +2174,285 @@ async function drawGroupActivity() {
   hit.addEventListener("pointerleave", hide);
 }
 
-function renderGroupActivity(anchor) {
-  let host = document.getElementById("groupActivity");
-  if (!host) {
-    host = document.createElement("section");
-    host.id = "groupActivity";
-    host.className = "group-activity";
-    anchor.insertAdjacentElement("afterend", host);
-    host.addEventListener("click", (event) => {
-      const button = event.target.closest(".gd-range");
-      if (!button) return;
-      groupActivityRange = button.dataset.range;
-      drawGroupActivity();
-    });
-  }
-  drawGroupActivity();
+/* ----- maps played ----- */
+
+// Loading screens from the Valorant wiki. A light thumbnail is tried first, then the
+// 1600px one, then valorant-api.com's banner for the map. If none load, the row has no image.
+const MAP_IMAGE_WIDTHS = [480, 1600];
+
+function mapImageSources(name) {
+  const file = encodeURIComponent(`Loading_Screen_${name.replace(/ /g, "_")}.png`);
+  return MAP_IMAGE_WIDTHS.map((width) => `https://wiki.playvalorant.com/en-us/images/thumb/${file}/${width}px-${file}`);
 }
+
+let mapBannersPromise = null;
+function loadMapBanners() {
+  if (!mapBannersPromise) {
+    mapBannersPromise = fetch("https://valorant-api.com/v1/maps")
+      .then((response) => (response.ok ? response.json() : null))
+      .then((json) => new Map((json?.data || [])
+        .map((item) => [item.displayName, item.listViewIcon || item.splash])
+        .filter(([, url]) => url)))
+      .catch(() => new Map());
+  }
+  return mapBannersPromise;
+}
+
+function bindMapImages(root) {
+  root.querySelectorAll(".dt-map-img").forEach((img) => {
+    const sources = mapImageSources(img.dataset.map);
+    let step = 0;
+    img.addEventListener("error", async () => {
+      step += 1;
+      if (step < sources.length) {
+        img.src = sources[step];
+        return;
+      }
+      if (step === sources.length) {
+        const url = (await loadMapBanners()).get(img.dataset.map);
+        if (url) {
+          img.src = url;
+          return;
+        }
+      }
+      img.remove();
+    });
+  });
+}
+
+function mapsWidget(games) {
+  const counts = new Map();
+  games.forEach((game) => {
+    if (game.map) counts.set(game.map, (counts.get(game.map) || 0) + 1);
+  });
+  const rows = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  if (!rows.length) return `<p class="highlight-empty">No map data yet</p>`;
+  const total = rows.reduce((sum, [, n]) => sum + n, 0);
+  const top = rows[0][1];
+  return `
+    <ol class="dt-maps">
+      ${rows.map(([name, n]) => `
+        <li class="dt-map">
+          <img class="dt-map-img" src="${escapeHtml(mapImageSources(name)[0])}" data-map="${escapeHtml(name)}" alt="" loading="lazy" referrerpolicy="no-referrer">
+          <div class="dt-map-text">
+            <strong>${escapeHtml(name)}</strong>
+            <span>${n} ${n === 1 ? "game" : "games"}, ${Math.round((n / total) * 100)}%</span>
+          </div>
+          <i class="dt-map-bar" style="width:${((n / top) * 100).toFixed(0)}%"></i>
+        </li>
+      `).join("")}
+    </ol>
+  `;
+}
+
+/* ----- when you play ----- */
+
+function whenWidget(games) {
+  const grid = Array.from({ length: 7 }, () => Array(24).fill(0));
+  games.forEach((game) => {
+    const date = new Date(game.time);
+    grid[(date.getDay() + 6) % 7][date.getHours()] += 1;
+  });
+  const max = Math.max(...grid.flat());
+  if (!max) return `<p class="highlight-empty">No games yet</p>`;
+
+  const dayTotals = grid.map((row) => row.reduce((sum, n) => sum + n, 0));
+  const hourTotals = Array.from({ length: 24 }, (_, hour) => grid.reduce((sum, row) => sum + row[hour], 0));
+  const bestDay = dayTotals.indexOf(Math.max(...dayTotals));
+  const bestHour = hourTotals.indexOf(Math.max(...hourTotals));
+  const hourText = (hour) => `${String(hour).padStart(2, "0")}:00`;
+
+  const header = Array.from({ length: 24 }, (_, hour) => `<span class="dt-hour">${hour % 6 === 0 ? hour : ""}</span>`).join("");
+  const rows = grid.map((row, day) => `
+    <span class="dt-day">${WEEKDAYS[day]}</span>
+    ${row.map((n, hour) => `<i class="${n ? "" : "is-empty"}" style="--v:${(n / max).toFixed(2)}" title="${WEEKDAYS[day]} ${hourText(hour)}, ${n} ${n === 1 ? "game" : "games"}"></i>`).join("")}
+  `).join("");
+
+  return `
+    <div class="dt-heat" role="img" aria-label="Games by weekday and hour">
+      <span></span>${header}
+      ${rows}
+    </div>
+    <p class="dt-caption">${WEEKDAYS[bestDay]} is the busiest day (${dayTotals[bestDay]} games). Most games start around ${hourText(bestHour)}. Your local time.</p>
+  `;
+}
+
+/* ----- who plays together ----- */
+
+// Counts tracked players in the same match, which is nearly always the same team.
+function togetherWidget(games) {
+  const pairs = new Map();
+  let withFriends = 0;
+  games.forEach((game) => {
+    const names = [...game.players].sort();
+    if (names.length > 1) withFriends += 1;
+    for (let i = 0; i < names.length; i++) {
+      for (let j = i + 1; j < names.length; j++) {
+        const key = `${names[i]}\u0000${names[j]}`;
+        pairs.set(key, (pairs.get(key) || 0) + 1);
+      }
+    }
+  });
+  const rows = [...pairs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+  if (!rows.length) return `<p class="highlight-empty">No games with more than one of you yet</p>`;
+  const top = rows[0][1];
+  return `
+    <p class="dt-caption">${withFriends} of ${games.length} games had two or more of you.</p>
+    <ol class="dt-pairs">
+      ${rows.map(([key, n]) => {
+        const [a, b] = key.split("\u0000");
+        return `
+          <li>
+            <span>${escapeHtml(a)} + ${escapeHtml(b)}</span>
+            <strong>${n}</strong>
+            <i style="width:${((n / top) * 100).toFixed(0)}%"></i>
+          </li>
+        `;
+      }).join("")}
+    </ol>
+  `;
+}
+
+// Delete a line here to drop a tile.
+const DETAILS_WIDGETS = [
+  { key: "maps", title: "Maps played", render: mapsWidget },
+  { key: "when", title: "When you play", render: whenWidget },
+  { key: "together", title: "Who plays together", render: togetherWidget },
+];
+
+/* ----- section shell and drawing ----- */
+
+// Clones the Highlights bar so the new section matches it, then renames its ids.
+function ensureDetailsShell() {
+  let section = document.getElementById("details");
+  if (section) return section;
+  const template = document.querySelector(".highlights");
+  if (!template) return null;
+
+  section = template.cloneNode(true);
+  section.id = "details";
+  section.hidden = false;
+  section.classList.remove("is-open");
+
+  const ids = {
+    highlightsToggle: "detailsToggle",
+    highlightsPanel: "detailsPanel",
+    highlightsTeaser: "detailsTeaser",
+    highlightsNote: "detailsNote",
+    highlightGrid: "detailsGrid",
+  };
+  Object.entries(ids).forEach(([from, to]) => {
+    const element = section.querySelector(`#${from}`);
+    if (element) element.id = to;
+  });
+
+  const toggle = section.querySelector("#detailsToggle");
+  const panel = section.querySelector("#detailsPanel");
+  const grid = section.querySelector("#detailsGrid");
+  if (!toggle || !panel || !grid) return null;
+
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.setAttribute("aria-controls", "detailsPanel");
+  panel.hidden = true;
+
+  // Title text on the bar: "Highlights" becomes "Details".
+  const walker = document.createTreeWalker(toggle, NodeFilter.SHOW_TEXT);
+  for (let node = walker.nextNode(); node; node = walker.nextNode()) {
+    if (/highlights/i.test(node.nodeValue)) node.nodeValue = node.nodeValue.replace(/highlights/i, "Details");
+  }
+  const teaser = section.querySelector("#detailsTeaser");
+  if (teaser) teaser.textContent = "Games per day, maps played, when you play, who plays together";
+
+  grid.innerHTML = "";
+  grid.classList.add("dt-grid");
+  if (!section.querySelector("#detailsNote")) {
+    grid.insertAdjacentHTML("beforebegin", `<p id="detailsNote" class="gd-summary"></p>`);
+  }
+  grid.insertAdjacentHTML("beforebegin", `
+    <div id="detailsControls" class="dt-controls"></div>
+    <div id="detailsChart" class="group-activity"></div>
+  `);
+
+  toggle.addEventListener("click", () => {
+    const open = toggle.getAttribute("aria-expanded") !== "true";
+    toggle.setAttribute("aria-expanded", String(open));
+    panel.hidden = !open;
+    section.classList.toggle("is-open", open);
+    detailsOpen = open;
+    if (open) drawDetails();
+  });
+  section.addEventListener("click", (event) => {
+    const button = event.target.closest(".dt-range");
+    if (!button) return;
+    detailsRange = button.dataset.range;
+    drawDetails();
+  });
+
+  template.insertAdjacentElement("afterend", section);
+  return section;
+}
+
+async function drawDetails() {
+  const section = ensureDetailsShell();
+  if (!section || !detailsOpen) return;
+
+  const act = currentAct;
+  const seq = ++detailsSeq;
+  const log = await loadGroupLog(act);
+  if (seq !== detailsSeq) return; // a newer draw (act or range change) took over
+
+  const note = section.querySelector("#detailsNote");
+  const controls = section.querySelector("#detailsControls");
+  const chart = section.querySelector("#detailsChart");
+  const grid = section.querySelector("#detailsGrid");
+
+  controls.innerHTML = `
+    <div class="rr-ranges" role="group" aria-label="Time range">
+      ${DETAILS_RANGES.map((item) => `<button type="button" class="rr-range dt-range" data-range="${item.key}" aria-pressed="${item.key === detailsRange}">${item.label}</button>`).join("")}
+    </div>
+  `;
+
+  const allGames = collectGames(log, act);
+  const win = rangeWindow(allGames, detailsRange, act);
+  if (!win) {
+    note.textContent = `${getActLabel(act)}: no games tracked`;
+    chart.innerHTML = `<p class="highlight-empty">${act === "overall" || isDefaultActCode(act)
+      ? "No games tracked yet. This fills in from the next update."
+      : "No games were tracked for this act."}</p>`;
+    grid.innerHTML = "";
+    return;
+  }
+
+  const games = allGames.filter((game) => {
+    const day = dayStartOf(game.time);
+    return day >= win.start && day <= win.end;
+  });
+  const days = buildGameDays(games, win);
+  const total = games.length;
+  const busiest = days.reduce((best, d) => (d.total > best.total ? d : best), days[0]);
+  const short = (date) => date.toLocaleDateString(undefined, { day: "numeric", month: "short" });
+  const missingActs = act === "overall" && actsConfig.acts.some((item) => !isDefaultActCode(item.code) && !item.daily);
+
+  note.textContent = `${getActLabel(act)}: ${total} unique ${total === 1 ? "game" : "games"}, ${(total / days.length).toFixed(1)} per day`
+    + `${busiest.total ? `, busiest ${short(busiest.date)} (${busiest.total})` : ""}`
+    + `${missingActs ? ". Acts before tracking began aren't included" : ""}`;
+
+  drawGamesChart(chart, days);
+
+  grid.innerHTML = DETAILS_WIDGETS.map((widget) => `
+    <article class="highlight-tile dt-tile dt-${widget.key}">
+      <header><h3>${escapeHtml(widget.title)}</h3></header>
+      ${widget.render(games, act)}
+    </article>
+  `).join("");
+  bindMapImages(grid);
+}
+
+function renderDetails() {
+  ensureDetailsShell();
+  drawDetails();
+}
+
 
 
 
