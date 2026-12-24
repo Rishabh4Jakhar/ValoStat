@@ -2174,6 +2174,66 @@ function drawGamesChart(host, days) {
   hit.addEventListener("pointerleave", hide);
 }
 
+/* ----- shared bits ----- */
+
+const shortDate = (time) => new Date(time).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+const gamesText = (n) => `${n} ${n === 1 ? "game" : "games"}`;
+// Whole percent with a % sign; "<1%" instead of "0%" when there is at least one game.
+const percentOf = (n, total) => {
+  const value = total ? Math.round((n / total) * 100) : 0;
+  return n && !value ? "<1%" : `${value}%`;
+};
+
+// Tiles hold elements with data-tip (title) and data-tip2 (detail). Heat map cells are
+// found from the pointer position, so hover works whatever the page's CSS does to them.
+function bindTips(grid) {
+  grid.querySelectorAll(".dt-tile").forEach((tile) => {
+    const tip = tile.querySelector(".dt-tip");
+    if (!tip) return;
+    const cells = [...tile.querySelectorAll(".dt-heat i[data-tip]")];
+    let hot = null;
+
+    const hide = () => {
+      tip.hidden = true;
+      if (hot) hot.classList.remove("is-hot");
+      hot = null;
+    };
+    const findTarget = (event) => {
+      if (cells.length === 168) {
+        const first = cells[0].getBoundingClientRect();
+        const last = cells[167].getBoundingClientRect();
+        const col = Math.floor((event.clientX - first.left) / ((last.right - first.left) / 24));
+        const row = Math.floor((event.clientY - first.top) / ((last.bottom - first.top) / 7));
+        if (col >= 0 && col < 24 && row >= 0 && row < 7) return cells[row * 24 + col];
+      }
+      return event.target?.closest ? event.target.closest("[data-tip]") : null;
+    };
+    const show = (event) => {
+      const target = findTarget(event);
+      if (!target) { hide(); return; }
+      if (hot !== target) {
+        if (hot) hot.classList.remove("is-hot");
+        hot = target;
+        hot.classList.add("is-hot");
+      }
+      tip.innerHTML = `<span>${escapeHtml(target.dataset.tip)}</span><strong>${escapeHtml(target.dataset.tip2 || "")}</strong>`;
+      tip.hidden = false;
+      const rect = target.getBoundingClientRect();
+      const tileRect = tile.getBoundingClientRect();
+      const width = tip.offsetWidth;
+      const height = tip.offsetHeight;
+      const left = Math.min(Math.max(rect.left + rect.width / 2 - tileRect.left, width / 2 + 6), tileRect.width - width / 2 - 6);
+      let top = rect.top - tileRect.top - height - 8;
+      if (top < 6) top = rect.bottom - tileRect.top + 8;
+      tip.style.left = `${left}px`;
+      tip.style.top = `${top}px`;
+    };
+    tile.addEventListener("pointermove", show);
+    tile.addEventListener("pointerdown", show);
+    tile.addEventListener("pointerleave", hide);
+  });
+}
+
 /* ----- maps played ----- */
 
 // Loading screens from the Valorant wiki. A light thumbnail is tried first, then the
@@ -2221,24 +2281,28 @@ function bindMapImages(root) {
 }
 
 function mapsWidget(games) {
-  const counts = new Map();
+  const stats = new Map();
   games.forEach((game) => {
-    if (game.map) counts.set(game.map, (counts.get(game.map) || 0) + 1);
+    if (!game.map) return;
+    const entry = stats.get(game.map) || { n: 0, last: 0 };
+    entry.n += 1;
+    entry.last = Math.max(entry.last, game.time);
+    stats.set(game.map, entry);
   });
-  const rows = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const rows = [...stats.entries()].sort((a, b) => b[1].n - a[1].n || a[0].localeCompare(b[0]));
   if (!rows.length) return `<p class="highlight-empty">No map data yet</p>`;
-  const total = rows.reduce((sum, [, n]) => sum + n, 0);
-  const top = rows[0][1];
+  const total = rows.reduce((sum, [, entry]) => sum + entry.n, 0);
+  const top = rows[0][1].n;
   return `
     <ol class="dt-maps">
-      ${rows.map(([name, n]) => `
-        <li class="dt-map">
+      ${rows.map(([name, entry]) => `
+        <li class="dt-map" data-tip="${escapeHtml(name)}" data-tip2="${escapeHtml(`${gamesText(entry.n)}, ${percentOf(entry.n, total)}, last played ${shortDate(entry.last)}`)}">
           <img class="dt-map-img" src="${escapeHtml(mapImageSources(name)[0])}" data-map="${escapeHtml(name)}" alt="" loading="lazy" referrerpolicy="no-referrer">
           <div class="dt-map-text">
             <strong>${escapeHtml(name)}</strong>
-            <span>${n} ${n === 1 ? "game" : "games"}, ${Math.round((n / total) * 100)}%</span>
+            <span>${gamesText(entry.n)}, ${percentOf(entry.n, total)}</span>
           </div>
-          <i class="dt-map-bar" style="width:${((n / top) * 100).toFixed(0)}%"></i>
+          <i class="dt-map-bar" style="width:${((entry.n / top) * 100).toFixed(0)}%"></i>
         </li>
       `).join("")}
     </ol>
@@ -2256,16 +2320,17 @@ function whenWidget(games) {
   const max = Math.max(...grid.flat());
   if (!max) return `<p class="highlight-empty">No games yet</p>`;
 
+  const total = games.length;
   const dayTotals = grid.map((row) => row.reduce((sum, n) => sum + n, 0));
   const hourTotals = Array.from({ length: 24 }, (_, hour) => grid.reduce((sum, row) => sum + row[hour], 0));
   const bestDay = dayTotals.indexOf(Math.max(...dayTotals));
   const bestHour = hourTotals.indexOf(Math.max(...hourTotals));
-  const hourText = (hour) => `${String(hour).padStart(2, "0")}:00`;
+  const hourText = (hour) => `${String(hour % 24).padStart(2, "0")}:00`;
 
   const header = Array.from({ length: 24 }, (_, hour) => `<span class="dt-hour">${hour % 6 === 0 ? hour : ""}</span>`).join("");
   const rows = grid.map((row, day) => `
     <span class="dt-day">${WEEKDAYS[day]}</span>
-    ${row.map((n, hour) => `<i class="${n ? "" : "is-empty"}" style="--v:${(n / max).toFixed(2)}" title="${WEEKDAYS[day]} ${hourText(hour)}, ${n} ${n === 1 ? "game" : "games"}"></i>`).join("")}
+    ${row.map((n, hour) => `<i class="${n ? "" : "is-empty"}" style="--v:${(n / max).toFixed(2)}" data-tip="${WEEKDAYS[day]} ${hourText(hour)} to ${hourText(hour + 1)}" data-tip2="${n ? `${gamesText(n)}, ${percentOf(n, total)} of all` : "No games"}"></i>`).join("")}
   `).join("");
 
   return `
@@ -2273,39 +2338,55 @@ function whenWidget(games) {
       <span></span>${header}
       ${rows}
     </div>
-    <p class="dt-caption">${WEEKDAYS[bestDay]} is the busiest day (${dayTotals[bestDay]} games). Most games start around ${hourText(bestHour)}. Your local time.</p>
+    <div class="dt-scale"><span>Fewer</span><i></i><span>More</span></div>
+    <p class="dt-caption">${WEEKDAYS[bestDay]} is the busiest day (${gamesText(dayTotals[bestDay])}). Most games start around ${hourText(bestHour)}. Your local time.</p>
   `;
 }
 
 /* ----- who plays together ----- */
 
 // Counts tracked players in the same match, which is nearly always the same team.
+const SIZE_NAMES = ["Solo", "Duo", "Trio", "Four", "Five+"];
+
 function togetherWidget(games) {
   const pairs = new Map();
+  const sizes = [0, 0, 0, 0, 0];
   let withFriends = 0;
   games.forEach((game) => {
     const names = [...game.players].sort();
+    sizes[Math.min(names.length, 5) - 1] += 1;
     if (names.length > 1) withFriends += 1;
     for (let i = 0; i < names.length; i++) {
       for (let j = i + 1; j < names.length; j++) {
         const key = `${names[i]}\u0000${names[j]}`;
-        pairs.set(key, (pairs.get(key) || 0) + 1);
+        const entry = pairs.get(key) || { n: 0, last: 0 };
+        entry.n += 1;
+        entry.last = Math.max(entry.last, game.time);
+        pairs.set(key, entry);
       }
     }
   });
-  const rows = [...pairs.entries()].sort((a, b) => b[1] - a[1]).slice(0, 8);
+  const rows = [...pairs.entries()].sort((a, b) => b[1].n - a[1].n).slice(0, 8);
+  const total = games.length;
   if (!rows.length) return `<p class="highlight-empty">No games with more than one of you yet</p>`;
-  const top = rows[0][1];
+  const top = rows[0][1].n;
+
+  const segments = sizes.map((n, i) => (n ? `<i class="dt-size dt-size-${i + 1}" style="flex:${n}" data-tip="${SIZE_NAMES[i]}" data-tip2="${gamesText(n)}, ${percentOf(n, total)} of games"></i>` : "")).join("");
+  const key = sizes.map((n, i) => (n ? `<span><b class="dt-size-${i + 1}"></b>${SIZE_NAMES[i]} ${percentOf(n, total)}</span>` : "")).join("");
+
   return `
-    <p class="dt-caption">${withFriends} of ${games.length} games had two or more of you.</p>
+    <p class="dt-caption dt-caption-top">${withFriends} of ${total} games had two or more of you.</p>
+    <div class="dt-sizes" aria-label="Tracked players per game">${segments}</div>
+    <p class="dt-sizes-key">${key}</p>
+    <h4 class="dt-sub">Most frequent pairs</h4>
     <ol class="dt-pairs">
-      ${rows.map(([key, n]) => {
-        const [a, b] = key.split("\u0000");
+      ${rows.map(([pair, entry], index) => {
+        const [a, b] = pair.split("\u0000");
         return `
-          <li>
-            <span>${escapeHtml(a)} + ${escapeHtml(b)}</span>
-            <strong>${n}</strong>
-            <i style="width:${((n / top) * 100).toFixed(0)}%"></i>
+          <li class="dt-pair" style="--w:${((entry.n / top) * 100).toFixed(0)}%" data-tip="${escapeHtml(`${a} + ${b}`)}" data-tip2="${escapeHtml(`${gamesText(entry.n)} together, last ${shortDate(entry.last)}`)}">
+            <span class="dt-rank">${index + 1}</span>
+            <span class="dt-names">${escapeHtml(a)} <em>+</em> ${escapeHtml(b)}</span>
+            <strong>${entry.n}</strong>
           </li>
         `;
       }).join("")}
@@ -2440,19 +2521,20 @@ async function drawDetails() {
   drawGamesChart(chart, days);
 
   grid.innerHTML = DETAILS_WIDGETS.map((widget) => `
-    <article class="highlight-tile dt-tile dt-${widget.key}">
+    <article class="highlight-tile dt-tile dt-tile-${widget.key}">
       <header><h3>${escapeHtml(widget.title)}</h3></header>
       ${widget.render(games, act)}
+      <div class="dt-tip" hidden></div>
     </article>
   `).join("");
   bindMapImages(grid);
+  bindTips(grid);
 }
 
 function renderDetails() {
   ensureDetailsShell();
   drawDetails();
 }
-
 
 
 
