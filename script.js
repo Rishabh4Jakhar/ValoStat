@@ -2176,7 +2176,7 @@ function drawGamesChart(host, days) {
 
 /* ----- shared bits ----- */
 
-const shortDate = (time) => new Date(time).toLocaleDateString(undefined, { day: "numeric", month: "short" });
+const detailsDate = (time) => new Date(time).toLocaleDateString(undefined, { day: "numeric", month: "short" });
 const gamesText = (n) => `${n} ${n === 1 ? "game" : "games"}`;
 // Whole percent with a % sign; "<1%" instead of "0%" when there is at least one game.
 const percentOf = (n, total) => {
@@ -2296,7 +2296,7 @@ function mapsWidget(games) {
   return `
     <ol class="dt-maps">
       ${rows.map(([name, entry]) => `
-        <li class="dt-map" data-tip="${escapeHtml(name)}" data-tip2="${escapeHtml(`${gamesText(entry.n)}, ${percentOf(entry.n, total)}, last played ${shortDate(entry.last)}`)}">
+        <li class="dt-map" data-tip="${escapeHtml(name)}" data-tip2="${escapeHtml(`${gamesText(entry.n)}, ${percentOf(entry.n, total)}, last played ${detailsDate(entry.last)}`)}">
           <img class="dt-map-img" src="${escapeHtml(mapImageSources(name)[0])}" data-map="${escapeHtml(name)}" alt="" loading="lazy" referrerpolicy="no-referrer">
           <div class="dt-map-text">
             <strong>${escapeHtml(name)}</strong>
@@ -2383,7 +2383,7 @@ function togetherWidget(games) {
       ${rows.map(([pair, entry], index) => {
         const [a, b] = pair.split("\u0000");
         return `
-          <li class="dt-pair" style="--w:${((entry.n / top) * 100).toFixed(0)}%" data-tip="${escapeHtml(`${a} + ${b}`)}" data-tip2="${escapeHtml(`${gamesText(entry.n)} together, last ${shortDate(entry.last)}`)}">
+          <li class="dt-pair" style="--w:${((entry.n / top) * 100).toFixed(0)}%" data-tip="${escapeHtml(`${a} + ${b}`)}" data-tip2="${escapeHtml(`${gamesText(entry.n)} together, last ${detailsDate(entry.last)}`)}">
             <span class="dt-rank">${index + 1}</span>
             <span class="dt-names">${escapeHtml(a)} <em>+</em> ${escapeHtml(b)}</span>
             <strong>${entry.n}</strong>
