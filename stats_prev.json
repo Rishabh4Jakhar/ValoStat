@@ -18658,54 +18658,6 @@
         "team_mvp": false,
         "agent": "Phoenix",
         "map": "Corrode"
-      },
-      {
-        "match_id": "11b105ce-4837-464b-b402-079aab63bda6",
-        "t": "2026-12-27T14:18:58.202Z",
-        "result": "win",
-        "rounds_won": 16,
-        "rounds_lost": 14,
-        "kills": 33,
-        "deaths": 21,
-        "assists": 12,
-        "acs": 333.6,
-        "performance_score": 429.4,
-        "match_mvp": true,
-        "team_mvp": false,
-        "agent": "Raze",
-        "map": "Bind"
-      },
-      {
-        "match_id": "4d2bff00-7b3b-4587-85f1-a9b3160e4ae5",
-        "t": "2026-12-27T13:38:17.928Z",
-        "result": "win",
-        "rounds_won": 13,
-        "rounds_lost": 8,
-        "kills": 19,
-        "deaths": 12,
-        "assists": 5,
-        "acs": 244.7,
-        "performance_score": 321.8,
-        "match_mvp": true,
-        "team_mvp": false,
-        "agent": "Astra",
-        "map": "Abyss"
-      },
-      {
-        "match_id": "fbfd7f48-12b2-4986-aa4a-60a8f9d50a04",
-        "t": "2026-12-27T13:04:48.891Z",
-        "result": "win",
-        "rounds_won": 13,
-        "rounds_lost": 8,
-        "kills": 12,
-        "deaths": 13,
-        "assists": 10,
-        "acs": 162.8,
-        "performance_score": 258.4,
-        "match_mvp": false,
-        "team_mvp": false,
-        "agent": "Skye",
-        "map": "Bind"
       }
     ],
     "rr_history": [
@@ -39911,83 +39863,83 @@
     "banner_card_id": "bc813b8f-497b-db60-13ce-1f818cbdb865",
     "puuid": "a476ec7b-eb58-5e1f-9856-7917425d73fa",
     "rank": "Ascendant 1",
-    "rr": 24,
-    "elo": 1824,
+    "rr": 38,
+    "elo": 1838,
     "season": "e11a6",
-    "matches": 202,
-    "wins": 113,
-    "winrate": 55.9,
-    "matches_tracked": 201,
-    "avg_acs": 273.2,
-    "kd": 1.38,
+    "matches": 203,
+    "wins": 114,
+    "winrate": 56.2,
+    "matches_tracked": 202,
+    "avg_acs": 272.6,
+    "kd": 1.37,
     "kad": 1.76,
     "kast": 76.4,
-    "dd_delta": 47.1,
-    "acs_total": 1166658,
-    "rounds_total": 4270,
-    "kills_total": 4077,
-    "deaths_total": 2958,
-    "assists_total": 1129,
-    "kast_rounds_total": 3261,
-    "damage_delta_total": 201196,
-    "time_total": 406240838,
-    "headshots_total": 2987,
-    "bodyshots_total": 8129,
-    "legshots_total": 452,
+    "dd_delta": 46.8,
+    "acs_total": 1169549,
+    "rounds_total": 4291,
+    "kills_total": 4086,
+    "deaths_total": 2973,
+    "assists_total": 1138,
+    "kast_rounds_total": 3279,
+    "damage_delta_total": 200615,
+    "time_total": 408256245,
+    "headshots_total": 2993,
+    "bodyshots_total": 8168,
+    "legshots_total": 455,
     "hs_percent": 25.8,
-    "performance_score_total": 69580.826,
-    "performance_score_matches": 201,
-    "avg_performance_score": 346.17,
+    "performance_score_total": 69803.78,
+    "performance_score_matches": 202,
+    "avg_performance_score": 345.56,
     "performance_breakdown_totals": {
-      "damage": 36145.145166749215,
-      "trades": 44.09295142310014,
-      "assists": 53.13246427616295,
-      "utility_usage": 464.80842103167623,
+      "damage": 36251.04992865398,
+      "trades": 44.426284756433475,
+      "assists": 53.56103570473438,
+      "utility_usage": 467.14175436500955,
       "plants": 6.643425136319538,
       "defuses": 4.267514020618409,
-      "adjusted_kills": 195.97638817665623,
-      "adjusted_deaths": -135.62262307436637
+      "adjusted_kills": 196.4202691290372,
+      "adjusted_deaths": -136.31409926484255
     },
     "performance_breakdown_averages": {
-      "damage": 179.827,
-      "trades": 0.219,
-      "assists": 0.264,
-      "utility_usage": 2.312,
+      "damage": 179.461,
+      "trades": 0.22,
+      "assists": 0.265,
+      "utility_usage": 2.313,
       "plants": 0.033,
       "defuses": 0.021,
-      "adjusted_kills": 0.975,
+      "adjusted_kills": 0.972,
       "adjusted_deaths": -0.675
     },
     "performance_grades": {
       "merit": 67,
-      "pass": 85,
+      "pass": 86,
       "distinction": 49
     },
     "performance_ratings": {
       "combat": {
         "damage": {
           "double_up": 91,
-          "down": 14,
+          "down": 15,
           "up": 62,
           "neutral": 28,
           "double_down": 6
         },
         "death_impact": {
           "down": 38,
-          "neutral": 51,
+          "neutral": 52,
           "up": 47,
           "double_up": 49,
           "double_down": 16
         },
         "kill_impact": {
           "up": 64,
-          "down": 12,
+          "down": 13,
           "double_up": 94,
           "neutral": 26,
           "double_down": 5
         },
         "trades": {
-          "double_up": 68,
+          "double_up": 69,
           "down": 26,
           "neutral": 30,
           "up": 62,
@@ -39998,17 +39950,17 @@
         "assists": {
           "up": 68,
           "neutral": 42,
-          "double_up": 39,
+          "double_up": 40,
           "down": 36,
           "double_down": 16
         },
         "defuses": {
-          "neutral": 136,
+          "neutral": 137,
           "double_up": 64,
           "up": 1
         },
         "plants": {
-          "neutral": 113,
+          "neutral": 114,
           "up": 77,
           "double_up": 11
         },
@@ -40017,51 +39969,51 @@
           "down": 13,
           "up": 60,
           "double_down": 2,
-          "neutral": 31
+          "neutral": 32
         }
       }
     },
-    "enemy_rank_sum": 3126.133333333334,
-    "enemy_rank_matches": 201,
-    "enemy_rank_average_value": 15.55,
-    "lobby_rank_sum": 3134.4503968253966,
-    "lobby_rank_matches": 201,
-    "lobby_rank_average_value": 15.59,
-    "rank_delta_sum": -274.53,
-    "rank_delta_matches": 150,
-    "rank_delta_average": -1.83,
+    "enemy_rank_sum": 3144.333333333334,
+    "enemy_rank_matches": 202,
+    "enemy_rank_average_value": 15.57,
+    "lobby_rank_sum": 3152.9503968253966,
+    "lobby_rank_matches": 202,
+    "lobby_rank_average_value": 15.61,
+    "rank_delta_sum": -275.07,
+    "rank_delta_matches": 151,
+    "rank_delta_average": -1.82,
     "summary": {
-      "matches": 201,
-      "wins": 113,
+      "matches": 202,
+      "wins": 114,
       "losses": 87,
       "draws": 1,
-      "winrate": 56.2,
-      "rounds": 4270,
+      "winrate": 56.4,
+      "rounds": 4291,
       "round_winrate": 51.2,
-      "time_played_ms": 406240838,
-      "acs": 273.2,
-      "adr": 180.8,
-      "dd_delta": 47.1,
-      "kd": 1.38,
+      "time_played_ms": 408256245,
+      "acs": 272.6,
+      "adr": 180.4,
+      "dd_delta": 46.8,
+      "kd": 1.37,
       "kad": 1.76,
       "kast": 76.4,
       "hs_percent": 25.8,
-      "kills_per_match": 20.28,
+      "kills_per_match": 20.23,
       "deaths_per_match": 14.72,
-      "assists_per_match": 5.62,
+      "assists_per_match": 5.63,
       "kills_per_round": 0.95,
-      "first_bloods": 580,
-      "first_deaths": 322,
-      "opening_duel_winrate": 64.3,
+      "first_bloods": 581,
+      "first_deaths": 324,
+      "opening_duel_winrate": 64.2,
       "trade_kills": 751,
-      "traded_deaths": 571,
+      "traded_deaths": 578,
       "multikills": {
         "2k": 707,
         "3k": 309,
         "4k": 72,
         "5k": 17
       },
-      "clutches": 31,
+      "clutches": 32,
       "plants": 138,
       "defuses": 92,
       "match_mvps": 60,
@@ -40069,27 +40021,27 @@
       "ability_casts_per_round": {
         "grenade": 0.66,
         "ability_1": 0.59,
-        "ability_2": 0.95,
+        "ability_2": 0.94,
         "ultimate": 0.12
       },
       "ultimates_per_match": 2.59,
-      "avg_spent_per_round": 2817.0,
-      "avg_loadout_per_round": 3548.0,
-      "avg_performance_score": 346.17,
+      "avg_spent_per_round": 2815.0,
+      "avg_loadout_per_round": 3547.0,
+      "avg_performance_score": 345.56,
       "performance_breakdown_averages": {
-        "damage": 179.827,
-        "trades": 0.219,
-        "assists": 0.264,
-        "utility_usage": 2.312,
+        "damage": 179.461,
+        "trades": 0.22,
+        "assists": 0.265,
+        "utility_usage": 2.313,
         "plants": 0.033,
         "defuses": 0.021,
-        "adjusted_kills": 0.975,
+        "adjusted_kills": 0.972,
         "adjusted_deaths": -0.675
       },
-      "enemy_rank_average_value": 15.55,
-      "lobby_rank_average_value": 15.59,
-      "rank_delta_average": -1.83,
-      "rank_delta_matches": 150,
+      "enemy_rank_average_value": 15.57,
+      "lobby_rank_average_value": 15.61,
+      "rank_delta_average": -1.82,
+      "rank_delta_matches": 151,
       "maps": {
         "Lotus": {
           "matches": 36,
@@ -40152,58 +40104,58 @@
           "round_winrate": 46.8
         },
         "Corrode": {
-          "matches": 23,
-          "wins": 16,
+          "matches": 24,
+          "wins": 17,
           "losses": 7,
           "draws": 0,
-          "rounds": 485,
-          "rounds_won": 266,
-          "winrate": 69.6,
-          "round_winrate": 54.8
+          "rounds": 506,
+          "rounds_won": 279,
+          "winrate": 70.8,
+          "round_winrate": 55.1
         }
       }
     },
     "agents": {
       "Raze": {
-        "matches": 62,
-        "kills": 1296,
-        "deaths": 902,
-        "assists": 388,
-        "time_played_ms": 124300491,
+        "matches": 63,
+        "kills": 1305,
+        "deaths": 917,
+        "assists": 397,
+        "time_played_ms": 126315898,
         "headshot_percentage": 21.1,
-        "average_performance_score": 366.1,
+        "average_performance_score": 363.82,
         "summary": {
-          "matches": 62,
-          "wins": 39,
+          "matches": 63,
+          "wins": 40,
           "losses": 23,
           "draws": 0,
-          "winrate": 62.9,
-          "rounds": 1312,
-          "round_winrate": 52.3,
-          "time_played_ms": 124300491,
-          "acs": 290.3,
-          "adr": 192.9,
-          "dd_delta": 60.4,
-          "kd": 1.44,
-          "kad": 1.87,
-          "kast": 76.6,
+          "winrate": 63.5,
+          "rounds": 1333,
+          "round_winrate": 52.4,
+          "time_played_ms": 126315898,
+          "acs": 287.9,
+          "adr": 191.6,
+          "dd_delta": 59.0,
+          "kd": 1.42,
+          "kad": 1.86,
+          "kast": 76.7,
           "hs_percent": 21.1,
-          "kills_per_match": 20.9,
-          "deaths_per_match": 14.55,
-          "assists_per_match": 6.26,
-          "kills_per_round": 0.99,
-          "first_bloods": 187,
-          "first_deaths": 109,
-          "opening_duel_winrate": 63.2,
+          "kills_per_match": 20.71,
+          "deaths_per_match": 14.56,
+          "assists_per_match": 6.3,
+          "kills_per_round": 0.98,
+          "first_bloods": 188,
+          "first_deaths": 111,
+          "opening_duel_winrate": 62.9,
           "trade_kills": 230,
-          "traded_deaths": 164,
+          "traded_deaths": 171,
           "multikills": {
             "2k": 217,
             "3k": 97,
             "4k": 27,
             "5k": 6
           },
-          "clutches": 8,
+          "clutches": 9,
           "plants": 24,
           "defuses": 30,
           "match_mvps": 26,
@@ -40214,24 +40166,24 @@
             "ability_2": 0.97,
             "ultimate": 0.14
           },
-          "ultimates_per_match": 3.03,
-          "avg_spent_per_round": 2942.0,
-          "avg_loadout_per_round": 3570.0,
-          "avg_performance_score": 366.1,
+          "ultimates_per_match": 3.02,
+          "avg_spent_per_round": 2934.0,
+          "avg_loadout_per_round": 3567.0,
+          "avg_performance_score": 363.82,
           "performance_breakdown_averages": {
-            "damage": 190.39,
-            "trades": 0.225,
-            "assists": 0.294,
-            "utility_usage": 2.729,
-            "plants": 0.019,
-            "defuses": 0.023,
-            "adjusted_kills": 0.993,
-            "adjusted_deaths": -0.675
+            "damage": 189.049,
+            "trades": 0.227,
+            "assists": 0.296,
+            "utility_usage": 2.723,
+            "plants": 0.018,
+            "defuses": 0.022,
+            "adjusted_kills": 0.985,
+            "adjusted_deaths": -0.676
           },
-          "enemy_rank_average_value": 15.36,
-          "lobby_rank_average_value": 15.41,
-          "rank_delta_average": -1.82,
-          "rank_delta_matches": 49,
+          "enemy_rank_average_value": 15.4,
+          "lobby_rank_average_value": 15.46,
+          "rank_delta_average": -1.8,
+          "rank_delta_matches": 50,
           "maps": {
             "Bind": {
               "matches": 18,
@@ -40253,6 +40205,16 @@
               "winrate": 60.0,
               "round_winrate": 49.0
             },
+            "Corrode": {
+              "matches": 12,
+              "wins": 8,
+              "losses": 4,
+              "draws": 0,
+              "rounds": 245,
+              "rounds_won": 138,
+              "winrate": 66.7,
+              "round_winrate": 56.3
+            },
             "Haven": {
               "matches": 12,
               "wins": 6,
@@ -40262,16 +40224,6 @@
               "rounds_won": 127,
               "winrate": 50.0,
               "round_winrate": 49.4
-            },
-            "Corrode": {
-              "matches": 11,
-              "wins": 7,
-              "losses": 4,
-              "draws": 0,
-              "rounds": 224,
-              "rounds_won": 125,
-              "winrate": 63.6,
-              "round_winrate": 55.8
             },
             "Sunset": {
               "matches": 5,
@@ -40296,72 +40248,72 @@
           }
         },
         "totals": {
-          "matches": 62,
-          "wins": 39,
+          "matches": 63,
+          "wins": 40,
           "losses": 23,
           "draws": 0,
-          "rounds": 1312,
-          "rounds_won": 686,
-          "time_played_ms": 124300491,
-          "score": 380849,
-          "kills": 1296,
-          "deaths": 902,
-          "assists": 388,
-          "headshots": 909,
-          "bodyshots": 3221,
-          "legshots": 168,
-          "damage_dealt": 253136,
-          "damage_received": 173935,
-          "kast_rounds": 1005,
-          "first_bloods": 187,
-          "first_deaths": 109,
+          "rounds": 1333,
+          "rounds_won": 699,
+          "time_played_ms": 126315898,
+          "score": 383740,
+          "kills": 1305,
+          "deaths": 917,
+          "assists": 397,
+          "headshots": 915,
+          "bodyshots": 3260,
+          "legshots": 171,
+          "damage_dealt": 255390,
+          "damage_received": 176770,
+          "kast_rounds": 1023,
+          "first_bloods": 188,
+          "first_deaths": 111,
           "trade_kills": 230,
-          "traded_deaths": 164,
+          "traded_deaths": 171,
           "multikills_2k": 217,
           "multikills_3k": 97,
           "multikills_4k": 27,
           "aces": 6,
-          "clutches": 8,
+          "clutches": 9,
           "plants": 24,
           "defuses": 30,
           "match_mvps": 26,
           "team_mvps": 7,
-          "ability_grenade": 923,
-          "ability_1": 1201,
-          "ability_2": 1275,
-          "ability_ultimate": 188,
-          "economy_spent": 3859500,
-          "loadout_value": 4684300,
+          "ability_grenade": 928,
+          "ability_1": 1225,
+          "ability_2": 1293,
+          "ability_ultimate": 190,
+          "economy_spent": 3911600,
+          "loadout_value": 4755300,
           "afk_rounds": 0.6,
-          "performance_score_total": 22697.924340166308,
-          "performance_score_matches": 62,
-          "enemy_rank_sum": 952.15,
-          "enemy_rank_matches": 62,
-          "lobby_rank_sum": 955.4222222222223,
-          "lobby_rank_matches": 62,
-          "rank_delta_sum": -89.36000000000001,
-          "rank_delta_matches": 49,
+          "performance_score_total": 22920.879001315836,
+          "performance_score_matches": 63,
+          "enemy_rank_sum": 970.35,
+          "enemy_rank_matches": 63,
+          "lobby_rank_sum": 973.9222222222223,
+          "lobby_rank_matches": 63,
+          "rank_delta_sum": -89.9,
+          "rank_delta_matches": 50,
           "performance_breakdown_totals": {
-            "damage": 11804.17069221516,
-            "trades": 13.938458622822262,
-            "assists": 18.221273610178574,
-            "utility_usage": 169.20870321572804,
+            "damage": 11910.075454119922,
+            "trades": 14.271791956155596,
+            "assists": 18.64984503875,
+            "utility_usage": 171.54203654906138,
             "plants": 1.153033716406983,
             "defuses": 1.4033541687145803,
-            "adjusted_kills": 61.59491150725406,
-            "adjusted_deaths": -41.86866475011607
+            "adjusted_kills": 62.03879245963501,
+            "adjusted_deaths": -42.560140940592255
           },
           "performance_grades": {
             "distinction": 19,
             "merit": 25,
-            "pass": 18
+            "pass": 19
           },
           "performance_ratings": {
             "combat": {
               "damage": {
                 "double_up": 33,
                 "up": 18,
-                "down": 7,
+                "down": 8,
                 "neutral": 3,
                 "double_down": 1
               },
@@ -40369,45 +40321,45 @@
                 "up": 14,
                 "double_up": 15,
                 "down": 10,
-                "neutral": 18,
+                "neutral": 19,
                 "double_down": 5
               },
               "kill_impact": {
                 "double_up": 33,
                 "up": 16,
                 "neutral": 8,
-                "down": 3,
+                "down": 4,
                 "double_down": 2
               },
               "trades": {
                 "down": 10,
                 "neutral": 9,
                 "up": 19,
-                "double_up": 20,
+                "double_up": 21,
                 "double_down": 4
               }
             },
             "utility": {
               "assists": {
                 "up": 21,
-                "double_up": 17,
+                "double_up": 18,
                 "neutral": 15,
                 "double_down": 3,
                 "down": 6
               },
               "defuses": {
                 "double_up": 22,
-                "neutral": 40
+                "neutral": 41
               },
               "plants": {
                 "up": 19,
-                "neutral": 42,
+                "neutral": 43,
                 "double_up": 1
               },
               "utility_usage": {
                 "double_up": 42,
                 "up": 14,
-                "neutral": 4,
+                "neutral": 5,
                 "down": 2
               }
             }
@@ -40422,12 +40374,12 @@
               "rounds_won": 151
             },
             "Corrode": {
-              "matches": 11,
-              "wins": 7,
+              "matches": 12,
+              "wins": 8,
               "losses": 4,
               "draws": 0,
-              "rounds": 224,
-              "rounds_won": 125
+              "rounds": 245,
+              "rounds_won": 138
             },
             "Haven": {
               "matches": 12,
@@ -44899,91 +44851,91 @@
       }
     },
     "totals": {
-      "matches": 201,
-      "wins": 113,
+      "matches": 202,
+      "wins": 114,
       "losses": 87,
       "draws": 1,
-      "rounds": 4270,
-      "rounds_won": 2185,
-      "time_played_ms": 406240838,
-      "score": 1166658,
-      "kills": 4077,
-      "deaths": 2958,
-      "assists": 1129,
-      "headshots": 2987,
-      "bodyshots": 8129,
-      "legshots": 452,
-      "damage_dealt": 771819,
-      "damage_received": 570623,
-      "kast_rounds": 3261,
-      "first_bloods": 580,
-      "first_deaths": 322,
+      "rounds": 4291,
+      "rounds_won": 2198,
+      "time_played_ms": 408256245,
+      "score": 1169549,
+      "kills": 4086,
+      "deaths": 2973,
+      "assists": 1138,
+      "headshots": 2993,
+      "bodyshots": 8168,
+      "legshots": 455,
+      "damage_dealt": 774073,
+      "damage_received": 573458,
+      "kast_rounds": 3279,
+      "first_bloods": 581,
+      "first_deaths": 324,
       "trade_kills": 751,
-      "traded_deaths": 571,
+      "traded_deaths": 578,
       "multikills_2k": 707,
       "multikills_3k": 309,
       "multikills_4k": 72,
       "aces": 17,
-      "clutches": 31,
+      "clutches": 32,
       "plants": 138,
       "defuses": 92,
       "match_mvps": 60,
       "team_mvps": 29,
-      "ability_grenade": 2812,
-      "ability_1": 2519,
-      "ability_2": 4036,
-      "ability_ultimate": 521,
-      "economy_spent": 12026600,
-      "loadout_value": 15151250,
+      "ability_grenade": 2817,
+      "ability_1": 2543,
+      "ability_2": 4054,
+      "ability_ultimate": 523,
+      "economy_spent": 12078700,
+      "loadout_value": 15222250,
       "afk_rounds": 1.5,
-      "performance_score_total": 69580.82560782866,
-      "performance_score_matches": 201,
-      "enemy_rank_sum": 3126.133333333334,
-      "enemy_rank_matches": 201,
-      "lobby_rank_sum": 3134.4503968253966,
-      "lobby_rank_matches": 201,
-      "rank_delta_sum": -274.53000000000003,
-      "rank_delta_matches": 150,
+      "performance_score_total": 69803.7802689782,
+      "performance_score_matches": 202,
+      "enemy_rank_sum": 3144.333333333334,
+      "enemy_rank_matches": 202,
+      "lobby_rank_sum": 3152.9503968253966,
+      "lobby_rank_matches": 202,
+      "rank_delta_sum": -275.07000000000005,
+      "rank_delta_matches": 151,
       "performance_breakdown_totals": {
-        "damage": 36145.145166749215,
-        "trades": 44.09295142310014,
-        "assists": 53.13246427616295,
-        "utility_usage": 464.80842103167623,
+        "damage": 36251.04992865398,
+        "trades": 44.426284756433475,
+        "assists": 53.56103570473438,
+        "utility_usage": 467.14175436500955,
         "plants": 6.643425136319538,
         "defuses": 4.267514020618409,
-        "adjusted_kills": 195.97638817665623,
-        "adjusted_deaths": -135.62262307436637
+        "adjusted_kills": 196.4202691290372,
+        "adjusted_deaths": -136.31409926484255
       },
       "performance_grades": {
         "merit": 67,
-        "pass": 85,
+        "pass": 86,
         "distinction": 49
       },
       "performance_ratings": {
         "combat": {
           "damage": {
             "double_up": 91,
-            "down": 14,
+            "down": 15,
             "up": 62,
             "neutral": 28,
             "double_down": 6
           },
           "death_impact": {
             "down": 38,
-            "neutral": 51,
+            "neutral": 52,
             "up": 47,
             "double_up": 49,
             "double_down": 16
           },
           "kill_impact": {
             "up": 64,
-            "down": 12,
+            "down": 13,
             "double_up": 94,
             "neutral": 26,
             "double_down": 5
           },
           "trades": {
-            "double_up": 68,
+            "double_up": 69,
             "down": 26,
             "neutral": 30,
             "up": 62,
@@ -44994,17 +44946,17 @@
           "assists": {
             "up": 68,
             "neutral": 42,
-            "double_up": 39,
+            "double_up": 40,
             "down": 36,
             "double_down": 16
           },
           "defuses": {
-            "neutral": 136,
+            "neutral": 137,
             "double_up": 64,
             "up": 1
           },
           "plants": {
-            "neutral": 113,
+            "neutral": 114,
             "up": 77,
             "double_up": 11
           },
@@ -45013,7 +44965,7 @@
             "down": 13,
             "up": 60,
             "double_down": 2,
-            "neutral": 31
+            "neutral": 32
           }
         }
       },
@@ -45059,12 +45011,12 @@
           "rounds_won": 394
         },
         "Corrode": {
-          "matches": 23,
-          "wins": 16,
+          "matches": 24,
+          "wins": 17,
           "losses": 7,
           "draws": 0,
-          "rounds": 485,
-          "rounds_won": 266
+          "rounds": 506,
+          "rounds_won": 279
         },
         "Haven": {
           "matches": 25,
@@ -45080,7 +45032,7 @@
       {
         "id": "0497d585-42ad-61a7-42bc-189571f40e2c",
         "type": "clutches",
-        "count": 30,
+        "count": 31,
         "best_value": 2
       },
       {
@@ -45116,7 +45068,7 @@
       {
         "id": "3bc0563a-4fe9-a15c-0078-23a3408d64b5",
         "type": "trades",
-        "count": 49,
+        "count": 50,
         "best_value": 14
       },
       {
@@ -45146,34 +45098,34 @@
       {
         "id": "e43f9acb-448c-4aa1-1591-6db72c0b8dae",
         "type": "assists",
-        "count": 46,
+        "count": 47,
         "best_value": 16
       }
     ],
     "party": {
       "by_size": {
         "1": {
-          "matches": 40,
-          "wins": 19,
+          "matches": 41,
+          "wins": 20,
           "losses": 21,
           "draws": 0,
-          "rounds": 868,
-          "rounds_won": 412,
-          "time_played_ms": 81599341,
-          "score": 186910,
-          "kills": 625,
-          "deaths": 676,
-          "assists": 233,
-          "headshots": 446,
-          "bodyshots": 1525,
-          "legshots": 87,
-          "damage_dealt": 129054,
-          "damage_received": 126516,
-          "kast_rounds": 606,
-          "first_bloods": 93,
-          "first_deaths": 91,
-          "performance_score_total": 10541.086892865233,
-          "performance_score_matches": 40
+          "rounds": 889,
+          "rounds_won": 425,
+          "time_played_ms": 83614748,
+          "score": 189801,
+          "kills": 634,
+          "deaths": 691,
+          "assists": 242,
+          "headshots": 452,
+          "bodyshots": 1564,
+          "legshots": 90,
+          "damage_dealt": 131308,
+          "damage_received": 129351,
+          "kast_rounds": 624,
+          "first_bloods": 94,
+          "first_deaths": 93,
+          "performance_score_total": 10764.041554014762,
+          "performance_score_matches": 41
         },
         "2": {
           "matches": 3,
@@ -45922,6 +45874,30 @@
     },
     "recent_matches": [
       {
+        "match_id": "a1bc4b91-8142-40ee-adc5-a35b4fa2d086",
+        "started_at": "2026-12-29T14:40:16.817Z",
+        "map": "Corrode",
+        "agent": "Raze",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 8,
+        "kills": 9,
+        "deaths": 15,
+        "assists": 9,
+        "acs": 137.7,
+        "adr": 107.3,
+        "headshot_percent": 12.5,
+        "performance_score": 223.0,
+        "grade": "pass",
+        "match_mvp": false,
+        "team_mvp": false,
+        "lobby_rank_value": 18.5,
+        "enemy_rank_value": 18.2,
+        "rank_delta": -0.54,
+        "party_size": 1,
+        "party_with": []
+      },
+      {
         "match_id": "90679450-af98-4187-a8d3-305323837fef",
         "started_at": "2026-12-28T11:58:17.441Z",
         "map": "Abyss",
@@ -46157,35 +46133,25 @@
         "rank_delta": 0.23,
         "party_size": 1,
         "party_with": []
-      },
-      {
-        "match_id": "4f6d9c97-fc64-4e0c-92a1-5b21d28ca140",
-        "started_at": "2026-12-23T19:09:24.469Z",
-        "map": "Abyss",
-        "agent": "Hush",
-        "result": "loss",
-        "rounds_won": 4,
-        "rounds_lost": 13,
-        "kills": 13,
-        "deaths": 14,
-        "assists": 5,
-        "acs": 226.6,
-        "adr": 137.2,
-        "headshot_percent": 15.0,
-        "performance_score": 260.8,
-        "grade": "pass",
-        "match_mvp": false,
-        "team_mvp": true,
-        "lobby_rank_value": 19.1,
-        "enemy_rank_value": 19.4,
-        "rank_delta": 0.14,
-        "party_size": 5,
-        "party_with": [
-          "Advik"
-        ]
       }
     ],
     "match_log": [
+      {
+        "match_id": "a1bc4b91-8142-40ee-adc5-a35b4fa2d086",
+        "t": "2026-12-29T14:40:16.817Z",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 8,
+        "kills": 9,
+        "deaths": 15,
+        "assists": 9,
+        "acs": 137.7,
+        "performance_score": 223.0,
+        "match_mvp": false,
+        "team_mvp": false,
+        "agent": "Raze",
+        "map": "Corrode"
+      },
       {
         "match_id": "90679450-af98-4187-a8d3-305323837fef",
         "t": "2026-12-28T11:58:17.441Z",
@@ -46679,6 +46645,13 @@
         "rr": 24,
         "elo": 1824,
         "matches": 202
+      },
+      {
+        "t": "2026-12-29T18:58:33Z",
+        "rank": "Ascendant 1",
+        "rr": 38,
+        "elo": 1838,
+        "matches": 203
       }
     ],
     "processed_matches": [
@@ -46804,6 +46777,7 @@
       "9ded231e-9df0-48bf-91d3-77a785caa894",
       "a06ff64d-3587-4b45-a8ce-7551ea880e60",
       "a091232d-75b6-41ec-ab10-ced653835eb1",
+      "a1bc4b91-8142-40ee-adc5-a35b4fa2d086",
       "a3579c47-c937-403e-bdbf-5b9986751dfa",
       "a35a5396-e170-49fd-88e8-609709e96c0b",
       "a36aae67-5d83-4301-a06e-4f74155bf56e",
@@ -77441,84 +77415,84 @@
     "banner_card_id": "60a4bcbe-4bec-48a9-b9e2-ba9ed637acb2",
     "puuid": "96b356b1-b60e-545b-8f95-feae502a88d2",
     "rank": "Platinum 2",
-    "rr": 29,
-    "elo": 1329,
+    "rr": 14,
+    "elo": 1314,
     "season": "e11a6",
-    "matches": 59,
-    "wins": 34,
-    "winrate": 57.6,
-    "matches_tracked": 59,
-    "avg_acs": 228.1,
+    "matches": 62,
+    "wins": 35,
+    "winrate": 56.5,
+    "matches_tracked": 62,
+    "avg_acs": 230.7,
     "kd": 1.08,
     "kad": 1.51,
     "kast": 73.8,
-    "dd_delta": 4.5,
-    "acs_total": 285793,
-    "rounds_total": 1253,
-    "kills_total": 986,
-    "deaths_total": 916,
-    "assists_total": 393,
-    "kast_rounds_total": 925,
-    "damage_delta_total": 5596,
-    "time_total": 121523209,
-    "headshots_total": 520,
-    "bodyshots_total": 3006,
-    "legshots_total": 393,
-    "hs_percent": 13.3,
-    "performance_score_total": 16362.269,
-    "performance_score_matches": 59,
-    "avg_performance_score": 277.33,
+    "dd_delta": 6.2,
+    "acs_total": 304786,
+    "rounds_total": 1321,
+    "kills_total": 1050,
+    "deaths_total": 968,
+    "assists_total": 411,
+    "kast_rounds_total": 975,
+    "damage_delta_total": 8151,
+    "time_total": 128146882,
+    "headshots_total": 556,
+    "bodyshots_total": 3186,
+    "legshots_total": 411,
+    "hs_percent": 13.4,
+    "performance_score_total": 17343.776,
+    "performance_score_matches": 62,
+    "avg_performance_score": 279.74,
     "performance_breakdown_totals": {
-      "damage": 8599.06414210593,
-      "trades": 13.010663521915037,
-      "assists": 18.374970809802214,
-      "utility_usage": 110.7308799051564,
-      "plants": 1.7123874276738058,
-      "defuses": 1.2968736571829182,
-      "adjusted_kills": 47.88168661542229,
-      "adjusted_deaths": -42.60734973680357
+      "damage": 9148.316471298474,
+      "trades": 13.609524805558928,
+      "assists": 19.166119878125194,
+      "utility_usage": 115.22751551592245,
+      "plants": 1.7540540943404725,
+      "defuses": 1.387970965671531,
+      "adjusted_kills": 50.907143784159345,
+      "adjusted_deaths": -44.83600501630667
     },
     "performance_breakdown_averages": {
-      "damage": 145.747,
-      "trades": 0.221,
-      "assists": 0.311,
-      "utility_usage": 1.877,
-      "plants": 0.029,
+      "damage": 147.553,
+      "trades": 0.22,
+      "assists": 0.309,
+      "utility_usage": 1.859,
+      "plants": 0.028,
       "defuses": 0.022,
-      "adjusted_kills": 0.812,
-      "adjusted_deaths": -0.722
+      "adjusted_kills": 0.821,
+      "adjusted_deaths": -0.723
     },
     "performance_grades": {
-      "pass": 42,
+      "pass": 43,
       "distinction": 5,
-      "merit": 12
+      "merit": 14
     },
     "performance_ratings": {
       "combat": {
         "damage": {
           "double_down": 4,
-          "up": 22,
+          "up": 23,
           "down": 10,
           "neutral": 15,
-          "double_up": 8
+          "double_up": 10
         },
         "death_impact": {
-          "double_down": 10,
-          "neutral": 11,
-          "up": 16,
+          "double_down": 11,
+          "neutral": 12,
+          "up": 17,
           "down": 14,
           "double_up": 8
         },
         "kill_impact": {
           "double_down": 2,
-          "up": 25,
+          "up": 26,
           "down": 11,
           "neutral": 10,
-          "double_up": 11
+          "double_up": 13
         },
         "trades": {
-          "down": 10,
-          "double_up": 23,
+          "down": 12,
+          "double_up": 24,
           "up": 15,
           "neutral": 5,
           "double_down": 6
@@ -77526,101 +77500,111 @@
       },
       "utility": {
         "assists": {
-          "down": 7,
-          "double_up": 18,
-          "up": 24,
+          "down": 8,
+          "double_up": 19,
+          "up": 25,
           "neutral": 9,
           "double_down": 1
         },
         "defuses": {
-          "neutral": 35,
-          "double_up": 22,
+          "neutral": 36,
+          "double_up": 24,
           "up": 2
         },
         "plants": {
-          "neutral": 35,
-          "up": 21,
+          "neutral": 37,
+          "up": 22,
           "double_up": 3
         },
         "utility_usage": {
-          "neutral": 12,
+          "neutral": 14,
           "double_up": 5,
-          "down": 22,
+          "down": 23,
           "up": 15,
           "double_down": 5
         }
       }
     },
-    "enemy_rank_sum": 775.9999999999999,
-    "enemy_rank_matches": 59,
-    "enemy_rank_average_value": 13.15,
-    "lobby_rank_sum": 783.1666666666667,
-    "lobby_rank_matches": 59,
-    "lobby_rank_average_value": 13.27,
-    "rank_delta_sum": 4.49,
-    "rank_delta_matches": 58,
-    "rank_delta_average": 0.08,
+    "enemy_rank_sum": 813.3999999999999,
+    "enemy_rank_matches": 62,
+    "enemy_rank_average_value": 13.12,
+    "lobby_rank_sum": 820.0666666666667,
+    "lobby_rank_matches": 62,
+    "lobby_rank_average_value": 13.23,
+    "rank_delta_sum": 0.52,
+    "rank_delta_matches": 61,
+    "rank_delta_average": 0.01,
     "summary": {
-      "matches": 59,
-      "wins": 34,
-      "losses": 25,
+      "matches": 62,
+      "wins": 35,
+      "losses": 27,
       "draws": 0,
-      "winrate": 57.6,
-      "rounds": 1253,
-      "round_winrate": 52.3,
-      "time_played_ms": 121523209,
-      "acs": 228.1,
-      "adr": 146.5,
-      "dd_delta": 4.5,
+      "winrate": 56.5,
+      "rounds": 1321,
+      "round_winrate": 52.0,
+      "time_played_ms": 128146882,
+      "acs": 230.7,
+      "adr": 148.4,
+      "dd_delta": 6.2,
       "kd": 1.08,
       "kad": 1.51,
       "kast": 73.8,
-      "hs_percent": 13.3,
-      "kills_per_match": 16.71,
-      "deaths_per_match": 15.53,
-      "assists_per_match": 6.66,
+      "hs_percent": 13.4,
+      "kills_per_match": 16.94,
+      "deaths_per_match": 15.61,
+      "assists_per_match": 6.63,
       "kills_per_round": 0.79,
-      "first_bloods": 123,
-      "first_deaths": 112,
-      "opening_duel_winrate": 52.3,
-      "trade_kills": 179,
-      "traded_deaths": 196,
+      "first_bloods": 135,
+      "first_deaths": 116,
+      "opening_duel_winrate": 53.8,
+      "trade_kills": 190,
+      "traded_deaths": 205,
       "multikills": {
-        "2k": 192,
-        "3k": 50,
-        "4k": 14,
+        "2k": 207,
+        "3k": 53,
+        "4k": 15,
         "5k": 1
       },
       "clutches": 9,
-      "plants": 39,
-      "defuses": 27,
+      "plants": 40,
+      "defuses": 29,
       "match_mvps": 4,
-      "team_mvps": 8,
+      "team_mvps": 10,
       "ability_casts_per_round": {
         "grenade": 0.48,
-        "ability_1": 0.45,
-        "ability_2": 0.85,
+        "ability_1": 0.44,
+        "ability_2": 0.84,
         "ultimate": 0.1
       },
-      "ultimates_per_match": 2.03,
-      "avg_spent_per_round": 2819.0,
-      "avg_loadout_per_round": 3594.0,
-      "avg_performance_score": 277.33,
+      "ultimates_per_match": 2.06,
+      "avg_spent_per_round": 2806.0,
+      "avg_loadout_per_round": 3589.0,
+      "avg_performance_score": 279.74,
       "performance_breakdown_averages": {
-        "damage": 145.747,
-        "trades": 0.221,
-        "assists": 0.311,
-        "utility_usage": 1.877,
-        "plants": 0.029,
+        "damage": 147.553,
+        "trades": 0.22,
+        "assists": 0.309,
+        "utility_usage": 1.859,
+        "plants": 0.028,
         "defuses": 0.022,
-        "adjusted_kills": 0.812,
-        "adjusted_deaths": -0.722
+        "adjusted_kills": 0.821,
+        "adjusted_deaths": -0.723
       },
-      "enemy_rank_average_value": 13.15,
-      "lobby_rank_average_value": 13.27,
-      "rank_delta_average": 0.08,
-      "rank_delta_matches": 58,
+      "enemy_rank_average_value": 13.12,
+      "lobby_rank_average_value": 13.23,
+      "rank_delta_average": 0.01,
+      "rank_delta_matches": 61,
       "maps": {
+        "Corrode": {
+          "matches": 11,
+          "wins": 5,
+          "losses": 6,
+          "draws": 0,
+          "rounds": 256,
+          "rounds_won": 126,
+          "winrate": 45.5,
+          "round_winrate": 49.2
+        },
         "Sunset": {
           "matches": 11,
           "wins": 7,
@@ -77630,16 +77614,6 @@
           "rounds_won": 122,
           "winrate": 63.6,
           "round_winrate": 52.6
-        },
-        "Corrode": {
-          "matches": 10,
-          "wins": 5,
-          "losses": 5,
-          "draws": 0,
-          "rounds": 232,
-          "rounds_won": 115,
-          "winrate": 50.0,
-          "round_winrate": 49.6
         },
         "Lotus": {
           "matches": 10,
@@ -77652,14 +77626,14 @@
           "round_winrate": 54.1
         },
         "Bind": {
-          "matches": 8,
-          "wins": 8,
+          "matches": 9,
+          "wins": 9,
           "losses": 0,
           "draws": 0,
-          "rounds": 176,
-          "rounds_won": 105,
+          "rounds": 199,
+          "rounds_won": 118,
           "winrate": 100.0,
-          "round_winrate": 59.7
+          "round_winrate": 59.3
         },
         "Haven": {
           "matches": 8,
@@ -77682,86 +77656,86 @@
           "round_winrate": 52.0
         },
         "Summit": {
-          "matches": 5,
+          "matches": 6,
           "wins": 2,
-          "losses": 3,
+          "losses": 4,
           "draws": 0,
-          "rounds": 106,
-          "rounds_won": 54,
-          "winrate": 40.0,
-          "round_winrate": 50.9
+          "rounds": 127,
+          "rounds_won": 62,
+          "winrate": 33.3,
+          "round_winrate": 48.8
         }
       }
     },
     "agents": {
       "Hush": {
-        "matches": 14,
-        "kills": 232,
-        "deaths": 229,
-        "assists": 88,
-        "time_played_ms": 29103821,
-        "headshot_percentage": 12.1,
-        "average_performance_score": 262.08,
+        "matches": 15,
+        "kills": 254,
+        "deaths": 250,
+        "assists": 97,
+        "time_played_ms": 31304948,
+        "headshot_percentage": 12.4,
+        "average_performance_score": 268.39,
         "summary": {
-          "matches": 14,
+          "matches": 15,
           "wins": 7,
-          "losses": 7,
+          "losses": 8,
           "draws": 0,
-          "winrate": 50.0,
-          "rounds": 301,
-          "round_winrate": 51.2,
-          "time_played_ms": 29103821,
-          "acs": 221.1,
-          "adr": 142.7,
-          "dd_delta": -6.2,
-          "kd": 1.01,
+          "winrate": 46.7,
+          "rounds": 325,
+          "round_winrate": 50.8,
+          "time_played_ms": 31304948,
+          "acs": 226.0,
+          "adr": 146.0,
+          "dd_delta": -4.2,
+          "kd": 1.02,
           "kad": 1.4,
-          "kast": 72.4,
-          "hs_percent": 12.1,
-          "kills_per_match": 16.57,
-          "deaths_per_match": 16.36,
-          "assists_per_match": 6.29,
-          "kills_per_round": 0.77,
-          "first_bloods": 33,
-          "first_deaths": 34,
-          "opening_duel_winrate": 49.3,
-          "trade_kills": 34,
-          "traded_deaths": 48,
+          "kast": 72.9,
+          "hs_percent": 12.4,
+          "kills_per_match": 16.93,
+          "deaths_per_match": 16.67,
+          "assists_per_match": 6.47,
+          "kills_per_round": 0.78,
+          "first_bloods": 38,
+          "first_deaths": 35,
+          "opening_duel_winrate": 52.1,
+          "trade_kills": 39,
+          "traded_deaths": 56,
           "multikills": {
-            "2k": 40,
-            "3k": 14,
+            "2k": 45,
+            "3k": 15,
             "4k": 2,
             "5k": 0
           },
           "clutches": 2,
-          "plants": 8,
+          "plants": 9,
           "defuses": 9,
           "match_mvps": 0,
-          "team_mvps": 1,
+          "team_mvps": 2,
           "ability_casts_per_round": {
-            "grenade": 0.49,
-            "ability_1": 0.42,
+            "grenade": 0.48,
+            "ability_1": 0.4,
             "ability_2": 0.62,
-            "ultimate": 0.03
+            "ultimate": 0.04
           },
-          "ultimates_per_match": 0.64,
-          "avg_spent_per_round": 2906.0,
-          "avg_loadout_per_round": 3492.0,
-          "avg_performance_score": 262.08,
+          "ultimates_per_match": 0.8,
+          "avg_spent_per_round": 2897.0,
+          "avg_loadout_per_round": 3495.0,
+          "avg_performance_score": 268.39,
           "performance_breakdown_averages": {
-            "damage": 143.575,
-            "trades": 0.198,
-            "assists": 0.291,
-            "utility_usage": 1.567,
-            "plants": 0.025,
-            "defuses": 0.029,
-            "adjusted_kills": 0.803,
-            "adjusted_deaths": -0.749
+            "damage": 146.49,
+            "trades": 0.213,
+            "assists": 0.297,
+            "utility_usage": 1.549,
+            "plants": 0.026,
+            "defuses": 0.028,
+            "adjusted_kills": 0.813,
+            "adjusted_deaths": -0.756
           },
-          "enemy_rank_average_value": 12.8,
-          "lobby_rank_average_value": 12.97,
-          "rank_delta_average": -0.55,
-          "rank_delta_matches": 14,
+          "enemy_rank_average_value": 12.72,
+          "lobby_rank_average_value": 12.91,
+          "rank_delta_average": -0.66,
+          "rank_delta_matches": 15,
           "maps": {
             "Lotus": {
               "matches": 7,
@@ -77802,67 +77776,77 @@
               "rounds_won": 9,
               "winrate": 0.0,
               "round_winrate": 40.9
+            },
+            "Corrode": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 24,
+              "rounds_won": 11,
+              "winrate": 0.0,
+              "round_winrate": 45.8
             }
           }
         },
         "totals": {
-          "matches": 14,
+          "matches": 15,
           "wins": 7,
-          "losses": 7,
+          "losses": 8,
           "draws": 0,
-          "rounds": 301,
-          "rounds_won": 154,
-          "time_played_ms": 29103821,
-          "score": 66559,
-          "kills": 232,
-          "deaths": 229,
-          "assists": 88,
-          "headshots": 118,
-          "bodyshots": 726,
-          "legshots": 128,
-          "damage_dealt": 42952,
-          "damage_received": 44833,
-          "kast_rounds": 218,
-          "first_bloods": 33,
-          "first_deaths": 34,
-          "trade_kills": 34,
-          "traded_deaths": 48,
-          "multikills_2k": 40,
-          "multikills_3k": 14,
+          "rounds": 325,
+          "rounds_won": 165,
+          "time_played_ms": 31304948,
+          "score": 73455,
+          "kills": 254,
+          "deaths": 250,
+          "assists": 97,
+          "headshots": 134,
+          "bodyshots": 810,
+          "legshots": 138,
+          "damage_dealt": 47447,
+          "damage_received": 48809,
+          "kast_rounds": 237,
+          "first_bloods": 38,
+          "first_deaths": 35,
+          "trade_kills": 39,
+          "traded_deaths": 56,
+          "multikills_2k": 45,
+          "multikills_3k": 15,
           "multikills_4k": 2,
           "aces": 0,
           "clutches": 2,
-          "plants": 8,
+          "plants": 9,
           "defuses": 9,
           "match_mvps": 0,
-          "team_mvps": 1,
-          "ability_grenade": 147,
-          "ability_1": 126,
-          "ability_2": 187,
-          "ability_ultimate": 9,
-          "economy_spent": 874700,
-          "loadout_value": 1051200,
+          "team_mvps": 2,
+          "ability_grenade": 155,
+          "ability_1": 130,
+          "ability_2": 203,
+          "ability_ultimate": 12,
+          "economy_spent": 941650,
+          "loadout_value": 1135800,
           "afk_rounds": 0.0,
-          "performance_score_total": 3669.123929051266,
-          "performance_score_matches": 14,
-          "enemy_rank_sum": 179.20000000000002,
-          "enemy_rank_matches": 14,
-          "lobby_rank_sum": 181.61111111111111,
-          "lobby_rank_matches": 14,
-          "rank_delta_sum": -7.739999999999998,
-          "rank_delta_matches": 14,
+          "performance_score_total": 4025.883482490841,
+          "performance_score_matches": 15,
+          "enemy_rank_sum": 190.8,
+          "enemy_rank_matches": 15,
+          "lobby_rank_sum": 193.61111111111111,
+          "lobby_rank_matches": 15,
+          "rank_delta_sum": -9.929999999999998,
+          "rank_delta_matches": 15,
           "performance_breakdown_totals": {
-            "damage": 2010.0522502351453,
-            "trades": 2.7767034135455186,
-            "assists": 4.080284919758604,
-            "utility_usage": 21.941386537439172,
-            "plants": 0.35580808080808085,
+            "damage": 2197.343916901812,
+            "trades": 3.193370080212185,
+            "assists": 4.455284919758604,
+            "utility_usage": 23.23305320410584,
+            "plants": 0.39747474747474754,
             "defuses": 0.41262436394015345,
-            "adjusted_kills": 11.235447456198774,
-            "adjusted_deaths": -10.48581465128439
+            "adjusted_kills": 12.195218289532107,
+            "adjusted_deaths": -11.34081465128439
           },
           "performance_grades": {
-            "merit": 4,
+            "merit": 5,
             "pass": 10
           },
           "performance_ratings": {
@@ -77870,24 +77854,24 @@
               "damage": {
                 "up": 6,
                 "down": 4,
-                "double_up": 1,
+                "double_up": 2,
                 "neutral": 3
               },
               "death_impact": {
                 "up": 3,
                 "down": 4,
-                "double_down": 3,
+                "double_down": 4,
                 "neutral": 2,
                 "double_up": 2
               },
               "kill_impact": {
-                "up": 9,
+                "up": 10,
                 "neutral": 2,
                 "double_up": 1,
                 "down": 2
               },
               "trades": {
-                "double_up": 6,
+                "double_up": 7,
                 "down": 2,
                 "double_down": 5,
                 "neutral": 1
@@ -77895,7 +77879,7 @@
             },
             "utility": {
               "assists": {
-                "double_up": 2,
+                "double_up": 3,
                 "up": 7,
                 "neutral": 3,
                 "down": 2
@@ -77903,15 +77887,15 @@
               "defuses": {
                 "double_up": 7,
                 "up": 1,
-                "neutral": 6
+                "neutral": 7
               },
               "plants": {
                 "neutral": 7,
-                "up": 7
+                "up": 8
               },
               "utility_usage": {
                 "up": 2,
-                "down": 7,
+                "down": 8,
                 "double_up": 1,
                 "double_down": 3,
                 "neutral": 1
@@ -77950,78 +77934,86 @@
               "draws": 0,
               "rounds": 22,
               "rounds_won": 9
+            },
+            "Corrode": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 24,
+              "rounds_won": 11
             }
           }
         }
       },
       "Sova": {
-        "matches": 11,
-        "kills": 182,
-        "deaths": 175,
-        "assists": 73,
-        "time_played_ms": 22937713,
-        "headshot_percentage": 17.6,
-        "average_performance_score": 269.34,
+        "matches": 12,
+        "kills": 201,
+        "deaths": 191,
+        "assists": 79,
+        "time_played_ms": 25085441,
+        "headshot_percentage": 17.2,
+        "average_performance_score": 275.09,
         "summary": {
-          "matches": 11,
+          "matches": 12,
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "draws": 0,
-          "winrate": 45.5,
-          "rounds": 238,
-          "round_winrate": 48.3,
-          "time_played_ms": 22937713,
-          "acs": 225.7,
-          "adr": 148.5,
-          "dd_delta": 11.6,
-          "kd": 1.04,
-          "kad": 1.46,
-          "kast": 72.7,
-          "hs_percent": 17.6,
-          "kills_per_match": 16.55,
-          "deaths_per_match": 15.91,
-          "assists_per_match": 6.64,
-          "kills_per_round": 0.76,
-          "first_bloods": 18,
-          "first_deaths": 16,
-          "opening_duel_winrate": 52.9,
-          "trade_kills": 38,
-          "traded_deaths": 34,
+          "winrate": 41.7,
+          "rounds": 259,
+          "round_winrate": 47.5,
+          "time_played_ms": 25085441,
+          "acs": 231.2,
+          "adr": 153.0,
+          "dd_delta": 15.3,
+          "kd": 1.05,
+          "kad": 1.47,
+          "kast": 72.2,
+          "hs_percent": 17.2,
+          "kills_per_match": 16.75,
+          "deaths_per_match": 15.92,
+          "assists_per_match": 6.58,
+          "kills_per_round": 0.78,
+          "first_bloods": 21,
+          "first_deaths": 17,
+          "opening_duel_winrate": 55.3,
+          "trade_kills": 41,
+          "traded_deaths": 35,
           "multikills": {
-            "2k": 39,
-            "3k": 8,
+            "2k": 44,
+            "3k": 9,
             "4k": 4,
             "5k": 0
           },
           "clutches": 4,
           "plants": 7,
-          "defuses": 3,
+          "defuses": 4,
           "match_mvps": 1,
-          "team_mvps": 2,
+          "team_mvps": 3,
           "ability_casts_per_round": {
-            "grenade": 0.47,
-            "ability_1": 0.46,
-            "ability_2": 0.84,
+            "grenade": 0.46,
+            "ability_1": 0.47,
+            "ability_2": 0.83,
             "ultimate": 0.12
           },
-          "ultimates_per_match": 2.64,
-          "avg_spent_per_round": 2858.0,
-          "avg_loadout_per_round": 3593.0,
-          "avg_performance_score": 269.34,
+          "ultimates_per_match": 2.67,
+          "avg_spent_per_round": 2847.0,
+          "avg_loadout_per_round": 3576.0,
+          "avg_performance_score": 275.09,
           "performance_breakdown_averages": {
-            "damage": 146.682,
-            "trades": 0.192,
-            "assists": 0.308,
-            "utility_usage": 1.841,
-            "plants": 0.029,
-            "defuses": 0.012,
-            "adjusted_kills": 0.797,
-            "adjusted_deaths": -0.718
+            "damage": 151.379,
+            "trades": 0.184,
+            "assists": 0.307,
+            "utility_usage": 1.842,
+            "plants": 0.027,
+            "defuses": 0.015,
+            "adjusted_kills": 0.815,
+            "adjusted_deaths": -0.72
           },
           "enemy_rank_average_value": 13.41,
-          "lobby_rank_average_value": 13.42,
-          "rank_delta_average": 0.32,
-          "rank_delta_matches": 11,
+          "lobby_rank_average_value": 13.36,
+          "rank_delta_average": 0.26,
+          "rank_delta_matches": 12,
           "maps": {
             "Corrode": {
               "matches": 3,
@@ -78033,6 +78025,16 @@
               "winrate": 66.7,
               "round_winrate": 58.3
             },
+            "Summit": {
+              "matches": 3,
+              "wins": 0,
+              "losses": 3,
+              "draws": 0,
+              "rounds": 62,
+              "rounds_won": 23,
+              "winrate": 0.0,
+              "round_winrate": 37.1
+            },
             "Sunset": {
               "matches": 3,
               "wins": 1,
@@ -78042,16 +78044,6 @@
               "rounds_won": 27,
               "winrate": 33.3,
               "round_winrate": 45.8
-            },
-            "Summit": {
-              "matches": 2,
-              "wins": 0,
-              "losses": 2,
-              "draws": 0,
-              "rounds": 41,
-              "rounds_won": 15,
-              "winrate": 0.0,
-              "round_winrate": 36.6
             },
             "Abyss": {
               "matches": 1,
@@ -78086,70 +78078,70 @@
           }
         },
         "totals": {
-          "matches": 11,
+          "matches": 12,
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "draws": 0,
-          "rounds": 238,
-          "rounds_won": 115,
-          "time_played_ms": 22937713,
-          "score": 53711,
-          "kills": 182,
-          "deaths": 175,
-          "assists": 73,
-          "headshots": 109,
-          "bodyshots": 461,
-          "legshots": 50,
-          "damage_dealt": 35347,
-          "damage_received": 32587,
-          "kast_rounds": 173,
-          "first_bloods": 18,
-          "first_deaths": 16,
-          "trade_kills": 38,
-          "traded_deaths": 34,
-          "multikills_2k": 39,
-          "multikills_3k": 8,
+          "rounds": 259,
+          "rounds_won": 123,
+          "time_played_ms": 25085441,
+          "score": 59887,
+          "kills": 201,
+          "deaths": 191,
+          "assists": 79,
+          "headshots": 119,
+          "bodyshots": 515,
+          "legshots": 57,
+          "damage_dealt": 39637,
+          "damage_received": 35681,
+          "kast_rounds": 187,
+          "first_bloods": 21,
+          "first_deaths": 17,
+          "trade_kills": 41,
+          "traded_deaths": 35,
+          "multikills_2k": 44,
+          "multikills_3k": 9,
           "multikills_4k": 4,
           "aces": 0,
           "clutches": 4,
           "plants": 7,
-          "defuses": 3,
+          "defuses": 4,
           "match_mvps": 1,
-          "team_mvps": 2,
-          "ability_grenade": 112,
-          "ability_1": 110,
-          "ability_2": 200,
-          "ability_ultimate": 29,
-          "economy_spent": 680300,
-          "loadout_value": 855150,
+          "team_mvps": 3,
+          "ability_grenade": 120,
+          "ability_1": 122,
+          "ability_2": 216,
+          "ability_ultimate": 32,
+          "economy_spent": 737450,
+          "loadout_value": 926200,
           "afk_rounds": 0.0,
-          "performance_score_total": 2962.697375328832,
-          "performance_score_matches": 11,
-          "enemy_rank_sum": 147.50000000000003,
-          "enemy_rank_matches": 11,
-          "lobby_rank_sum": 147.57777777777778,
-          "lobby_rank_matches": 11,
-          "rank_delta_sum": 3.5600000000000023,
-          "rank_delta_matches": 11,
+          "performance_score_total": 3301.1280095613747,
+          "performance_score_matches": 12,
+          "enemy_rank_sum": 160.90000000000003,
+          "enemy_rank_matches": 12,
+          "lobby_rank_sum": 160.3777777777778,
+          "lobby_rank_matches": 12,
+          "rank_delta_sum": 3.1700000000000035,
+          "rank_delta_matches": 12,
           "performance_breakdown_totals": {
-            "damage": 1613.506058651531,
-            "trades": 2.1164903680770557,
-            "assists": 3.3932103543171657,
-            "utility_usage": 20.24624183006536,
+            "damage": 1816.55367769915,
+            "trades": 2.211728463315151,
+            "assists": 3.6789246400314513,
+            "utility_usage": 22.10338468720822,
             "plants": 0.32246732026143793,
-            "defuses": 0.1299019607843137,
-            "adjusted_kills": 8.764574649552804,
-            "adjusted_deaths": -7.899901001891985
+            "defuses": 0.17752100840336132,
+            "adjusted_kills": 9.779717506695661,
+            "adjusted_deaths": -8.6436867161777
           },
           "performance_grades": {
             "distinction": 1,
             "pass": 9,
-            "merit": 1
+            "merit": 2
           },
           "performance_ratings": {
             "combat": {
               "damage": {
-                "double_up": 2,
+                "double_up": 3,
                 "up": 4,
                 "down": 1,
                 "double_down": 1,
@@ -78158,11 +78150,11 @@
               "death_impact": {
                 "up": 4,
                 "down": 2,
-                "neutral": 4,
+                "neutral": 5,
                 "double_down": 1
               },
               "kill_impact": {
-                "double_up": 2,
+                "double_up": 3,
                 "up": 4,
                 "neutral": 2,
                 "down": 3
@@ -78171,31 +78163,31 @@
                 "up": 3,
                 "neutral": 2,
                 "double_up": 3,
-                "down": 2,
+                "down": 3,
                 "double_down": 1
               }
             },
             "utility": {
               "assists": {
                 "double_up": 4,
-                "up": 5,
+                "up": 6,
                 "down": 1,
                 "neutral": 1
               },
               "defuses": {
                 "neutral": 8,
                 "up": 1,
-                "double_up": 2
+                "double_up": 3
               },
               "plants": {
-                "neutral": 7,
+                "neutral": 8,
                 "up": 3,
                 "double_up": 1
               },
               "utility_usage": {
                 "up": 1,
                 "double_up": 1,
-                "neutral": 4,
+                "neutral": 5,
                 "down": 5
               }
             }
@@ -78218,12 +78210,12 @@
               "rounds_won": 42
             },
             "Summit": {
-              "matches": 2,
+              "matches": 3,
               "wins": 0,
-              "losses": 2,
+              "losses": 3,
               "draws": 0,
-              "rounds": 41,
-              "rounds_won": 15
+              "rounds": 62,
+              "rounds_won": 23
             },
             "Haven": {
               "matches": 1,
@@ -79165,6 +79157,232 @@
           }
         }
       },
+      "Chamber": {
+        "matches": 3,
+        "kills": 47,
+        "deaths": 41,
+        "assists": 10,
+        "time_played_ms": 5811337,
+        "headshot_percentage": 14.6,
+        "average_performance_score": 242.5,
+        "summary": {
+          "matches": 3,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0,
+          "winrate": 66.7,
+          "rounds": 59,
+          "round_winrate": 52.5,
+          "time_played_ms": 5811337,
+          "acs": 217.7,
+          "adr": 138.3,
+          "dd_delta": 5.6,
+          "kd": 1.15,
+          "kad": 1.39,
+          "kast": 76.3,
+          "hs_percent": 14.6,
+          "kills_per_match": 15.67,
+          "deaths_per_match": 13.67,
+          "assists_per_match": 3.33,
+          "kills_per_round": 0.8,
+          "first_bloods": 9,
+          "first_deaths": 3,
+          "opening_duel_winrate": 75.0,
+          "trade_kills": 8,
+          "traded_deaths": 6,
+          "multikills": {
+            "2k": 11,
+            "3k": 1,
+            "4k": 1,
+            "5k": 0
+          },
+          "clutches": 0,
+          "plants": 0,
+          "defuses": 2,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_casts_per_round": {
+            "grenade": 0.75,
+            "ability_1": 0.15,
+            "ability_2": 0.46,
+            "ultimate": 0.05
+          },
+          "ultimates_per_match": 1.0,
+          "avg_spent_per_round": 2488.0,
+          "avg_loadout_per_round": 3394.0,
+          "avg_performance_score": 242.5,
+          "performance_breakdown_averages": {
+            "damage": 136.415,
+            "trades": 0.14,
+            "assists": 0.173,
+            "utility_usage": 1.412,
+            "plants": 0.0,
+            "defuses": 0.033,
+            "adjusted_kills": 0.8,
+            "adjusted_deaths": -0.675
+          },
+          "enemy_rank_average_value": 11.6,
+          "lobby_rank_average_value": 11.7,
+          "rank_delta_average": -1.33,
+          "rank_delta_matches": 3,
+          "maps": {
+            "Abyss": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 18,
+              "rounds_won": 13,
+              "winrate": 100.0,
+              "round_winrate": 72.2
+            },
+            "Haven": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 18,
+              "rounds_won": 5,
+              "winrate": 0.0,
+              "round_winrate": 27.8
+            },
+            "Bind": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 23,
+              "rounds_won": 13,
+              "winrate": 100.0,
+              "round_winrate": 56.5
+            }
+          }
+        },
+        "totals": {
+          "matches": 3,
+          "wins": 2,
+          "losses": 1,
+          "draws": 0,
+          "rounds": 59,
+          "rounds_won": 31,
+          "time_played_ms": 5811337,
+          "score": 12844,
+          "kills": 47,
+          "deaths": 41,
+          "assists": 10,
+          "headshots": 19,
+          "bodyshots": 102,
+          "legshots": 9,
+          "damage_dealt": 8161,
+          "damage_received": 7831,
+          "kast_rounds": 45,
+          "first_bloods": 9,
+          "first_deaths": 3,
+          "trade_kills": 8,
+          "traded_deaths": 6,
+          "multikills_2k": 11,
+          "multikills_3k": 1,
+          "multikills_4k": 1,
+          "aces": 0,
+          "clutches": 0,
+          "plants": 0,
+          "defuses": 2,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_grenade": 44,
+          "ability_1": 9,
+          "ability_2": 27,
+          "ability_ultimate": 3,
+          "economy_spent": 146800,
+          "loadout_value": 200250,
+          "afk_rounds": 0.0,
+          "performance_score_total": 727.512105412617,
+          "performance_score_matches": 3,
+          "enemy_rank_sum": 34.8,
+          "enemy_rank_matches": 3,
+          "lobby_rank_sum": 35.1,
+          "lobby_rank_matches": 3,
+          "rank_delta_sum": -3.9899999999999984,
+          "rank_delta_matches": 3,
+          "performance_breakdown_totals": {
+            "damage": 409.2463768115942,
+            "trades": 0.42028985507246375,
+            "assists": 0.5193236714975845,
+            "utility_usage": 4.236714975845411,
+            "plants": 0.0,
+            "defuses": 0.09903381642512077,
+            "adjusted_kills": 2.3995712560386475,
+            "adjusted_deaths": -2.0248695652173914
+          },
+          "performance_grades": {
+            "pass": 3
+          },
+          "performance_ratings": {
+            "combat": {
+              "damage": {
+                "up": 2,
+                "down": 1
+              },
+              "death_impact": {
+                "up": 2,
+                "down": 1
+              },
+              "kill_impact": {
+                "up": 1,
+                "down": 1,
+                "double_up": 1
+              },
+              "trades": {
+                "down": 2,
+                "up": 1
+              }
+            },
+            "utility": {
+              "assists": {
+                "down": 2,
+                "neutral": 1
+              },
+              "defuses": {
+                "double_up": 2,
+                "neutral": 1
+              },
+              "plants": {
+                "neutral": 3
+              },
+              "utility_usage": {
+                "neutral": 2,
+                "down": 1
+              }
+            }
+          },
+          "maps": {
+            "Abyss": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 18,
+              "rounds_won": 13
+            },
+            "Haven": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 18,
+              "rounds_won": 5
+            },
+            "Bind": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 23,
+              "rounds_won": 13
+            }
+          }
+        }
+      },
       "Reyna": {
         "matches": 2,
         "kills": 33,
@@ -79367,213 +79585,6 @@
               "draws": 0,
               "rounds": 18,
               "rounds_won": 13
-            }
-          }
-        }
-      },
-      "Chamber": {
-        "matches": 2,
-        "kills": 24,
-        "deaths": 26,
-        "assists": 7,
-        "time_played_ms": 3536519,
-        "headshot_percentage": 11.7,
-        "average_performance_score": 220.6,
-        "summary": {
-          "matches": 2,
-          "wins": 1,
-          "losses": 1,
-          "draws": 0,
-          "winrate": 50.0,
-          "rounds": 36,
-          "round_winrate": 50.0,
-          "time_played_ms": 3536519,
-          "acs": 192.3,
-          "adr": 125.2,
-          "dd_delta": -14.2,
-          "kd": 0.92,
-          "kad": 1.19,
-          "kast": 77.8,
-          "hs_percent": 11.7,
-          "kills_per_match": 12.0,
-          "deaths_per_match": 13.0,
-          "assists_per_match": 3.5,
-          "kills_per_round": 0.67,
-          "first_bloods": 5,
-          "first_deaths": 1,
-          "opening_duel_winrate": 83.3,
-          "trade_kills": 5,
-          "traded_deaths": 6,
-          "multikills": {
-            "2k": 6,
-            "3k": 0,
-            "4k": 0,
-            "5k": 0
-          },
-          "clutches": 0,
-          "plants": 0,
-          "defuses": 1,
-          "match_mvps": 0,
-          "team_mvps": 0,
-          "ability_casts_per_round": {
-            "grenade": 0.75,
-            "ability_1": 0.19,
-            "ability_2": 0.47,
-            "ultimate": 0.03
-          },
-          "ultimates_per_match": 0.5,
-          "avg_spent_per_round": 2676.0,
-          "avg_loadout_per_round": 3286.0,
-          "avg_performance_score": 220.6,
-          "performance_breakdown_averages": {
-            "damage": 125.167,
-            "trades": 0.167,
-            "assists": 0.194,
-            "utility_usage": 1.444,
-            "plants": 0.0,
-            "defuses": 0.028,
-            "adjusted_kills": 0.675,
-            "adjusted_deaths": -0.698
-          },
-          "enemy_rank_average_value": 11.2,
-          "lobby_rank_average_value": 11.5,
-          "rank_delta_average": -1.3,
-          "rank_delta_matches": 2,
-          "maps": {
-            "Abyss": {
-              "matches": 1,
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "rounds": 18,
-              "rounds_won": 13,
-              "winrate": 100.0,
-              "round_winrate": 72.2
-            },
-            "Haven": {
-              "matches": 1,
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "rounds": 18,
-              "rounds_won": 5,
-              "winrate": 0.0,
-              "round_winrate": 27.8
-            }
-          }
-        },
-        "totals": {
-          "matches": 2,
-          "wins": 1,
-          "losses": 1,
-          "draws": 0,
-          "rounds": 36,
-          "rounds_won": 18,
-          "time_played_ms": 3536519,
-          "score": 6923,
-          "kills": 24,
-          "deaths": 26,
-          "assists": 7,
-          "headshots": 9,
-          "bodyshots": 60,
-          "legshots": 8,
-          "damage_dealt": 4506,
-          "damage_received": 5016,
-          "kast_rounds": 28,
-          "first_bloods": 5,
-          "first_deaths": 1,
-          "trade_kills": 5,
-          "traded_deaths": 6,
-          "multikills_2k": 6,
-          "multikills_3k": 0,
-          "multikills_4k": 0,
-          "aces": 0,
-          "clutches": 0,
-          "plants": 0,
-          "defuses": 1,
-          "match_mvps": 0,
-          "team_mvps": 0,
-          "ability_grenade": 27,
-          "ability_1": 7,
-          "ability_2": 17,
-          "ability_ultimate": 1,
-          "economy_spent": 96350,
-          "loadout_value": 118300,
-          "afk_rounds": 0.0,
-          "performance_score_total": 441.19530436112257,
-          "performance_score_matches": 2,
-          "enemy_rank_sum": 22.4,
-          "enemy_rank_matches": 2,
-          "lobby_rank_sum": 23.0,
-          "lobby_rank_matches": 2,
-          "rank_delta_sum": -2.5999999999999996,
-          "rank_delta_matches": 2,
-          "performance_breakdown_totals": {
-            "damage": 250.33333333333331,
-            "trades": 0.3333333333333333,
-            "assists": 0.38888888888888884,
-            "utility_usage": 2.888888888888889,
-            "plants": 0.0,
-            "defuses": 0.05555555555555555,
-            "adjusted_kills": 1.3490277777777777,
-            "adjusted_deaths": -1.395
-          },
-          "performance_grades": {
-            "pass": 2
-          },
-          "performance_ratings": {
-            "combat": {
-              "damage": {
-                "up": 1,
-                "down": 1
-              },
-              "death_impact": {
-                "up": 1,
-                "down": 1
-              },
-              "kill_impact": {
-                "up": 1,
-                "down": 1
-              },
-              "trades": {
-                "down": 1,
-                "up": 1
-              }
-            },
-            "utility": {
-              "assists": {
-                "down": 1,
-                "neutral": 1
-              },
-              "defuses": {
-                "double_up": 1,
-                "neutral": 1
-              },
-              "plants": {
-                "neutral": 2
-              },
-              "utility_usage": {
-                "neutral": 1,
-                "down": 1
-              }
-            }
-          },
-          "maps": {
-            "Abyss": {
-              "matches": 1,
-              "wins": 1,
-              "losses": 0,
-              "draws": 0,
-              "rounds": 18,
-              "rounds_won": 13
-            },
-            "Haven": {
-              "matches": 1,
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "rounds": 18,
-              "rounds_won": 5
             }
           }
         }
@@ -80535,92 +80546,92 @@
       }
     },
     "totals": {
-      "matches": 59,
-      "wins": 34,
-      "losses": 25,
+      "matches": 62,
+      "wins": 35,
+      "losses": 27,
       "draws": 0,
-      "rounds": 1253,
-      "rounds_won": 655,
-      "time_played_ms": 121523209,
-      "score": 285793,
-      "kills": 986,
-      "deaths": 916,
-      "assists": 393,
-      "headshots": 520,
-      "bodyshots": 3006,
-      "legshots": 393,
-      "damage_dealt": 183601,
-      "damage_received": 178005,
-      "kast_rounds": 925,
-      "first_bloods": 123,
-      "first_deaths": 112,
-      "trade_kills": 179,
-      "traded_deaths": 196,
-      "multikills_2k": 192,
-      "multikills_3k": 50,
-      "multikills_4k": 14,
+      "rounds": 1321,
+      "rounds_won": 687,
+      "time_played_ms": 128146882,
+      "score": 304786,
+      "kills": 1050,
+      "deaths": 968,
+      "assists": 411,
+      "headshots": 556,
+      "bodyshots": 3186,
+      "legshots": 411,
+      "damage_dealt": 196041,
+      "damage_received": 187890,
+      "kast_rounds": 975,
+      "first_bloods": 135,
+      "first_deaths": 116,
+      "trade_kills": 190,
+      "traded_deaths": 205,
+      "multikills_2k": 207,
+      "multikills_3k": 53,
+      "multikills_4k": 15,
       "aces": 1,
       "clutches": 9,
-      "plants": 39,
-      "defuses": 27,
+      "plants": 40,
+      "defuses": 29,
       "match_mvps": 4,
-      "team_mvps": 8,
-      "ability_grenade": 602,
-      "ability_1": 566,
-      "ability_2": 1070,
-      "ability_ultimate": 120,
-      "economy_spent": 3531900,
-      "loadout_value": 4503600,
+      "team_mvps": 10,
+      "ability_grenade": 635,
+      "ability_1": 584,
+      "ability_2": 1112,
+      "ability_ultimate": 128,
+      "economy_spent": 3706450,
+      "loadout_value": 4741200,
       "afk_rounds": 0.0,
-      "performance_score_total": 16362.269261962772,
-      "performance_score_matches": 59,
-      "enemy_rank_sum": 775.9999999999999,
-      "enemy_rank_matches": 59,
-      "lobby_rank_sum": 783.1666666666667,
-      "lobby_rank_matches": 59,
-      "rank_delta_sum": 4.490000000000007,
-      "rank_delta_matches": 58,
+      "performance_score_total": 17343.776250686387,
+      "performance_score_matches": 62,
+      "enemy_rank_sum": 813.3999999999999,
+      "enemy_rank_matches": 62,
+      "lobby_rank_sum": 820.0666666666667,
+      "lobby_rank_matches": 62,
+      "rank_delta_sum": 0.5200000000000102,
+      "rank_delta_matches": 61,
       "performance_breakdown_totals": {
-        "damage": 8599.06414210593,
-        "trades": 13.010663521915037,
-        "assists": 18.374970809802214,
-        "utility_usage": 110.7308799051564,
-        "plants": 1.7123874276738058,
-        "defuses": 1.2968736571829182,
-        "adjusted_kills": 47.88168661542229,
-        "adjusted_deaths": -42.60734973680357
+        "damage": 9148.316471298474,
+        "trades": 13.609524805558928,
+        "assists": 19.166119878125194,
+        "utility_usage": 115.22751551592245,
+        "plants": 1.7540540943404725,
+        "defuses": 1.387970965671531,
+        "adjusted_kills": 50.907143784159345,
+        "adjusted_deaths": -44.83600501630667
       },
       "performance_grades": {
-        "pass": 42,
+        "pass": 43,
         "distinction": 5,
-        "merit": 12
+        "merit": 14
       },
       "performance_ratings": {
         "combat": {
           "damage": {
             "double_down": 4,
-            "up": 22,
+            "up": 23,
             "down": 10,
             "neutral": 15,
-            "double_up": 8
+            "double_up": 10
           },
           "death_impact": {
-            "double_down": 10,
-            "neutral": 11,
-            "up": 16,
+            "double_down": 11,
+            "neutral": 12,
+            "up": 17,
             "down": 14,
             "double_up": 8
           },
           "kill_impact": {
             "double_down": 2,
-            "up": 25,
+            "up": 26,
             "down": 11,
             "neutral": 10,
-            "double_up": 11
+            "double_up": 13
           },
           "trades": {
-            "down": 10,
-            "double_up": 23,
+            "down": 12,
+            "double_up": 24,
             "up": 15,
             "neutral": 5,
             "double_down": 6
@@ -80628,26 +80639,26 @@
         },
         "utility": {
           "assists": {
-            "down": 7,
-            "double_up": 18,
-            "up": 24,
+            "down": 8,
+            "double_up": 19,
+            "up": 25,
             "neutral": 9,
             "double_down": 1
           },
           "defuses": {
-            "neutral": 35,
-            "double_up": 22,
+            "neutral": 36,
+            "double_up": 24,
             "up": 2
           },
           "plants": {
-            "neutral": 35,
-            "up": 21,
+            "neutral": 37,
+            "up": 22,
             "double_up": 3
           },
           "utility_usage": {
-            "neutral": 12,
+            "neutral": 14,
             "double_up": 5,
-            "down": 22,
+            "down": 23,
             "up": 15,
             "double_down": 5
           }
@@ -80655,28 +80666,28 @@
       },
       "maps": {
         "Corrode": {
-          "matches": 10,
+          "matches": 11,
           "wins": 5,
-          "losses": 5,
+          "losses": 6,
           "draws": 0,
-          "rounds": 232,
-          "rounds_won": 115
+          "rounds": 256,
+          "rounds_won": 126
         },
         "Bind": {
-          "matches": 8,
-          "wins": 8,
+          "matches": 9,
+          "wins": 9,
           "losses": 0,
           "draws": 0,
-          "rounds": 176,
-          "rounds_won": 105
+          "rounds": 199,
+          "rounds_won": 118
         },
         "Summit": {
-          "matches": 5,
+          "matches": 6,
           "wins": 2,
-          "losses": 3,
+          "losses": 4,
           "draws": 0,
-          "rounds": 106,
-          "rounds_won": 54
+          "rounds": 127,
+          "rounds_won": 62
         },
         "Haven": {
           "matches": 8,
@@ -80722,7 +80733,7 @@
       {
         "id": "1b13755f-4d5a-2c9e-6a39-bea7e6c53e7f",
         "type": "kills",
-        "count": 11,
+        "count": 12,
         "best_value": 29
       },
       {
@@ -80752,7 +80763,7 @@
       {
         "id": "3bc0563a-4fe9-a15c-0078-23a3408d64b5",
         "type": "trades",
-        "count": 13,
+        "count": 14,
         "best_value": 12
       },
       {
@@ -80764,7 +80775,7 @@
       {
         "id": "6dc31cfd-41da-895f-9246-a8b63558cdb8",
         "type": "damage_per_round",
-        "count": 9,
+        "count": 11,
         "best_value": 214.2
       },
       {
@@ -80776,13 +80787,13 @@
       {
         "id": "bfe96c47-44d0-e473-585d-749146d2d05e",
         "type": "first_blood",
-        "count": 6,
+        "count": 7,
         "best_value": 9
       },
       {
         "id": "e43f9acb-448c-4aa1-1591-6db72c0b8dae",
         "type": "assists",
-        "count": 23,
+        "count": 24,
         "best_value": 13
       }
     ],
@@ -80858,27 +80869,27 @@
           "performance_score_matches": 3
         },
         "5": {
-          "matches": 51,
-          "wins": 30,
-          "losses": 21,
+          "matches": 54,
+          "wins": 31,
+          "losses": 23,
           "draws": 0,
-          "rounds": 1080,
-          "rounds_won": 563,
-          "time_played_ms": 104167964,
-          "score": 251798,
-          "kills": 867,
-          "deaths": 789,
-          "assists": 340,
-          "headshots": 448,
-          "bodyshots": 2679,
-          "legshots": 355,
-          "damage_dealt": 161923,
-          "damage_received": 154535,
-          "kast_rounds": 805,
-          "first_bloods": 115,
-          "first_deaths": 94,
-          "performance_score_total": 14429.12803293224,
-          "performance_score_matches": 51
+          "rounds": 1148,
+          "rounds_won": 595,
+          "time_played_ms": 110791637,
+          "score": 270791,
+          "kills": 931,
+          "deaths": 841,
+          "assists": 358,
+          "headshots": 484,
+          "bodyshots": 2859,
+          "legshots": 373,
+          "damage_dealt": 174363,
+          "damage_received": 164420,
+          "kast_rounds": 855,
+          "first_bloods": 127,
+          "first_deaths": 98,
+          "performance_score_total": 15410.635021655851,
+          "performance_score_matches": 54
         }
       },
       "friends": {
@@ -81366,6 +81377,78 @@
     },
     "recent_matches": [
       {
+        "match_id": "73abe30a-8a9c-43a0-853b-abab74fd4961",
+        "started_at": "2026-12-29T12:16:48.872Z",
+        "map": "Bind",
+        "agent": "Chamber",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 10,
+        "kills": 23,
+        "deaths": 15,
+        "assists": 3,
+        "acs": 257.4,
+        "adr": 158.9,
+        "headshot_percent": 18.9,
+        "performance_score": 286.3,
+        "grade": "pass",
+        "match_mvp": false,
+        "team_mvp": false,
+        "lobby_rank_value": 12.1,
+        "enemy_rank_value": 12.4,
+        "rank_delta": -1.39,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
+        "match_id": "1b34a70c-bfe9-4a65-a2d0-d3e44397e78d",
+        "started_at": "2026-12-29T11:32:21.751Z",
+        "map": "Summit",
+        "agent": "Sova",
+        "result": "loss",
+        "rounds_won": 8,
+        "rounds_lost": 13,
+        "kills": 19,
+        "deaths": 16,
+        "assists": 6,
+        "acs": 294.1,
+        "adr": 204.3,
+        "headshot_percent": 14.1,
+        "performance_score": 338.4,
+        "grade": "merit",
+        "match_mvp": false,
+        "team_mvp": true,
+        "lobby_rank_value": 12.8,
+        "enemy_rank_value": 13.4,
+        "rank_delta": -0.39,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
+        "match_id": "96cbad06-dd31-4018-af75-a1b325bd7aef",
+        "started_at": "2026-12-29T10:49:06.594Z",
+        "map": "Corrode",
+        "agent": "Hush",
+        "result": "loss",
+        "rounds_won": 11,
+        "rounds_lost": 13,
+        "kills": 22,
+        "deaths": 21,
+        "assists": 9,
+        "acs": 287.3,
+        "adr": 187.3,
+        "headshot_percent": 14.5,
+        "performance_score": 356.8,
+        "grade": "merit",
+        "match_mvp": false,
+        "team_mvp": true,
+        "lobby_rank_value": 12.0,
+        "enemy_rank_value": 11.6,
+        "rank_delta": -2.19,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
         "match_id": "378a9ecf-9f18-4bb0-bf23-ff32bf1eb068",
         "started_at": "2026-12-27T18:26:18.24Z",
         "map": "Summit",
@@ -81536,123 +81619,56 @@
         "rank_delta": -1.4,
         "party_size": 5,
         "party_with": []
-      },
-      {
-        "match_id": "b0ff6399-5739-4e44-9e7c-9d56c5672472",
-        "started_at": "2026-12-25T20:38:59.651Z",
-        "map": "Bind",
-        "agent": "Fade",
-        "result": "win",
-        "rounds_won": 13,
-        "rounds_lost": 7,
-        "kills": 19,
-        "deaths": 11,
-        "assists": 9,
-        "acs": 262.8,
-        "adr": 151.2,
-        "headshot_percent": 9.6,
-        "performance_score": 339.8,
-        "grade": "merit",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 12.3,
-        "enemy_rank_value": 11.8,
-        "rank_delta": -1.95,
-        "party_size": 5,
-        "party_with": [
-          "Siddharth",
-          "Moksh"
-        ]
-      },
-      {
-        "match_id": "39660aec-22a2-4c72-bddf-56aab2b1e985",
-        "started_at": "2026-12-25T19:59:32.328Z",
-        "map": "Sunset",
-        "agent": "Phoenix",
-        "result": "win",
-        "rounds_won": 13,
-        "rounds_lost": 8,
-        "kills": 18,
-        "deaths": 13,
-        "assists": 7,
-        "acs": 244.0,
-        "adr": 153.9,
-        "headshot_percent": 15.0,
-        "performance_score": 269.7,
-        "grade": "pass",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 13.56,
-        "enemy_rank_value": 11.8,
-        "rank_delta": -1.95,
-        "party_size": 5,
-        "party_with": [
-          "Siddharth",
-          "Moksh"
-        ]
-      },
-      {
-        "match_id": "7c221ef6-1665-4dd6-90a4-b1845e708dc4",
-        "started_at": "2026-12-24T19:52:17.501Z",
-        "map": "Lotus",
-        "agent": "Hush",
-        "result": "loss",
-        "rounds_won": 9,
-        "rounds_lost": 13,
-        "kills": 10,
-        "deaths": 19,
-        "assists": 8,
-        "acs": 149.7,
-        "adr": 115.6,
-        "headshot_percent": 12.7,
-        "performance_score": 160.2,
-        "grade": "pass",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 16.0,
-        "enemy_rank_value": 15.8,
-        "rank_delta": 2.01,
-        "party_size": 5,
-        "party_with": [
-          "Moksh",
-          "Siddharth",
-          "Timmy",
-          "Advik"
-        ]
       }
     ],
     "match_log": [
       {
-        "match_id": "378a9ecf-9f18-4bb0-bf23-ff32bf1eb068",
-        "t": "2026-12-27T18:26:18.24Z",
-        "result": "loss",
+        "match_id": "73abe30a-8a9c-43a0-853b-abab74fd4961",
+        "t": "2026-12-29T12:16:48.872Z",
+        "result": "win",
         "rounds_won": 13,
-        "rounds_lost": 15,
-        "kills": 21,
-        "deaths": 18,
-        "assists": 7,
-        "acs": 237.2,
-        "performance_score": 286.4,
+        "rounds_lost": 10,
+        "kills": 23,
+        "deaths": 15,
+        "assists": 3,
+        "acs": 257.4,
+        "performance_score": 286.3,
         "match_mvp": false,
         "team_mvp": false,
-        "agent": "Gekko",
+        "agent": "Chamber",
+        "map": "Bind"
+      },
+      {
+        "match_id": "1b34a70c-bfe9-4a65-a2d0-d3e44397e78d",
+        "t": "2026-12-29T11:32:21.751Z",
+        "result": "loss",
+        "rounds_won": 8,
+        "rounds_lost": 13,
+        "kills": 19,
+        "deaths": 16,
+        "assists": 6,
+        "acs": 294.1,
+        "performance_score": 338.4,
+        "match_mvp": false,
+        "team_mvp": true,
+        "agent": "Sova",
         "map": "Summit"
       },
       {
-        "match_id": "21a2e537-b3dd-4efd-a5ce-c7977738df75",
-        "t": "2026-12-27T17:55:41.794Z",
+        "match_id": "96cbad06-dd31-4018-af75-a1b325bd7aef",
+        "t": "2026-12-29T10:49:06.594Z",
         "result": "loss",
-        "rounds_won": 6,
+        "rounds_won": 11,
         "rounds_lost": 13,
-        "kills": 9,
-        "deaths": 16,
-        "assists": 5,
-        "acs": 138.6,
-        "performance_score": 168.2,
+        "kills": 22,
+        "deaths": 21,
+        "assists": 9,
+        "acs": 287.3,
+        "performance_score": 356.8,
         "match_mvp": false,
-        "team_mvp": false,
-        "agent": "Phoenix",
-        "map": "Lotus"
+        "team_mvp": true,
+        "agent": "Hush",
+        "map": "Corrode"
       }
     ],
     "rr_history": [
@@ -81732,6 +81748,13 @@
         "rr": 29,
         "elo": 1329,
         "matches": 59
+      },
+      {
+        "t": "2026-12-29T18:58:33Z",
+        "rank": "Platinum 2",
+        "rr": 14,
+        "elo": 1314,
+        "matches": 62
       }
     ],
     "processed_matches": [
@@ -81740,6 +81763,7 @@
       "0979e5e1-c67c-4b4c-b250-58b20a0d6c54",
       "0cfa2eb9-2f7f-43a6-91d2-d2db17db53dc",
       "0da888d6-f15f-4afd-aecb-c3b7f7425cd3",
+      "1b34a70c-bfe9-4a65-a2d0-d3e44397e78d",
       "1c131843-31ad-446c-a0fa-2a78ee0c2632",
       "1cf5cdf9-1c71-472a-b8eb-417ef6150233",
       "1e421da5-7a2a-4bb9-8e97-100c59b8be85",
@@ -81767,12 +81791,14 @@
       "6b0393e8-3bf1-4c70-b73c-e9d7fa1ee3ef",
       "6cbca170-a971-4ba4-85ea-331d899008da",
       "704fa4ed-ff34-4587-be3a-3781a9c2395c",
+      "73abe30a-8a9c-43a0-853b-abab74fd4961",
       "78754e6f-e0a6-4470-a6dd-f1be0c79218e",
       "7c221ef6-1665-4dd6-90a4-b1845e708dc4",
       "7d3ebd8c-15ff-4fb5-ab93-9275b1cc69f2",
       "92221d0b-b892-4c83-918b-343ead60790b",
       "94ec8a07-9df0-4979-b7ff-083a325bb93c",
       "965318c9-977a-4c25-9f86-938c426c08ef",
+      "96cbad06-dd31-4018-af75-a1b325bd7aef",
       "9793cfc8-0067-4943-b00d-943d1e2cf352",
       "9dc51d52-e0b9-4717-93b8-20b5358d0553",
       "ace5056d-9e26-4e1b-b387-21e496af265c",
@@ -95528,212 +95554,223 @@
     "banner": "https://media.valorant-api.com/playercards/867e85c2-4f4e-797b-7c94-a0b403fe22f3/displayicon.png",
     "banner_card_id": "867e85c2-4f4e-797b-7c94-a0b403fe22f3",
     "puuid": "1ae9207a-7dd3-5a83-b82c-09ed23a0d7f2",
-    "rank": "Platinum 3",
-    "rr": 81,
-    "elo": 1481,
+    "rank": "Diamond 1",
+    "rr": 76,
+    "elo": 1576,
     "season": "e11a6",
-    "matches": 22,
-    "wins": 12,
-    "winrate": 54.5,
-    "matches_tracked": 22,
-    "avg_acs": 301.4,
-    "kd": 1.41,
-    "kad": 1.82,
-    "kast": 77.1,
-    "dd_delta": 54.8,
-    "acs_total": 139534,
-    "rounds_total": 463,
-    "kills_total": 484,
-    "deaths_total": 343,
-    "assists_total": 139,
-    "kast_rounds_total": 357,
-    "damage_delta_total": 25394,
-    "time_total": 43277377,
-    "headshots_total": 329,
-    "bodyshots_total": 1066,
-    "legshots_total": 66,
-    "hs_percent": 22.5,
-    "performance_score_total": 8041.668,
-    "performance_score_matches": 22,
-    "avg_performance_score": 365.53,
+    "matches": 27,
+    "wins": 16,
+    "winrate": 59.3,
+    "matches_tracked": 27,
+    "avg_acs": 293.4,
+    "kd": 1.43,
+    "kad": 1.86,
+    "kast": 77.4,
+    "dd_delta": 51.9,
+    "acs_total": 167250,
+    "rounds_total": 570,
+    "kills_total": 583,
+    "deaths_total": 408,
+    "assists_total": 174,
+    "kast_rounds_total": 441,
+    "damage_delta_total": 29604,
+    "time_total": 53386440,
+    "headshots_total": 405,
+    "bodyshots_total": 1252,
+    "legshots_total": 88,
+    "hs_percent": 23.2,
+    "performance_score_total": 9742.633,
+    "performance_score_matches": 27,
+    "avg_performance_score": 360.84,
     "performance_breakdown_totals": {
-      "damage": 4454.495043802088,
-      "trades": 5.603779496815235,
-      "assists": 6.642518897884694,
-      "utility_usage": 53.336827262229406,
-      "plants": 1.0276620150762026,
-      "defuses": 0.365714329530119,
-      "adjusted_kills": 24.20178976685864,
-      "adjusted_deaths": -16.348019207609127
+      "damage": 5283.460621433504,
+      "trades": 6.438378737929485,
+      "assists": 8.23649054744929,
+      "utility_usage": 68.39908563920041,
+      "plants": 1.2127046612172467,
+      "defuses": 0.5114943806810142,
+      "adjusted_kills": 28.741208948867907,
+      "adjusted_deaths": -19.330974917937294
     },
     "performance_breakdown_averages": {
-      "damage": 202.477,
-      "trades": 0.255,
-      "assists": 0.302,
-      "utility_usage": 2.424,
-      "plants": 0.047,
-      "defuses": 0.017,
-      "adjusted_kills": 1.1,
-      "adjusted_deaths": -0.743
+      "damage": 195.684,
+      "trades": 0.238,
+      "assists": 0.305,
+      "utility_usage": 2.533,
+      "plants": 0.045,
+      "defuses": 0.019,
+      "adjusted_kills": 1.064,
+      "adjusted_deaths": -0.716
     },
     "performance_grades": {
       "distinction": 9,
-      "merit": 4,
-      "pass": 9
+      "merit": 7,
+      "pass": 11
     },
     "performance_ratings": {
       "combat": {
         "damage": {
-          "double_up": 11,
-          "up": 6,
+          "double_up": 12,
+          "up": 10,
           "neutral": 3,
           "double_down": 1,
           "down": 1
         },
         "death_impact": {
-          "down": 7,
+          "down": 8,
           "up": 3,
-          "neutral": 6,
-          "double_up": 2,
+          "neutral": 7,
+          "double_up": 5,
           "double_down": 4
         },
         "kill_impact": {
-          "double_up": 11,
-          "up": 7,
+          "double_up": 12,
+          "up": 11,
           "neutral": 2,
           "double_down": 1,
           "down": 1
         },
         "trades": {
           "up": 10,
-          "double_up": 6,
-          "neutral": 4,
-          "down": 2
+          "double_up": 8,
+          "neutral": 5,
+          "down": 3,
+          "double_down": 1
         }
       },
       "utility": {
         "assists": {
-          "up": 6,
-          "double_up": 7,
-          "down": 8,
+          "up": 8,
+          "double_up": 9,
+          "down": 9,
           "neutral": 1
         },
         "defuses": {
-          "double_up": 7,
-          "neutral": 15
+          "double_up": 9,
+          "neutral": 18
         },
         "plants": {
-          "neutral": 11,
-          "up": 8,
+          "neutral": 13,
+          "up": 11,
           "double_up": 3
         },
         "utility_usage": {
-          "double_up": 9,
-          "up": 5,
+          "double_up": 13,
+          "up": 6,
           "neutral": 4,
           "down": 4
         }
       }
     },
-    "enemy_rank_sum": 323.2,
-    "enemy_rank_matches": 22,
-    "enemy_rank_average_value": 14.69,
-    "lobby_rank_sum": 317.63333333333327,
-    "lobby_rank_matches": 22,
-    "lobby_rank_average_value": 14.44,
-    "rank_delta_sum": 4.46,
-    "rank_delta_matches": 17,
-    "rank_delta_average": 0.26,
+    "enemy_rank_sum": 402.8,
+    "enemy_rank_matches": 27,
+    "enemy_rank_average_value": 14.92,
+    "lobby_rank_sum": 396.33333333333326,
+    "lobby_rank_matches": 27,
+    "lobby_rank_average_value": 14.68,
+    "rank_delta_sum": 3.71,
+    "rank_delta_matches": 22,
+    "rank_delta_average": 0.17,
     "summary": {
-      "matches": 22,
-      "wins": 13,
-      "losses": 9,
+      "matches": 27,
+      "wins": 17,
+      "losses": 10,
       "draws": 0,
-      "winrate": 59.1,
-      "rounds": 463,
-      "round_winrate": 52.3,
-      "time_played_ms": 43277377,
-      "acs": 301.4,
-      "adr": 195.4,
-      "dd_delta": 54.8,
-      "kd": 1.41,
-      "kad": 1.82,
-      "kast": 77.1,
-      "hs_percent": 22.5,
-      "kills_per_match": 22.0,
-      "deaths_per_match": 15.59,
-      "assists_per_match": 6.32,
-      "kills_per_round": 1.05,
-      "first_bloods": 72,
-      "first_deaths": 45,
-      "opening_duel_winrate": 61.5,
-      "trade_kills": 87,
-      "traded_deaths": 77,
+      "winrate": 63.0,
+      "rounds": 570,
+      "round_winrate": 53.7,
+      "time_played_ms": 53386440,
+      "acs": 293.4,
+      "adr": 190.2,
+      "dd_delta": 51.9,
+      "kd": 1.43,
+      "kad": 1.86,
+      "kast": 77.4,
+      "hs_percent": 23.2,
+      "kills_per_match": 21.59,
+      "deaths_per_match": 15.11,
+      "assists_per_match": 6.44,
+      "kills_per_round": 1.02,
+      "first_bloods": 85,
+      "first_deaths": 56,
+      "opening_duel_winrate": 60.3,
+      "trade_kills": 102,
+      "traded_deaths": 90,
       "multikills": {
-        "2k": 87,
-        "3k": 40,
-        "4k": 9,
-        "5k": 3
+        "2k": 101,
+        "3k": 49,
+        "4k": 11,
+        "5k": 4
       },
-      "clutches": 3,
-      "plants": 22,
-      "defuses": 8,
-      "match_mvps": 9,
+      "clutches": 5,
+      "plants": 26,
+      "defuses": 11,
+      "match_mvps": 10,
       "team_mvps": 1,
       "ability_casts_per_round": {
-        "grenade": 0.5,
-        "ability_1": 0.71,
-        "ability_2": 1.08,
+        "grenade": 0.61,
+        "ability_1": 0.73,
+        "ability_2": 1.07,
         "ultimate": 0.12
       },
-      "ultimates_per_match": 2.59,
-      "avg_spent_per_round": 3266.0,
-      "avg_loadout_per_round": 3540.0,
-      "avg_performance_score": 365.53,
+      "ultimates_per_match": 2.56,
+      "avg_spent_per_round": 3157.0,
+      "avg_loadout_per_round": 3570.0,
+      "avg_performance_score": 360.84,
       "performance_breakdown_averages": {
-        "damage": 202.477,
-        "trades": 0.255,
-        "assists": 0.302,
-        "utility_usage": 2.424,
-        "plants": 0.047,
-        "defuses": 0.017,
-        "adjusted_kills": 1.1,
-        "adjusted_deaths": -0.743
+        "damage": 195.684,
+        "trades": 0.238,
+        "assists": 0.305,
+        "utility_usage": 2.533,
+        "plants": 0.045,
+        "defuses": 0.019,
+        "adjusted_kills": 1.064,
+        "adjusted_deaths": -0.716
       },
-      "enemy_rank_average_value": 14.69,
-      "lobby_rank_average_value": 14.44,
-      "rank_delta_average": 0.26,
-      "rank_delta_matches": 17,
+      "enemy_rank_average_value": 14.92,
+      "lobby_rank_average_value": 14.68,
+      "rank_delta_average": 0.17,
+      "rank_delta_matches": 22,
       "maps": {
         "Summit": {
+          "matches": 5,
+          "wins": 2,
+          "losses": 3,
+          "draws": 0,
+          "rounds": 112,
+          "rounds_won": 53,
+          "winrate": 40.0,
+          "round_winrate": 47.3
+        },
+        "Abyss": {
+          "matches": 5,
+          "wins": 3,
+          "losses": 2,
+          "draws": 0,
+          "rounds": 109,
+          "rounds_won": 61,
+          "winrate": 60.0,
+          "round_winrate": 56.0
+        },
+        "Sunset": {
+          "matches": 4,
+          "wins": 2,
+          "losses": 2,
+          "draws": 0,
+          "rounds": 85,
+          "rounds_won": 44,
+          "winrate": 50.0,
+          "round_winrate": 51.8
+        },
+        "Haven": {
           "matches": 4,
           "wins": 1,
           "losses": 3,
           "draws": 0,
-          "rounds": 90,
-          "rounds_won": 40,
-          "winrate": 25.0,
-          "round_winrate": 44.4
-        },
-        "Abyss": {
-          "matches": 4,
-          "wins": 3,
-          "losses": 1,
-          "draws": 0,
-          "rounds": 83,
-          "rounds_won": 49,
-          "winrate": 75.0,
-          "round_winrate": 59.0
-        },
-        "Sunset": {
-          "matches": 3,
-          "wins": 1,
-          "losses": 2,
-          "draws": 0,
-          "rounds": 68,
+          "rounds": 77,
           "rounds_won": 31,
-          "winrate": 33.3,
-          "round_winrate": 45.6
+          "winrate": 25.0,
+          "round_winrate": 40.3
         },
         "Lotus": {
           "matches": 3,
@@ -95745,15 +95782,15 @@
           "winrate": 100.0,
           "round_winrate": 67.2
         },
-        "Haven": {
+        "Corrode": {
           "matches": 3,
-          "wins": 0,
-          "losses": 3,
+          "wins": 3,
+          "losses": 0,
           "draws": 0,
-          "rounds": 58,
-          "rounds_won": 18,
-          "winrate": 0.0,
-          "round_winrate": 31.0
+          "rounds": 65,
+          "rounds_won": 39,
+          "winrate": 100.0,
+          "round_winrate": 60.0
         },
         "Bind": {
           "matches": 3,
@@ -95764,16 +95801,6 @@
           "rounds_won": 39,
           "winrate": 100.0,
           "round_winrate": 60.9
-        },
-        "Corrode": {
-          "matches": 2,
-          "wins": 2,
-          "losses": 0,
-          "draws": 0,
-          "rounds": 42,
-          "rounds_won": 26,
-          "winrate": 100.0,
-          "round_winrate": 61.9
         }
       }
     },
@@ -96698,6 +96725,213 @@
           }
         }
       },
+      "Chamber": {
+        "matches": 2,
+        "kills": 51,
+        "deaths": 29,
+        "assists": 6,
+        "time_played_ms": 3910364,
+        "headshot_percentage": 28.4,
+        "average_performance_score": 400.9,
+        "summary": {
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "winrate": 50.0,
+          "rounds": 41,
+          "round_winrate": 58.5,
+          "time_played_ms": 3910364,
+          "acs": 364.9,
+          "adr": 220.7,
+          "dd_delta": 68.7,
+          "kd": 1.76,
+          "kad": 1.97,
+          "kast": 80.5,
+          "hs_percent": 28.4,
+          "kills_per_match": 25.5,
+          "deaths_per_match": 14.5,
+          "assists_per_match": 3.0,
+          "kills_per_round": 1.24,
+          "first_bloods": 12,
+          "first_deaths": 3,
+          "opening_duel_winrate": 80.0,
+          "trade_kills": 7,
+          "traded_deaths": 4,
+          "multikills": {
+            "2k": 12,
+            "3k": 6,
+            "4k": 0,
+            "5k": 0
+          },
+          "clutches": 0,
+          "plants": 1,
+          "defuses": 1,
+          "match_mvps": 1,
+          "team_mvps": 0,
+          "ability_casts_per_round": {
+            "grenade": 0.93,
+            "ability_1": 0.44,
+            "ability_2": 0.9,
+            "ultimate": 0.17
+          },
+          "ultimates_per_match": 3.5,
+          "avg_spent_per_round": 3341.0,
+          "avg_loadout_per_round": 3998.0,
+          "avg_performance_score": 400.9,
+          "performance_breakdown_averages": {
+            "damage": 210.19,
+            "trades": 0.154,
+            "assists": 0.142,
+            "utility_usage": 2.435,
+            "plants": 0.021,
+            "defuses": 0.029,
+            "adjusted_kills": 1.267,
+            "adjusted_deaths": -0.682
+          },
+          "enemy_rank_average_value": 15.2,
+          "lobby_rank_average_value": 15.2,
+          "rank_delta_average": -0.42,
+          "rank_delta_matches": 2,
+          "maps": {
+            "Summit": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 24,
+              "rounds_won": 11,
+              "winrate": 0.0,
+              "round_winrate": 45.8
+            },
+            "Sunset": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 17,
+              "rounds_won": 13,
+              "winrate": 100.0,
+              "round_winrate": 76.5
+            }
+          }
+        },
+        "totals": {
+          "matches": 2,
+          "wins": 1,
+          "losses": 1,
+          "draws": 0,
+          "rounds": 41,
+          "rounds_won": 24,
+          "time_played_ms": 3910364,
+          "score": 14960,
+          "kills": 51,
+          "deaths": 29,
+          "assists": 6,
+          "headshots": 29,
+          "bodyshots": 68,
+          "legshots": 5,
+          "damage_dealt": 9049,
+          "damage_received": 6232,
+          "kast_rounds": 33,
+          "first_bloods": 12,
+          "first_deaths": 3,
+          "trade_kills": 7,
+          "traded_deaths": 4,
+          "multikills_2k": 12,
+          "multikills_3k": 6,
+          "multikills_4k": 0,
+          "aces": 0,
+          "clutches": 0,
+          "plants": 1,
+          "defuses": 1,
+          "match_mvps": 1,
+          "team_mvps": 0,
+          "ability_grenade": 38,
+          "ability_1": 18,
+          "ability_2": 37,
+          "ability_ultimate": 7,
+          "economy_spent": 137000,
+          "loadout_value": 163900,
+          "afk_rounds": 0.0,
+          "performance_score_total": 801.799806119891,
+          "performance_score_matches": 2,
+          "enemy_rank_sum": 30.4,
+          "enemy_rank_matches": 2,
+          "lobby_rank_sum": 30.4,
+          "lobby_rank_matches": 2,
+          "rank_delta_sum": -0.8400000000000016,
+          "rank_delta_matches": 2,
+          "performance_breakdown_totals": {
+            "damage": 420.3799019607843,
+            "trades": 0.3088235294117647,
+            "assists": 0.28431372549019607,
+            "utility_usage": 4.870098039215686,
+            "plants": 0.041666666666666664,
+            "defuses": 0.058823529411764705,
+            "adjusted_kills": 2.5346053921568625,
+            "adjusted_deaths": -1.3638517156862746
+          },
+          "performance_grades": {
+            "distinction": 1,
+            "pass": 1
+          },
+          "performance_ratings": {
+            "combat": {
+              "damage": {
+                "double_up": 1,
+                "up": 1
+              },
+              "death_impact": {
+                "double_down": 1,
+                "double_up": 1
+              },
+              "kill_impact": {
+                "double_up": 1,
+                "up": 1
+              },
+              "trades": {
+                "up": 1,
+                "double_down": 1
+              }
+            },
+            "utility": {
+              "assists": {
+                "down": 2
+              },
+              "defuses": {
+                "neutral": 1,
+                "double_up": 1
+              },
+              "plants": {
+                "up": 1,
+                "neutral": 1
+              },
+              "utility_usage": {
+                "double_up": 2
+              }
+            }
+          },
+          "maps": {
+            "Summit": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 24,
+              "rounds_won": 11
+            },
+            "Sunset": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 17,
+              "rounds_won": 13
+            }
+          }
+        }
+      },
       "Veto": {
         "matches": 1,
         "kills": 32,
@@ -97058,188 +97292,6 @@
               "draws": 0,
               "rounds": 23,
               "rounds_won": 13
-            }
-          }
-        }
-      },
-      "Chamber": {
-        "matches": 1,
-        "kills": 36,
-        "deaths": 22,
-        "assists": 4,
-        "time_played_ms": 2269853,
-        "headshot_percentage": 30.6,
-        "average_performance_score": 500.0,
-        "summary": {
-          "matches": 1,
-          "wins": 0,
-          "losses": 1,
-          "draws": 0,
-          "winrate": 0.0,
-          "rounds": 24,
-          "round_winrate": 45.8,
-          "time_played_ms": 2269853,
-          "acs": 452.0,
-          "adr": 271.8,
-          "dd_delta": 88.8,
-          "kd": 1.64,
-          "kad": 1.82,
-          "kast": 79.2,
-          "hs_percent": 30.6,
-          "kills_per_match": 36.0,
-          "deaths_per_match": 22.0,
-          "assists_per_match": 4.0,
-          "kills_per_round": 1.5,
-          "first_bloods": 9,
-          "first_deaths": 1,
-          "opening_duel_winrate": 90.0,
-          "trade_kills": 6,
-          "traded_deaths": 2,
-          "multikills": {
-            "2k": 10,
-            "3k": 4,
-            "4k": 0,
-            "5k": 0
-          },
-          "clutches": 0,
-          "plants": 1,
-          "defuses": 0,
-          "match_mvps": 1,
-          "team_mvps": 0,
-          "ability_casts_per_round": {
-            "grenade": 0.96,
-            "ability_1": 0.46,
-            "ability_2": 0.83,
-            "ultimate": 0.21
-          },
-          "ultimates_per_match": 5.0,
-          "avg_spent_per_round": 3931.0,
-          "avg_loadout_per_round": 3706.0,
-          "avg_performance_score": 500.0,
-          "performance_breakdown_averages": {
-            "damage": 271.792,
-            "trades": 0.25,
-            "assists": 0.167,
-            "utility_usage": 2.458,
-            "plants": 0.042,
-            "defuses": 0.0,
-            "adjusted_kills": 1.709,
-            "adjusted_deaths": -0.916
-          },
-          "enemy_rank_average_value": 14.6,
-          "lobby_rank_average_value": 14.8,
-          "rank_delta_average": -0.38,
-          "rank_delta_matches": 1,
-          "maps": {
-            "Summit": {
-              "matches": 1,
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "rounds": 24,
-              "rounds_won": 11,
-              "winrate": 0.0,
-              "round_winrate": 45.8
-            }
-          }
-        },
-        "totals": {
-          "matches": 1,
-          "wins": 0,
-          "losses": 1,
-          "draws": 0,
-          "rounds": 24,
-          "rounds_won": 11,
-          "time_played_ms": 2269853,
-          "score": 10849,
-          "kills": 36,
-          "deaths": 22,
-          "assists": 4,
-          "headshots": 22,
-          "bodyshots": 47,
-          "legshots": 3,
-          "damage_dealt": 6523,
-          "damage_received": 4391,
-          "kast_rounds": 19,
-          "first_bloods": 9,
-          "first_deaths": 1,
-          "trade_kills": 6,
-          "traded_deaths": 2,
-          "multikills_2k": 10,
-          "multikills_3k": 4,
-          "multikills_4k": 0,
-          "aces": 0,
-          "clutches": 0,
-          "plants": 1,
-          "defuses": 0,
-          "match_mvps": 1,
-          "team_mvps": 0,
-          "ability_grenade": 23,
-          "ability_1": 11,
-          "ability_2": 20,
-          "ability_ultimate": 5,
-          "economy_spent": 94350,
-          "loadout_value": 88950,
-          "afk_rounds": 0.0,
-          "performance_score_total": 500.0,
-          "performance_score_matches": 1,
-          "enemy_rank_sum": 14.6,
-          "enemy_rank_matches": 1,
-          "lobby_rank_sum": 14.8,
-          "lobby_rank_matches": 1,
-          "rank_delta_sum": -0.3800000000000008,
-          "rank_delta_matches": 1,
-          "performance_breakdown_totals": {
-            "damage": 271.7916666666667,
-            "trades": 0.25,
-            "assists": 0.16666666666666666,
-            "utility_usage": 2.4583333333333335,
-            "plants": 0.041666666666666664,
-            "defuses": 0.0,
-            "adjusted_kills": 1.709458333333333,
-            "adjusted_deaths": -0.9161458333333335
-          },
-          "performance_grades": {
-            "distinction": 1
-          },
-          "performance_ratings": {
-            "combat": {
-              "damage": {
-                "double_up": 1
-              },
-              "death_impact": {
-                "double_down": 1
-              },
-              "kill_impact": {
-                "double_up": 1
-              },
-              "trades": {
-                "up": 1
-              }
-            },
-            "utility": {
-              "assists": {
-                "down": 1
-              },
-              "defuses": {
-                "neutral": 1
-              },
-              "plants": {
-                "up": 1
-              },
-              "utility_usage": {
-                "double_up": 1
-              }
-            }
-          },
-          "maps": {
-            "Summit": {
-              "matches": 1,
-              "wins": 0,
-              "losses": 1,
-              "draws": 0,
-              "rounds": 24,
-              "rounds_won": 11
             }
           }
         }
@@ -97607,118 +97659,847 @@
             }
           }
         }
+      },
+      "Fade": {
+        "matches": 1,
+        "kills": 22,
+        "deaths": 12,
+        "assists": 9,
+        "time_played_ms": 2206595,
+        "headshot_percentage": 22.9,
+        "average_performance_score": 397.1,
+        "summary": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "winrate": 100.0,
+          "rounds": 23,
+          "round_winrate": 56.5,
+          "time_played_ms": 2206595,
+          "acs": 265.2,
+          "adr": 167.9,
+          "dd_delta": 56.1,
+          "kd": 1.83,
+          "kad": 2.58,
+          "kast": 78.3,
+          "hs_percent": 22.9,
+          "kills_per_match": 22.0,
+          "deaths_per_match": 12.0,
+          "assists_per_match": 9.0,
+          "kills_per_round": 0.96,
+          "first_bloods": 4,
+          "first_deaths": 1,
+          "opening_duel_winrate": 80.0,
+          "trade_kills": 5,
+          "traded_deaths": 3,
+          "multikills": {
+            "2k": 3,
+            "3k": 1,
+            "4k": 1,
+            "5k": 0
+          },
+          "clutches": 2,
+          "plants": 2,
+          "defuses": 2,
+          "match_mvps": 1,
+          "team_mvps": 0,
+          "ability_casts_per_round": {
+            "grenade": 1.17,
+            "ability_1": 0.65,
+            "ability_2": 1.13,
+            "ultimate": 0.17
+          },
+          "ultimates_per_match": 4.0,
+          "avg_spent_per_round": 2459.0,
+          "avg_loadout_per_round": 3513.0,
+          "avg_performance_score": 397.1,
+          "performance_breakdown_averages": {
+            "damage": 167.913,
+            "trades": 0.261,
+            "assists": 0.391,
+            "utility_usage": 3.13,
+            "plants": 0.087,
+            "defuses": 0.087,
+            "adjusted_kills": 1.01,
+            "adjusted_deaths": -0.479
+          },
+          "enemy_rank_average_value": 16.4,
+          "lobby_rank_average_value": 15.9,
+          "rank_delta_average": 0.14,
+          "rank_delta_matches": 1,
+          "maps": {
+            "Corrode": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 23,
+              "rounds_won": 13,
+              "winrate": 100.0,
+              "round_winrate": 56.5
+            }
+          }
+        },
+        "totals": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "rounds": 23,
+          "rounds_won": 13,
+          "time_played_ms": 2206595,
+          "score": 6099,
+          "kills": 22,
+          "deaths": 12,
+          "assists": 9,
+          "headshots": 16,
+          "bodyshots": 43,
+          "legshots": 11,
+          "damage_dealt": 3862,
+          "damage_received": 2571,
+          "kast_rounds": 18,
+          "first_bloods": 4,
+          "first_deaths": 1,
+          "trade_kills": 5,
+          "traded_deaths": 3,
+          "multikills_2k": 3,
+          "multikills_3k": 1,
+          "multikills_4k": 1,
+          "aces": 0,
+          "clutches": 2,
+          "plants": 2,
+          "defuses": 2,
+          "match_mvps": 1,
+          "team_mvps": 0,
+          "ability_grenade": 27,
+          "ability_1": 15,
+          "ability_2": 26,
+          "ability_ultimate": 4,
+          "economy_spent": 56550,
+          "loadout_value": 80800,
+          "afk_rounds": 0.0,
+          "performance_score_total": 397.0975084571923,
+          "performance_score_matches": 1,
+          "enemy_rank_sum": 16.4,
+          "enemy_rank_matches": 1,
+          "lobby_rank_sum": 15.9,
+          "lobby_rank_matches": 1,
+          "rank_delta_sum": 0.13999999999999702,
+          "rank_delta_matches": 1,
+          "performance_breakdown_totals": {
+            "damage": 167.91304347826087,
+            "trades": 0.2608695652173913,
+            "assists": 0.391304347826087,
+            "utility_usage": 3.130434782608696,
+            "plants": 0.08695652173913043,
+            "defuses": 0.08695652173913043,
+            "adjusted_kills": 1.0103695652173916,
+            "adjusted_deaths": -0.4787608695652174
+          },
+          "performance_grades": {
+            "merit": 1
+          },
+          "performance_ratings": {
+            "combat": {
+              "damage": {
+                "up": 1
+              },
+              "death_impact": {
+                "double_up": 1
+              },
+              "kill_impact": {
+                "double_up": 1
+              },
+              "trades": {
+                "double_up": 1
+              }
+            },
+            "utility": {
+              "assists": {
+                "double_up": 1
+              },
+              "defuses": {
+                "double_up": 1
+              },
+              "plants": {
+                "up": 1
+              },
+              "utility_usage": {
+                "double_up": 1
+              }
+            }
+          },
+          "maps": {
+            "Corrode": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 23,
+              "rounds_won": 13
+            }
+          }
+        }
+      },
+      "Phoenix": {
+        "matches": 1,
+        "kills": 21,
+        "deaths": 17,
+        "assists": 11,
+        "time_played_ms": 2214584,
+        "headshot_percentage": 23.5,
+        "average_performance_score": 355.41,
+        "summary": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "winrate": 100.0,
+          "rounds": 22,
+          "round_winrate": 59.1,
+          "time_played_ms": 2214584,
+          "acs": 288.6,
+          "adr": 186.3,
+          "dd_delta": 39.0,
+          "kd": 1.24,
+          "kad": 1.88,
+          "kast": 77.3,
+          "hs_percent": 23.5,
+          "kills_per_match": 21.0,
+          "deaths_per_match": 17.0,
+          "assists_per_match": 11.0,
+          "kills_per_round": 0.95,
+          "first_bloods": 3,
+          "first_deaths": 3,
+          "opening_duel_winrate": 50.0,
+          "trade_kills": 1,
+          "traded_deaths": 3,
+          "multikills": {
+            "2k": 1,
+            "3k": 2,
+            "4k": 1,
+            "5k": 1
+          },
+          "clutches": 0,
+          "plants": 1,
+          "defuses": 0,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_casts_per_round": {
+            "grenade": 0.32,
+            "ability_1": 0.73,
+            "ability_2": 1.45,
+            "ultimate": 0.09
+          },
+          "ultimates_per_match": 2.0,
+          "avg_spent_per_round": 2789.0,
+          "avg_loadout_per_round": 3980.0,
+          "avg_performance_score": 355.41,
+          "performance_breakdown_averages": {
+            "damage": 186.136,
+            "trades": 0.136,
+            "assists": 0.5,
+            "utility_usage": 2.591,
+            "plants": 0.045,
+            "defuses": 0.0,
+            "adjusted_kills": 0.969,
+            "adjusted_deaths": -0.776
+          },
+          "enemy_rank_average_value": 16.8,
+          "lobby_rank_average_value": 16.3,
+          "rank_delta_average": 0.54,
+          "rank_delta_matches": 1,
+          "maps": {
+            "Summit": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 22,
+              "rounds_won": 13,
+              "winrate": 100.0,
+              "round_winrate": 59.1
+            }
+          }
+        },
+        "totals": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "rounds": 22,
+          "rounds_won": 13,
+          "time_played_ms": 2214584,
+          "score": 6349,
+          "kills": 21,
+          "deaths": 17,
+          "assists": 11,
+          "headshots": 16,
+          "bodyshots": 50,
+          "legshots": 2,
+          "damage_dealt": 4098,
+          "damage_received": 3239,
+          "kast_rounds": 17,
+          "first_bloods": 3,
+          "first_deaths": 3,
+          "trade_kills": 1,
+          "traded_deaths": 3,
+          "multikills_2k": 1,
+          "multikills_3k": 2,
+          "multikills_4k": 1,
+          "aces": 1,
+          "clutches": 0,
+          "plants": 1,
+          "defuses": 0,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_grenade": 7,
+          "ability_1": 16,
+          "ability_2": 32,
+          "ability_ultimate": 2,
+          "economy_spent": 61350,
+          "loadout_value": 87550,
+          "afk_rounds": 0.0,
+          "performance_score_total": 355.4070603840484,
+          "performance_score_matches": 1,
+          "enemy_rank_sum": 16.8,
+          "enemy_rank_matches": 1,
+          "lobby_rank_sum": 16.3,
+          "lobby_rank_matches": 1,
+          "rank_delta_sum": 0.5399999999999991,
+          "rank_delta_matches": 1,
+          "performance_breakdown_totals": {
+            "damage": 186.13636363636363,
+            "trades": 0.13636363636363635,
+            "assists": 0.5,
+            "utility_usage": 2.590909090909091,
+            "plants": 0.045454545454545456,
+            "defuses": 0.0,
+            "adjusted_kills": 0.968636363636364,
+            "adjusted_deaths": -0.7762045454545454
+          },
+          "performance_grades": {
+            "merit": 1
+          },
+          "performance_ratings": {
+            "combat": {
+              "damage": {
+                "double_up": 1
+              },
+              "death_impact": {
+                "down": 1
+              },
+              "kill_impact": {
+                "up": 1
+              },
+              "trades": {
+                "neutral": 1
+              }
+            },
+            "utility": {
+              "assists": {
+                "double_up": 1
+              },
+              "defuses": {
+                "neutral": 1
+              },
+              "plants": {
+                "up": 1
+              },
+              "utility_usage": {
+                "up": 1
+              }
+            }
+          },
+          "maps": {
+            "Summit": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 22,
+              "rounds_won": 13
+            }
+          }
+        }
+      },
+      "Vyse": {
+        "matches": 1,
+        "kills": 24,
+        "deaths": 19,
+        "assists": 7,
+        "time_played_ms": 2403128,
+        "headshot_percentage": 30.1,
+        "average_performance_score": 313.76,
+        "summary": {
+          "matches": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "winrate": 0.0,
+          "rounds": 26,
+          "round_winrate": 46.2,
+          "time_played_ms": 2403128,
+          "acs": 260.7,
+          "adr": 176.5,
+          "dd_delta": 22.4,
+          "kd": 1.26,
+          "kad": 1.63,
+          "kast": 69.2,
+          "hs_percent": 30.1,
+          "kills_per_match": 24.0,
+          "deaths_per_match": 19.0,
+          "assists_per_match": 7.0,
+          "kills_per_round": 0.92,
+          "first_bloods": 2,
+          "first_deaths": 3,
+          "opening_duel_winrate": 40.0,
+          "trade_kills": 4,
+          "traded_deaths": 2,
+          "multikills": {
+            "2k": 4,
+            "3k": 3,
+            "4k": 0,
+            "5k": 0
+          },
+          "clutches": 0,
+          "plants": 0,
+          "defuses": 0,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_casts_per_round": {
+            "grenade": 1.31,
+            "ability_1": 1.12,
+            "ability_2": 0.69,
+            "ultimate": 0.08
+          },
+          "ultimates_per_match": 2.0,
+          "avg_spent_per_round": 2787.0,
+          "avg_loadout_per_round": 3237.0,
+          "avg_performance_score": 313.76,
+          "performance_breakdown_averages": {
+            "damage": 176.538,
+            "trades": 0.115,
+            "assists": 0.269,
+            "utility_usage": 3.192,
+            "plants": 0.0,
+            "defuses": 0.0,
+            "adjusted_kills": 0.899,
+            "adjusted_deaths": -0.746
+          },
+          "enemy_rank_average_value": 15.0,
+          "lobby_rank_average_value": 15.4,
+          "rank_delta_average": -1.26,
+          "rank_delta_matches": 1,
+          "maps": {
+            "Abyss": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 26,
+              "rounds_won": 12,
+              "winrate": 0.0,
+              "round_winrate": 46.2
+            }
+          }
+        },
+        "totals": {
+          "matches": 1,
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "rounds": 26,
+          "rounds_won": 12,
+          "time_played_ms": 2403128,
+          "score": 6778,
+          "kills": 24,
+          "deaths": 19,
+          "assists": 7,
+          "headshots": 22,
+          "bodyshots": 45,
+          "legshots": 6,
+          "damage_dealt": 4590,
+          "damage_received": 4008,
+          "kast_rounds": 18,
+          "first_bloods": 2,
+          "first_deaths": 3,
+          "trade_kills": 4,
+          "traded_deaths": 2,
+          "multikills_2k": 4,
+          "multikills_3k": 3,
+          "multikills_4k": 0,
+          "aces": 0,
+          "clutches": 0,
+          "plants": 0,
+          "defuses": 0,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_grenade": 34,
+          "ability_1": 29,
+          "ability_2": 18,
+          "ability_ultimate": 2,
+          "economy_spent": 72450,
+          "loadout_value": 84150,
+          "afk_rounds": 0.0,
+          "performance_score_total": 313.76075046467633,
+          "performance_score_matches": 1,
+          "enemy_rank_sum": 15.0,
+          "enemy_rank_matches": 1,
+          "lobby_rank_sum": 15.4,
+          "lobby_rank_matches": 1,
+          "rank_delta_sum": -1.2600000000000016,
+          "rank_delta_matches": 1,
+          "performance_breakdown_totals": {
+            "damage": 176.53846153846155,
+            "trades": 0.1153846153846154,
+            "assists": 0.2692307692307692,
+            "utility_usage": 3.1923076923076925,
+            "plants": 0.0,
+            "defuses": 0.0,
+            "adjusted_kills": 0.8991346153846156,
+            "adjusted_deaths": -0.7459423076923076
+          },
+          "performance_grades": {
+            "pass": 1
+          },
+          "performance_ratings": {
+            "combat": {
+              "damage": {
+                "up": 1
+              },
+              "death_impact": {
+                "neutral": 1
+              },
+              "kill_impact": {
+                "up": 1
+              },
+              "trades": {
+                "down": 1
+              }
+            },
+            "utility": {
+              "assists": {
+                "up": 1
+              },
+              "defuses": {
+                "neutral": 1
+              },
+              "plants": {
+                "neutral": 1
+              },
+              "utility_usage": {
+                "double_up": 1
+              }
+            }
+          },
+          "maps": {
+            "Abyss": {
+              "matches": 1,
+              "wins": 0,
+              "losses": 1,
+              "draws": 0,
+              "rounds": 26,
+              "rounds_won": 12
+            }
+          }
+        }
+      },
+      "Cypher": {
+        "matches": 1,
+        "kills": 17,
+        "deaths": 10,
+        "assists": 6,
+        "time_played_ms": 1644245,
+        "headshot_percentage": 34.9,
+        "average_performance_score": 332.9,
+        "summary": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "winrate": 100.0,
+          "rounds": 19,
+          "round_winrate": 68.4,
+          "time_played_ms": 1644245,
+          "acs": 230.5,
+          "adr": 149.8,
+          "dd_delta": 41.7,
+          "kd": 1.7,
+          "kad": 2.3,
+          "kast": 89.5,
+          "hs_percent": 34.9,
+          "kills_per_match": 17.0,
+          "deaths_per_match": 10.0,
+          "assists_per_match": 6.0,
+          "kills_per_round": 0.89,
+          "first_bloods": 1,
+          "first_deaths": 2,
+          "opening_duel_winrate": 33.3,
+          "trade_kills": 4,
+          "traded_deaths": 3,
+          "multikills": {
+            "2k": 4,
+            "3k": 1,
+            "4k": 0,
+            "5k": 0
+          },
+          "clutches": 0,
+          "plants": 1,
+          "defuses": 0,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_casts_per_round": {
+            "grenade": 1.58,
+            "ability_1": 1.16,
+            "ability_2": 0.89,
+            "ultimate": 0.11
+          },
+          "ultimates_per_match": 2.0,
+          "avg_spent_per_round": 2884.0,
+          "avg_loadout_per_round": 3600.0,
+          "avg_performance_score": 332.9,
+          "performance_breakdown_averages": {
+            "damage": 149.789,
+            "trades": 0.263,
+            "assists": 0.316,
+            "utility_usage": 3.737,
+            "plants": 0.053,
+            "defuses": 0.0,
+            "adjusted_kills": 0.836,
+            "adjusted_deaths": -0.534
+          },
+          "enemy_rank_average_value": 15.6,
+          "lobby_rank_average_value": 15.5,
+          "rank_delta_average": 0.29,
+          "rank_delta_matches": 1,
+          "maps": {
+            "Haven": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 19,
+              "rounds_won": 13,
+              "winrate": 100.0,
+              "round_winrate": 68.4
+            }
+          }
+        },
+        "totals": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "rounds": 19,
+          "rounds_won": 13,
+          "time_played_ms": 1644245,
+          "score": 4379,
+          "kills": 17,
+          "deaths": 10,
+          "assists": 6,
+          "headshots": 15,
+          "bodyshots": 27,
+          "legshots": 1,
+          "damage_dealt": 2846,
+          "damage_received": 2053,
+          "kast_rounds": 17,
+          "first_bloods": 1,
+          "first_deaths": 2,
+          "trade_kills": 4,
+          "traded_deaths": 3,
+          "multikills_2k": 4,
+          "multikills_3k": 1,
+          "multikills_4k": 0,
+          "aces": 0,
+          "clutches": 0,
+          "plants": 1,
+          "defuses": 0,
+          "match_mvps": 0,
+          "team_mvps": 0,
+          "ability_grenade": 30,
+          "ability_1": 22,
+          "ability_2": 17,
+          "ability_ultimate": 2,
+          "economy_spent": 54800,
+          "loadout_value": 68400,
+          "afk_rounds": 0.0,
+          "performance_score_total": 332.8996187080347,
+          "performance_score_matches": 1,
+          "enemy_rank_sum": 15.6,
+          "enemy_rank_matches": 1,
+          "lobby_rank_sum": 15.5,
+          "lobby_rank_matches": 1,
+          "rank_delta_sum": 0.2900000000000009,
+          "rank_delta_matches": 1,
+          "performance_breakdown_totals": {
+            "damage": 149.78947368421052,
+            "trades": 0.2631578947368421,
+            "assists": 0.3157894736842105,
+            "utility_usage": 3.736842105263158,
+            "plants": 0.05263157894736842,
+            "defuses": 0.0,
+            "adjusted_kills": 0.8361315789473686,
+            "adjusted_deaths": -0.534342105263158
+          },
+          "performance_grades": {
+            "merit": 1
+          },
+          "performance_ratings": {
+            "combat": {
+              "damage": {
+                "up": 1
+              },
+              "death_impact": {
+                "double_up": 1
+              },
+              "kill_impact": {
+                "up": 1
+              },
+              "trades": {
+                "double_up": 1
+              }
+            },
+            "utility": {
+              "assists": {
+                "up": 1
+              },
+              "defuses": {
+                "neutral": 1
+              },
+              "plants": {
+                "up": 1
+              },
+              "utility_usage": {
+                "double_up": 1
+              }
+            }
+          },
+          "maps": {
+            "Haven": {
+              "matches": 1,
+              "wins": 1,
+              "losses": 0,
+              "draws": 0,
+              "rounds": 19,
+              "rounds_won": 13
+            }
+          }
+        }
       }
     },
     "totals": {
-      "matches": 22,
-      "wins": 13,
-      "losses": 9,
+      "matches": 27,
+      "wins": 17,
+      "losses": 10,
       "draws": 0,
-      "rounds": 463,
-      "rounds_won": 242,
-      "time_played_ms": 43277377,
-      "score": 139534,
-      "kills": 484,
-      "deaths": 343,
-      "assists": 139,
-      "headshots": 329,
-      "bodyshots": 1066,
-      "legshots": 66,
-      "damage_dealt": 90475,
-      "damage_received": 65081,
-      "kast_rounds": 357,
-      "first_bloods": 72,
-      "first_deaths": 45,
-      "trade_kills": 87,
-      "traded_deaths": 77,
-      "multikills_2k": 87,
-      "multikills_3k": 40,
-      "multikills_4k": 9,
-      "aces": 3,
-      "clutches": 3,
-      "plants": 22,
-      "defuses": 8,
-      "match_mvps": 9,
+      "rounds": 570,
+      "rounds_won": 306,
+      "time_played_ms": 53386440,
+      "score": 167250,
+      "kills": 583,
+      "deaths": 408,
+      "assists": 174,
+      "headshots": 405,
+      "bodyshots": 1252,
+      "legshots": 88,
+      "damage_dealt": 108397,
+      "damage_received": 78793,
+      "kast_rounds": 441,
+      "first_bloods": 85,
+      "first_deaths": 56,
+      "trade_kills": 102,
+      "traded_deaths": 90,
+      "multikills_2k": 101,
+      "multikills_3k": 49,
+      "multikills_4k": 11,
+      "aces": 4,
+      "clutches": 5,
+      "plants": 26,
+      "defuses": 11,
+      "match_mvps": 10,
       "team_mvps": 1,
-      "ability_grenade": 232,
-      "ability_1": 329,
-      "ability_2": 499,
-      "ability_ultimate": 57,
-      "economy_spent": 1511950,
-      "loadout_value": 1638850,
+      "ability_grenade": 345,
+      "ability_1": 418,
+      "ability_2": 609,
+      "ability_ultimate": 69,
+      "economy_spent": 1799750,
+      "loadout_value": 2034700,
       "afk_rounds": 0.6,
-      "performance_score_total": 8041.668305849736,
-      "performance_score_matches": 22,
-      "enemy_rank_sum": 323.2,
-      "enemy_rank_matches": 22,
-      "lobby_rank_sum": 317.63333333333327,
-      "lobby_rank_matches": 22,
-      "rank_delta_sum": 4.459999999999994,
-      "rank_delta_matches": 17,
+      "performance_score_total": 9742.633049983579,
+      "performance_score_matches": 27,
+      "enemy_rank_sum": 402.8,
+      "enemy_rank_matches": 27,
+      "lobby_rank_sum": 396.33333333333326,
+      "lobby_rank_matches": 27,
+      "rank_delta_sum": 3.7099999999999884,
+      "rank_delta_matches": 22,
       "performance_breakdown_totals": {
-        "damage": 4454.495043802088,
-        "trades": 5.603779496815235,
-        "assists": 6.642518897884694,
-        "utility_usage": 53.336827262229406,
-        "plants": 1.0276620150762026,
-        "defuses": 0.365714329530119,
-        "adjusted_kills": 24.20178976685864,
-        "adjusted_deaths": -16.348019207609127
+        "damage": 5283.460621433504,
+        "trades": 6.438378737929485,
+        "assists": 8.23649054744929,
+        "utility_usage": 68.39908563920041,
+        "plants": 1.2127046612172467,
+        "defuses": 0.5114943806810142,
+        "adjusted_kills": 28.741208948867907,
+        "adjusted_deaths": -19.330974917937294
       },
       "performance_grades": {
         "distinction": 9,
-        "merit": 4,
-        "pass": 9
+        "merit": 7,
+        "pass": 11
       },
       "performance_ratings": {
         "combat": {
           "damage": {
-            "double_up": 11,
-            "up": 6,
+            "double_up": 12,
+            "up": 10,
             "neutral": 3,
             "double_down": 1,
             "down": 1
           },
           "death_impact": {
-            "down": 7,
+            "down": 8,
             "up": 3,
-            "neutral": 6,
-            "double_up": 2,
+            "neutral": 7,
+            "double_up": 5,
             "double_down": 4
           },
           "kill_impact": {
-            "double_up": 11,
-            "up": 7,
+            "double_up": 12,
+            "up": 11,
             "neutral": 2,
             "double_down": 1,
             "down": 1
           },
           "trades": {
             "up": 10,
-            "double_up": 6,
-            "neutral": 4,
-            "down": 2
+            "double_up": 8,
+            "neutral": 5,
+            "down": 3,
+            "double_down": 1
           }
         },
         "utility": {
           "assists": {
-            "up": 6,
-            "double_up": 7,
-            "down": 8,
+            "up": 8,
+            "double_up": 9,
+            "down": 9,
             "neutral": 1
           },
           "defuses": {
-            "double_up": 7,
-            "neutral": 15
+            "double_up": 9,
+            "neutral": 18
           },
           "plants": {
-            "neutral": 11,
-            "up": 8,
+            "neutral": 13,
+            "up": 11,
             "double_up": 3
           },
           "utility_usage": {
-            "double_up": 9,
-            "up": 5,
+            "double_up": 13,
+            "up": 6,
             "neutral": 4,
             "down": 4
           }
@@ -97726,12 +98507,12 @@
       },
       "maps": {
         "Sunset": {
-          "matches": 3,
-          "wins": 1,
+          "matches": 4,
+          "wins": 2,
           "losses": 2,
           "draws": 0,
-          "rounds": 68,
-          "rounds_won": 31
+          "rounds": 85,
+          "rounds_won": 44
         },
         "Lotus": {
           "matches": 3,
@@ -97742,36 +98523,36 @@
           "rounds_won": 39
         },
         "Haven": {
-          "matches": 3,
-          "wins": 0,
-          "losses": 3,
-          "draws": 0,
-          "rounds": 58,
-          "rounds_won": 18
-        },
-        "Summit": {
           "matches": 4,
           "wins": 1,
           "losses": 3,
           "draws": 0,
-          "rounds": 90,
-          "rounds_won": 40
+          "rounds": 77,
+          "rounds_won": 31
+        },
+        "Summit": {
+          "matches": 5,
+          "wins": 2,
+          "losses": 3,
+          "draws": 0,
+          "rounds": 112,
+          "rounds_won": 53
         },
         "Abyss": {
-          "matches": 4,
+          "matches": 5,
           "wins": 3,
-          "losses": 1,
+          "losses": 2,
           "draws": 0,
-          "rounds": 83,
-          "rounds_won": 49
+          "rounds": 109,
+          "rounds_won": 61
         },
         "Corrode": {
-          "matches": 2,
-          "wins": 2,
+          "matches": 3,
+          "wins": 3,
           "losses": 0,
           "draws": 0,
-          "rounds": 42,
-          "rounds_won": 26
+          "rounds": 65,
+          "rounds_won": 39
         },
         "Bind": {
           "matches": 3,
@@ -97787,8 +98568,8 @@
       {
         "id": "0497d585-42ad-61a7-42bc-189571f40e2c",
         "type": "clutches",
-        "count": 3,
-        "best_value": 1
+        "count": 4,
+        "best_value": 2
       },
       {
         "id": "1b13755f-4d5a-2c9e-6a39-bea7e6c53e7f",
@@ -97799,13 +98580,13 @@
       {
         "id": "1c926cba-48cb-8aeb-c68d-a1ba2d012784",
         "type": "top_frag",
-        "count": 10,
+        "count": 12,
         "best_value": 39
       },
       {
         "id": "244cf4ab-4c27-cc59-3323-c985858d6ddb",
         "type": "aces",
-        "count": 3,
+        "count": 4,
         "best_value": 1
       },
       {
@@ -97829,13 +98610,13 @@
       {
         "id": "6dc31cfd-41da-895f-9246-a8b63558cdb8",
         "type": "damage_per_round",
-        "count": 15,
+        "count": 17,
         "best_value": 336.16666
       },
       {
         "id": "745b27f0-4bc2-13a4-4ee7-77be323155c2",
         "type": "mvp",
-        "count": 9,
+        "count": 10,
         "best_value": 500
       },
       {
@@ -97847,7 +98628,7 @@
       {
         "id": "e43f9acb-448c-4aa1-1591-6db72c0b8dae",
         "type": "assists",
-        "count": 8,
+        "count": 10,
         "best_value": 15
       }
     ],
@@ -97900,27 +98681,27 @@
           "performance_score_matches": 10
         },
         "5": {
-          "matches": 9,
-          "wins": 6,
-          "losses": 3,
+          "matches": 14,
+          "wins": 10,
+          "losses": 4,
           "draws": 0,
-          "rounds": 187,
-          "rounds_won": 96,
-          "time_played_ms": 17004448,
-          "score": 53169,
-          "kills": 185,
-          "deaths": 127,
-          "assists": 57,
-          "headshots": 128,
-          "bodyshots": 425,
-          "legshots": 28,
-          "damage_dealt": 35191,
-          "damage_received": 23914,
-          "kast_rounds": 142,
-          "first_bloods": 25,
-          "first_deaths": 16,
-          "performance_score_total": 3295.6729190187275,
-          "performance_score_matches": 9
+          "rounds": 294,
+          "rounds_won": 160,
+          "time_played_ms": 27113511,
+          "score": 80885,
+          "kills": 284,
+          "deaths": 192,
+          "assists": 92,
+          "headshots": 204,
+          "bodyshots": 611,
+          "legshots": 50,
+          "damage_dealt": 53113,
+          "damage_received": 37626,
+          "kast_rounds": 226,
+          "first_bloods": 38,
+          "first_deaths": 27,
+          "performance_score_total": 4996.637663152571,
+          "performance_score_matches": 14
         }
       },
       "friends": {
@@ -98264,6 +99045,126 @@
     },
     "recent_matches": [
       {
+        "match_id": "7b6519da-ea17-42e6-8e32-6996e0349503",
+        "started_at": "2026-12-29T18:01:35.879Z",
+        "map": "Corrode",
+        "agent": "Fade",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 10,
+        "kills": 22,
+        "deaths": 12,
+        "assists": 9,
+        "acs": 265.2,
+        "adr": 167.9,
+        "headshot_percent": 22.9,
+        "performance_score": 397.1,
+        "grade": "merit",
+        "match_mvp": true,
+        "team_mvp": false,
+        "lobby_rank_value": 15.9,
+        "enemy_rank_value": 16.4,
+        "rank_delta": 0.14,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
+        "match_id": "3fd8560a-5e90-4b68-9daa-a473ab7666a5",
+        "started_at": "2026-12-29T17:29:29.288Z",
+        "map": "Sunset",
+        "agent": "Chamber",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 4,
+        "kills": 15,
+        "deaths": 7,
+        "assists": 2,
+        "acs": 241.8,
+        "adr": 148.6,
+        "headshot_percent": 23.3,
+        "performance_score": 301.8,
+        "grade": "pass",
+        "match_mvp": false,
+        "team_mvp": false,
+        "lobby_rank_value": 15.6,
+        "enemy_rank_value": 15.8,
+        "rank_delta": -0.46,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
+        "match_id": "26bff971-19c3-4a63-9389-7c5e27371ea8",
+        "started_at": "2026-12-29T13:00:34.101Z",
+        "map": "Summit",
+        "agent": "Phoenix",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 9,
+        "kills": 21,
+        "deaths": 17,
+        "assists": 11,
+        "acs": 288.6,
+        "adr": 186.3,
+        "headshot_percent": 23.5,
+        "performance_score": 355.4,
+        "grade": "merit",
+        "match_mvp": false,
+        "team_mvp": false,
+        "lobby_rank_value": 16.3,
+        "enemy_rank_value": 16.8,
+        "rank_delta": 0.54,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
+        "match_id": "a0c4e542-a001-44a8-a2e3-bbf8824d3ace",
+        "started_at": "2026-12-29T12:17:33.76Z",
+        "map": "Abyss",
+        "agent": "Vyse",
+        "result": "loss",
+        "rounds_won": 12,
+        "rounds_lost": 14,
+        "kills": 24,
+        "deaths": 19,
+        "assists": 7,
+        "acs": 260.7,
+        "adr": 176.5,
+        "headshot_percent": 30.1,
+        "performance_score": 313.8,
+        "grade": "pass",
+        "match_mvp": false,
+        "team_mvp": false,
+        "lobby_rank_value": 15.4,
+        "enemy_rank_value": 15.0,
+        "rank_delta": -1.26,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
+        "match_id": "32714bcc-3468-49d1-91d5-4e21fbad99dc",
+        "started_at": "2026-12-29T11:43:45.968Z",
+        "map": "Haven",
+        "agent": "Cypher",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 6,
+        "kills": 17,
+        "deaths": 10,
+        "assists": 6,
+        "acs": 230.5,
+        "adr": 149.8,
+        "headshot_percent": 34.9,
+        "performance_score": 332.9,
+        "grade": "merit",
+        "match_mvp": false,
+        "team_mvp": false,
+        "lobby_rank_value": 15.5,
+        "enemy_rank_value": 15.6,
+        "rank_delta": 0.29,
+        "party_size": 5,
+        "party_with": []
+      },
+      {
         "match_id": "78751c3b-0851-447b-8717-49861416e04c",
         "started_at": "2026-12-29T09:45:24.087Z",
         "map": "Summit",
@@ -98386,139 +99287,89 @@
         "rank_delta": 0.79,
         "party_size": 2,
         "party_with": []
-      },
-      {
-        "match_id": "56c428af-74f3-417d-a760-252c7190157c",
-        "started_at": "2026-12-02T19:25:28.967Z",
-        "map": "Summit",
-        "agent": "Chamber",
-        "result": "loss",
-        "rounds_won": 11,
-        "rounds_lost": 13,
-        "kills": 36,
-        "deaths": 22,
-        "assists": 4,
-        "acs": 452.0,
-        "adr": 271.8,
-        "headshot_percent": 30.6,
-        "performance_score": 500.0,
-        "grade": "distinction",
-        "match_mvp": true,
-        "team_mvp": false,
-        "lobby_rank_value": 14.8,
-        "enemy_rank_value": 14.6,
-        "rank_delta": -0.38,
-        "party_size": 3,
-        "party_with": [
-          "Timmy",
-          "Ria"
-        ]
-      },
-      {
-        "match_id": "c85a5be1-45f2-4541-8037-7d6699eb3dd2",
-        "started_at": "2026-12-02T18:58:20.747Z",
-        "map": "Haven",
-        "agent": "Sova",
-        "result": "loss",
-        "rounds_won": 4,
-        "rounds_lost": 13,
-        "kills": 14,
-        "deaths": 15,
-        "assists": 6,
-        "acs": 211.5,
-        "adr": 136.9,
-        "headshot_percent": 27.3,
-        "performance_score": 250.5,
-        "grade": "pass",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 15.0,
-        "enemy_rank_value": 15.4,
-        "rank_delta": 0.42,
-        "party_size": 3,
-        "party_with": [
-          "Ria",
-          "Timmy"
-        ]
-      },
-      {
-        "match_id": "cf84bab8-ae09-45e9-860e-2b91d4954685",
-        "started_at": "2026-11-25T20:03:05.45Z",
-        "map": "Abyss",
-        "agent": "Neon",
-        "result": "loss",
-        "rounds_won": 10,
-        "rounds_lost": 13,
-        "kills": 10,
-        "deaths": 21,
-        "assists": 3,
-        "acs": 131.3,
-        "adr": 92.5,
-        "headshot_percent": 17.5,
-        "performance_score": 124.3,
-        "grade": "pass",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 15.8,
-        "enemy_rank_value": 16.4,
-        "rank_delta": 1.49,
-        "party_size": 3,
-        "party_with": []
-      },
-      {
-        "match_id": "d209a513-be7e-49bd-9f1d-324127d19dc7",
-        "started_at": "2026-11-25T19:25:07.96Z",
-        "map": "Sunset",
-        "agent": "Raze",
-        "result": "win",
-        "rounds_won": 13,
-        "rounds_lost": 9,
-        "kills": 23,
-        "deaths": 15,
-        "assists": 6,
-        "acs": 288.1,
-        "adr": 186.0,
-        "headshot_percent": 17.6,
-        "performance_score": 340.6,
-        "grade": "merit",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 15.89,
-        "enemy_rank_value": 16.4,
-        "rank_delta": 1.49,
-        "party_size": 3,
-        "party_with": []
-      },
-      {
-        "match_id": "cbadf9f1-2cb3-4e84-8397-a777e36b4c62",
-        "started_at": "2026-11-20T21:33:06.935Z",
-        "map": "Haven",
-        "agent": "Raze",
-        "result": "loss",
-        "rounds_won": 2,
-        "rounds_lost": 13,
-        "kills": 5,
-        "deaths": 15,
-        "assists": 2,
-        "acs": 108.7,
-        "adr": 84.1,
-        "headshot_percent": 10.3,
-        "performance_score": 100.2,
-        "grade": "pass",
-        "match_mvp": false,
-        "team_mvp": false,
-        "lobby_rank_value": 15.6,
-        "enemy_rank_value": 15.8,
-        "rank_delta": 0.75,
-        "party_size": 5,
-        "party_with": [
-          "Hardik",
-          "Moksh",
-          "Siddharth"
-        ]
       }
     ],
     "match_log": [
+      {
+        "match_id": "7b6519da-ea17-42e6-8e32-6996e0349503",
+        "t": "2026-12-29T18:01:35.879Z",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 10,
+        "kills": 22,
+        "deaths": 12,
+        "assists": 9,
+        "acs": 265.2,
+        "performance_score": 397.1,
+        "match_mvp": true,
+        "team_mvp": false,
+        "agent": "Fade",
+        "map": "Corrode"
+      },
+      {
+        "match_id": "3fd8560a-5e90-4b68-9daa-a473ab7666a5",
+        "t": "2026-12-29T17:29:29.288Z",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 4,
+        "kills": 15,
+        "deaths": 7,
+        "assists": 2,
+        "acs": 241.8,
+        "performance_score": 301.8,
+        "match_mvp": false,
+        "team_mvp": false,
+        "agent": "Chamber",
+        "map": "Sunset"
+      },
+      {
+        "match_id": "26bff971-19c3-4a63-9389-7c5e27371ea8",
+        "t": "2026-12-29T13:00:34.101Z",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 9,
+        "kills": 21,
+        "deaths": 17,
+        "assists": 11,
+        "acs": 288.6,
+        "performance_score": 355.4,
+        "match_mvp": false,
+        "team_mvp": false,
+        "agent": "Phoenix",
+        "map": "Summit"
+      },
+      {
+        "match_id": "a0c4e542-a001-44a8-a2e3-bbf8824d3ace",
+        "t": "2026-12-29T12:17:33.76Z",
+        "result": "loss",
+        "rounds_won": 12,
+        "rounds_lost": 14,
+        "kills": 24,
+        "deaths": 19,
+        "assists": 7,
+        "acs": 260.7,
+        "performance_score": 313.8,
+        "match_mvp": false,
+        "team_mvp": false,
+        "agent": "Vyse",
+        "map": "Abyss"
+      },
+      {
+        "match_id": "32714bcc-3468-49d1-91d5-4e21fbad99dc",
+        "t": "2026-12-29T11:43:45.968Z",
+        "result": "win",
+        "rounds_won": 13,
+        "rounds_lost": 6,
+        "kills": 17,
+        "deaths": 10,
+        "assists": 6,
+        "acs": 230.5,
+        "performance_score": 332.9,
+        "match_mvp": false,
+        "team_mvp": false,
+        "agent": "Cypher",
+        "map": "Haven"
+      },
       {
         "match_id": "78751c3b-0851-447b-8717-49861416e04c",
         "t": "2026-12-29T09:45:24.087Z",
@@ -98620,22 +99471,34 @@
         "rr": 81,
         "elo": 1481,
         "matches": 22
+      },
+      {
+        "t": "2026-12-29T18:58:33Z",
+        "rank": "Diamond 1",
+        "rr": 76,
+        "elo": 1576,
+        "matches": 27
       }
     ],
     "processed_matches": [
       "036f9153-27e8-4fd8-b91d-a3a038e17634",
       "16cc6ded-81bf-4df9-8368-2b53abfc24a6",
       "1cca7a3d-9989-47e2-95c0-3ab0a04b1f0e",
+      "26bff971-19c3-4a63-9389-7c5e27371ea8",
       "2b73d282-e078-4d92-8db4-d40233887834",
+      "32714bcc-3468-49d1-91d5-4e21fbad99dc",
+      "3fd8560a-5e90-4b68-9daa-a473ab7666a5",
       "55113bef-d130-4823-959f-70a303bd5abe",
       "56c428af-74f3-417d-a760-252c7190157c",
       "66405f57-2ea9-434f-98f8-e41bbcb1d0ec",
       "78751c3b-0851-447b-8717-49861416e04c",
+      "7b6519da-ea17-42e6-8e32-6996e0349503",
       "8292de07-73c1-41c6-b740-2990e4499089",
       "8d00bdeb-1e83-4764-8214-fb5f1be58ad6",
       "912267d7-c25b-457d-997c-8d42a841e50c",
       "9bf3ec4f-00c0-4f59-abb5-fc6433144356",
       "9cc0ea1d-cb8b-49ff-bb75-c1eca93977f8",
+      "a0c4e542-a001-44a8-a2e3-bbf8824d3ace",
       "b645baba-d735-4a80-bcb2-03addff14da2",
       "b957fc45-ff77-4b11-bf12-6292a159e106",
       "c483f50d-4eee-469d-9c18-f077adced0ff",
